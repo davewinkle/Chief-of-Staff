@@ -25,6 +25,13 @@ everything else with defaults marked `(default, unconfirmed)`, and come back at 
 - Do you have an assistant or chief of staff today? What do they handle?
 - Is this for one job, or several separate streams (clients, companies, boards)?
 
+**Naming the agent.** Offer 4–6 options and recommend one. A good name passes three tests:
+1. **Trigger test.** It's the word that tells the agent "this is for you" in meeting notes, so it must
+   be rare in normal speech. Avoid business words like "Pipeline", "Compass" or "Pilot".
+2. **Transcription test.** Speech-to-text spells it the same way every time. Avoid unusual spellings.
+3. **Client test.** It sounds fine when the principal says it out loud in front of a client.
+Bonus: it fits the principal's brand or personality.
+
 **Choosing the archetype.** Pick the closest one. If two fit, choose by "what are they measured on".
 
 | Archetype | Typical titles | Measured on |

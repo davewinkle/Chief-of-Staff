@@ -2,7 +2,7 @@
 <!-- Hypotheses from the public website (precisiongrowthadv.com, read 2026-11-27). Confirm in Part 2. -->
 
 ## Role
-- Title / organization: Dave Winkle, founder (?) · Precision Growth Advisors, LLC
+- Title / organization: Dave Winkle, Founder and Principal Advisor · Precision Growth Advisors, LLC
 - Archetype: advisor (hypothesis)
 - Positioning: "Building AI-Enhanced Revenue Systems" for B2B companies
 - Offers: Revenue Audit (4 wk) · Revenue Sprint (8 wk, "most popular") · Revenue Advisory (monthly retainer) · AI Agent Deployment
