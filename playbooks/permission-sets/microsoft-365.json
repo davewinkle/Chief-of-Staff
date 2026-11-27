@@ -1,0 +1,6 @@
+{
+  "_verified": "PLACEHOLDER: tool names differ by connector. In Part 1, list the connector's tools, then fill this in: read tools in allow, send/delete/share in deny",
+  "allow": [],
+  "deny": [],
+  "ask_every_time": []
+}

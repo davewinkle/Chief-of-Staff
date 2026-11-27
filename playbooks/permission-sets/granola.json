@@ -1,0 +1,6 @@
+{
+  "_verified": "UNVERIFIED: names from the v1 kit. Confirm in Part 1",
+  "allow": ["mcp__Granola__list_meetings", "mcp__Granola__get_meetings"],
+  "deny": [],
+  "ask_every_time": []
+}

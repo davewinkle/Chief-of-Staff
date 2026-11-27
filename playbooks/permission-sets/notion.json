@@ -1,0 +1,11 @@
+{
+  "_verified": "Tool names checked against a live Claude Code session, Nov 2026",
+  "allow": [
+    "mcp__Notion__notion-search", "mcp__Notion__notion-fetch",
+    "mcp__Notion__notion-query-meeting-notes", "mcp__Notion__notion-query-data-sources",
+    "mcp__Notion__notion-get-comments", "mcp__Notion__notion-list-recent-pages",
+    "mcp__Notion__notion-calendar-list-events"
+  ],
+  "deny": ["mcp__Notion__notion-delete-pages", "mcp__Notion__notion-delete-databases"],
+  "ask_every_time": ["mcp__Notion__notion-create-pages", "mcp__Notion__notion-update-page", "mcp__Notion__notion-create-comment"]
+}
