@@ -32,6 +32,10 @@ everything else with defaults marked `(default, unconfirmed)`, and come back at 
 3. **Client test.** It sounds fine when the principal says it out loud in front of a client.
 Bonus: it fits the principal's brand or personality.
 
+If the chosen name is also a common word (e.g. "Max", "Sage", "Ace"), keep it, but record an
+**addressing convention** in `CLAUDE.md` § Sources: only treat it as a request when it's used as a name
+("Max, …", "hey Max"). Log unclear cases as "(?) possible ask" and confirm them with the principal.
+
 **Choosing the archetype.** Pick the closest one. If two fit, choose by "what are they measured on".
 
 | Archetype | Typical titles | Measured on |
