@@ -52,7 +52,7 @@ access, or add exact domains). Then start a new session. Details: `SETUP-LESSONS
 - Google Drive · READ OK · same personal account; shows personal files · ACCOUNT TO CONFIRM
 - HubSpot · READ OK · portal user is on a different business's domain; portal not onboarded · ACCOUNT TO CONFIRM
 - Notion · READ OK · personal workspace ("David Winkle's Notion") · ACCOUNT TO CONFIRM
-- Granola · NOT CONNECTED · no Granola connector on claude.ai (an earlier Granola entry came from a plugin and failed on the network)
+- Granola · FAIL 2026-11-27 · connector added, but the signed-in account has no Granola account (L9) · reconnect with the Granola app's account
 
 ## Decisions
 - 2026-11-27 · Dave: switch Gmail, Calendar and Drive to the PGA work Google account; HubSpot should be the PGA portal.
