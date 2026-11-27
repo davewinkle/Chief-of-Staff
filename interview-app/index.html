@@ -6,10 +6,10 @@
 /* VOICE work: a calm, modern SaaS onboarding flow
    IDEA product onboarding with a live preview, like setting up a new workspace
    PICTURE a clean profile card on the right that builds itself as you answer
-   COLOUR white / zinc neutrals, near-black ink and primary buttons, one refined gold accent for progress and selection
+   COLOUR white / zinc neutrals, near-black ink, one vivid indigo-to-violet accent with a soft pastel mesh
    TYPE Inter throughout, tight semibold headings
    LAYOUT laptop: form card left, sticky preview right; phone: compact preview header, form below */
-:root{color-scheme:light dark;--bg:light-dark(#fafafa,#0b0b0c);--panel:light-dark(#ffffff,#141416);--ink:light-dark(#09090b,#fafafa);--ink2:light-dark(#3f3f46,#d4d4d8);--mute:light-dark(#71717a,#a1a1aa);--line:light-dark(#e4e4e7,#27272a);--soft:light-dark(#f4f4f5,#1c1c1f);--acc:#b8892a;--acc-soft:light-dark(#fbf4e4,#2a2110);--acc-ink:light-dark(#8a6416,#e2b75a);--btn:light-dark(#09090b,#fafafa);--btn-ink:light-dark(#ffffff,#09090b);--risk:#dc2626}
+:root{color-scheme:light dark;--bg:light-dark(#fafafa,#0b0b0c);--panel:light-dark(#ffffff,#141416);--ink:light-dark(#09090b,#fafafa);--ink2:light-dark(#3f3f46,#d4d4d8);--mute:light-dark(#71717a,#a1a1aa);--line:light-dark(#e4e4e7,#27272a);--soft:light-dark(#f4f4f5,#1c1c1f);--acc:#6366f1;--acc2:#a855f7;--acc-soft:light-dark(#eef2ff,#1e1b4b);--acc-ink:light-dark(#4338ca,#a5b4fc);--grad:linear-gradient(135deg,#6366f1,#a855f7 55%,#ec4899);--btn:light-dark(#09090b,#fafafa);--btn-ink:light-dark(#ffffff,#09090b);--risk:#dc2626}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html,body{margin:0}
@@ -18,11 +18,11 @@ body{background:var(--bg);color:var(--ink);font:15px/1.55 Inter,system-ui,sans-s
 body::before{content:"";position:fixed;top:0;left:0;right:0;height:env(safe-area-inset-top,0px);background:var(--panel);z-index:6}
 .bar .in{max-width:1120px;margin:0 auto;height:56px;display:flex;align-items:center;justify-content:space-between;gap:16px;padding-left:max(4vw,16px,env(safe-area-inset-left,0px));padding-right:max(4vw,16px,env(safe-area-inset-right,0px))}
 .logo{display:flex;align-items:center;gap:10px;font-weight:600;font-size:14px;color:var(--ink)}
-.logo i{width:24px;height:24px;border-radius:7px;background:#09090b;display:grid;place-items:center;color:var(--acc);font:700 13px Inter;font-style:normal}
+.logo i{width:24px;height:24px;border-radius:7px;background:var(--grad);display:grid;place-items:center;color:#fff;font:700 12px Inter;font-style:normal}
 .count{font-size:13px;color:var(--mute);white-space:nowrap}
 .dots{display:flex;gap:4px;max-width:1120px;margin:0 auto;padding-left:max(4vw,16px);padding-right:max(4vw,16px)}
 .dot{flex:1;height:3px;border:0;padding:0;background:var(--line);cursor:pointer;border-radius:2px}
-.dot.on,.dot.now{background:var(--acc)}
+.dot.on,.dot.now{background:var(--grad)}
 .main{padding-top:clamp(24px,4vw,48px);padding-bottom:48px;padding-left:max(4vw,16px,env(safe-area-inset-left,0px));padding-right:max(4vw,16px,env(safe-area-inset-right,0px))}
 .wrap{max-width:1120px;margin:0 auto}
 .intro{margin-bottom:24px}
@@ -74,9 +74,12 @@ button:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
 .skip:hover{color:var(--ink)}
 .status{font-size:13px;color:var(--mute);min-height:1.4em;margin-top:12px}
 .badge{position:relative;background:var(--panel);border:1px solid var(--line);border-radius:14px;overflow:hidden;box-shadow:0 1px 2px rgba(0,0,0,.04),0 8px 24px -12px rgba(0,0,0,.12)}
-.cover{height:64px;background:linear-gradient(120deg,#18140a,#3b2c0c 60%,#b8892a)}
+.cover{height:72px;background:radial-gradient(120% 140% at 0% 0%,#c7d2fe 0,transparent 55%),radial-gradient(90% 120% at 100% 0%,#fbcfe8 0,transparent 55%),radial-gradient(100% 140% at 60% 100%,#ddd6fe 0,transparent 60%),#eef2ff}
+:root[data-theme=dark] .cover{background:radial-gradient(120% 140% at 0% 0%,#3730a3 0,transparent 55%),radial-gradient(90% 120% at 100% 0%,#831843 0,transparent 55%),#1e1b4b}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .cover{background:radial-gradient(120% 140% at 0% 0%,#3730a3 0,transparent 55%),radial-gradient(90% 120% at 100% 0%,#831843 0,transparent 55%),#1e1b4b}}
 .bhead{display:block;padding:0 20px;margin-top:-30px}.bhead>div:last-child{margin-top:10px}
-.mono{flex:none;width:60px;height:60px;border-radius:14px;background:var(--panel);border:3px solid var(--panel);box-shadow:0 0 0 1px var(--line);display:grid;place-items:center;font:600 24px Inter;color:var(--acc-ink)}
+.mono{flex:none;width:60px;height:60px;border-radius:16px;background:var(--grad);border:3px solid var(--panel);box-shadow:0 4px 14px -4px rgba(99,102,241,.5);display:grid;place-items:center;font:600 24px Inter;color:#fff}
+.mono svg{width:26px;height:26px}
 .bname{font-size:18px;font-weight:600;letter-spacing:-.01em;line-height:1.2}
 .brole{color:var(--mute);font-size:13px}
 .bbody{padding:6px 20px 20px}
@@ -89,12 +92,12 @@ button:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
 .blist li.bv{margin-left:-18px}
 .blist li.risky{color:var(--risk)}
 .day{position:relative;height:8px;margin-top:8px;border-radius:4px;background:var(--soft)}
-.day i{position:absolute;top:0;bottom:0;background:var(--acc);border-radius:4px}
-.day b{position:absolute;top:-3px;width:14px;height:14px;margin-left:-7px;border-radius:50%;background:var(--panel);border:2px solid var(--ink)}
+.day i{position:absolute;top:0;bottom:0;background:var(--grad);border-radius:4px}
+.day b{position:absolute;top:-3px;width:14px;height:14px;margin-left:-7px;border-radius:50%;background:var(--panel);border:2px solid var(--acc)}
 .ticks{display:flex;justify-content:space-between;font-size:12px;color:var(--mute);margin-top:6px}
 .meter{display:flex;align-items:center;gap:10px;padding:14px 20px;background:var(--soft);font-size:12px;color:var(--mute)}
-.pct{flex:1;height:4px;background:var(--line);border-radius:2px;overflow:hidden}.pct i{display:block;height:100%;background:var(--acc);transition:width .4s}
-.stamp{position:absolute;right:14px;top:14px;background:#16a34a;color:#fff;border-radius:999px;padding:3px 10px;font:600 12px Inter;opacity:0;transition:opacity .3s}
+.pct{flex:1;height:4px;background:var(--line);border-radius:2px;overflow:hidden}.pct i{display:block;height:100%;background:var(--grad);transition:width .4s}
+.stamp{position:absolute;right:14px;top:14px;background:#10b981;color:#fff;border-radius:999px;padding:3px 10px;font:600 12px Inter;opacity:0;transition:opacity .3s}
 .stamp.on{opacity:1}
 .next{display:grid;gap:14px;margin-top:4px;counter-reset:n}
 .next div{display:grid;grid-template-columns:auto minmax(0,1fr);gap:12px;align-items:start;color:var(--ink2)}
@@ -126,7 +129,7 @@ button:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
     <div class="badge" aria-label="Preview of your chief of staff">
       <div class="cover"></div>
       <div class="stamp" id="stamp">Ready</div>
-      <div class="bhead"><div class="mono" id="bMono">?</div>
+      <div class="bhead"><div class="mono" id="bMono"></div>
         <div><div class="bname" id="bName">Your chief of staff</div>
         <div class="brole" id="bRole">Chief of staff to you</div></div></div>
       <div class="bbody">
@@ -147,6 +150,7 @@ button:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
 const D = {name:"",title:"",org:"",agent:"",tone:"Straight to the point",tz:"Eastern",start:"8:00",end:"17:00",weekends:"Quiet",brief:"8:30",kind:"",remit:"",goals:["","",""],risk:-1,notDoing:"",vips:[],assistant:"No",assistantName:"",late:[],putOff:"",offPlate:"",tools:[],mail:"",guard:{replies:"Draft for my OK",calendar:"Always ask",followups:"Draft for my OK"},pings:"Decisions + urgent VIPs",skipped:[]};
 let A = JSON.parse(JSON.stringify(D)), i = 0, db = null, ref = null, done = false;
 const $ = s => document.querySelector(s);
+const SPARK = '<svg viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M12 2l1.8 5.6L19.5 9.5l-5.7 1.9L12 17l-1.8-5.6L4.5 9.5l5.7-1.9z"/><path d="M19 14l.9 2.6 2.6.9-2.6.9L19 21l-.9-2.6-2.6-.9 2.6-.9z" opacity=".8"/></svg>';
 const NAMES = ["Max","Sterling","Archer","Quinn","Atlas","Nova"];
 const TIMES = ["6:00","6:30","7:00","7:30","8:00","8:30","9:00","9:30","10:00"];
 const ENDS = ["15:00","16:00","16:30","17:00","17:30","18:00","19:00","20:00"];
@@ -229,7 +233,7 @@ function dots(){
   STEPS.forEach((s,n)=>{const b=document.createElement("button");b.type="button";b.className="dot"+(n<i||done?" on":"")+(n===i&&!done?" now":"");b.setAttribute("aria-label","Step "+(n+1)+": "+s.t);b.onclick=()=>{read();done=false;i=n;render();};d.appendChild(b);});
 }
 function badge(){
-  const nm=A.agent||""; $("#bName").textContent=nm||"Your chief of staff"; $("#bMono").textContent=nm?nm[0].toUpperCase():"?";
+  const nm=A.agent||""; $("#bName").textContent=nm||"Your chief of staff"; const mo=$("#bMono"); if(nm){mo.textContent=nm[0].toUpperCase();} else {mo.innerHTML=SPARK;}
   $("#bRole").textContent="Chief of staff to "+(A.name||"you")+(A.org?" · "+A.org:"");
   const toH=t=>{const [h,m]=t.split(":").map(Number);return h+m/60;}, x=h=>Math.max(0,Math.min(100,(h-6)/15*100));
   const day=$("#bDay"); day.textContent=""; const bar=document.createElement("i"); bar.style.left=x(toH(A.start))+"%"; bar.style.width=(x(toH(A.end))-x(toH(A.start)))+"%"; day.appendChild(bar);
