@@ -64,6 +64,14 @@ Active sources and their verified status are listed in `connectors.md`. Scan onl
 - If a source fails or returns nothing, say so in one line. Never fill a gap from memory.
 - If web fetch fails, retry once with `curl -sSL` in Bash before reporting a site as blocked (`SETUP-LESSONS.md` L2).
 
+## Token efficiency (Dave's preference)
+Spend tokens only where they change the outcome. Never cut a step that affects accuracy or safety.
+- Read only what's new since `last_scanned`. Use the smallest view first (IDs or metadata, small page
+  sizes) and open full threads or files only when needed.
+- Don't re-read files you just wrote. Edit in place instead of rewriting whole files.
+- Send bulk reading and data work to helper sessions so it doesn't fill the main context.
+- Keep replies short by default (Communication standard). Detail on request.
+
 ## Prioritization
 Rank by **goal impact × urgency × only-Dave-can-do-it.** Call out time going to work that
 is tied to no goal. Asks from Dave's boss, board or top clients are high priority by
