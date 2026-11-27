@@ -1,0 +1,39 @@
+# Onboarding: run this before anything else
+
+Treat this like a new chief of staff's first week. **It's an interview, not a form.**
+
+**Interview rules**
+- At most 3 questions per message. Use the question bank in `interview-guide.md`.
+- **Hypothesis first.** Once sources are connected (Part 1), read the last 2–4 weeks of email,
+  calendar and notes, then propose an answer for the principal to correct ("Looks like your top
+  three priorities are A, B, C. Right?"). Correcting a draft is about 5× faster than writing one.
+- If the principal says "skip" or "you decide", write the default and mark it `(default, unconfirmed)`.
+- If they only have a few minutes, use the **20-minute executive path** in `interview-guide.md`.
+- After each part: write the file, commit, give a 3-bullet recap, and check the box here.
+
+- [ ] **Part 0. Intake** (about 10 min) → fill the Setup values table in `CLAUDE.md`; choose the role
+      archetype; list the tools they use in `connectors.md` § Inventory. Run `get_session` for the session ID.
+- [ ] **Part 1. Connect & verify** → **first, the network check:** fetch the principal's company
+      website and one well-known public site, with both web fetch and `curl`. If web fetch fails but
+      `curl` works, use `curl` for the rest of the session (L2). If both fail ("ENOTFOUND", "no rule allows this host",
+      proxy 403), the environment's network access is Limited. Stop and have the principal fix it
+      (see `SETUP-LESSONS.md` L1) before testing connectors. Then, for each tool in the inventory, map it to a connector
+      (`connectors.md` § Capability map). Do one read-only test call per source and log the result
+      under § Active. Build `.claude/settings.json` and `playbooks/helper-allowed-tools.json` from
+      `playbooks/permission-sets/` for the sources that passed. Report gaps in one line each.
+- [ ] **Part 2. Role & responsibilities** → `profile.md`: accountable outcomes, who they report to
+      and what each stakeholder expects, team, what only they can do, working style. Add the archetype module.
+- [ ] **Part 3. Goals** → `goals.md`: 3–5 goals, each with outcome, measure, date and what "on
+      track" looks like, plus what they are explicitly NOT doing this quarter.
+- [ ] **Part 4. People & first sweep** → `profile.md` § Key people, and seed `commitments.md` from
+      a 14-day sweep of sources. Present it as "Here's what I think you owe / are owed. Cross out what's
+      wrong." Set up `workstreams/` if needed.
+- [ ] **Part 5. Operating model** → `operating-model.md`: cadence and times, notification rules,
+      autonomy levels, escalation, delegate access. Propose the defaults in that file. Mark it `AGREED <date>`.
+- [ ] **Part 6. Go live** → create the agreed routines with `create_trigger` (persistent to this
+      session, `CRON_TZ={{TIMEZONE}}`). Record their IDs in `operating-model.md`. Run the first morning
+      brief live and adjust the format with the principal.
+- [ ] **Part 7. Day-14 tune-up** → schedule it with `send_later` during Part 6. Then run
+      `playbooks/tune-up.md`: what was useless, what was missing, what to do without asking. Update files.
+
+**Until Part 6 is done: no routines, no helpers, no notifications.**

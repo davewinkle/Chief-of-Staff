@@ -1,0 +1,6 @@
+{
+  "_verified": "UNVERIFIED: names from the v1 kit. Confirm in Part 1",
+  "allow": ["mcp__Atlassian__searchJiraIssuesUsingJql", "mcp__Atlassian__getJiraIssue"],
+  "deny": [],
+  "ask_every_time": []
+}

@@ -1,0 +1,11 @@
+{
+  "_verified": "Tool names checked against a live Claude Code session, Nov 2026",
+  "allow": [
+    "mcp__HubSpot__get_user_details", "mcp__HubSpot__get_organization_details",
+    "mcp__HubSpot__search_crm_objects", "mcp__HubSpot__get_crm_objects", "mcp__HubSpot__query_crm_data",
+    "mcp__HubSpot__get_properties", "mcp__HubSpot__search_properties", "mcp__HubSpot__search_owners",
+    "mcp__HubSpot__search_communications", "mcp__HubSpot__crm_property_history"
+  ],
+  "deny": [],
+  "ask_every_time": ["mcp__HubSpot__manage_crm_objects"]
+}
