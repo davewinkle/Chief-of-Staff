@@ -7,8 +7,9 @@ the agent fills in its own charter from the conversation, so nobody hand-edits p
 ## Use it
 1. Set up a **private GitHub repo owned by the principal** and connect Claude to it: follow `GITHUB-SETUP.md`.
 2. Connect their tools at claude.ai → Settings → Connectors (see `connectors.md`).
-3. Open a new cloud session on the repo and send: **"Read CLAUDE.md and start onboarding."**
-4. Pin the session in the Claude app and turn on notifications. Routines fire into this session.
+3. Non-technical principal? Publish the interview app for them first (`interview-app/README.md`).
+4. Open a new cloud session on the repo and send: **"Read CLAUDE.md and start onboarding."**
+5. Pin the session in the Claude app and turn on notifications. Routines fire into this session.
 
 ## Files
 | File | Purpose |
@@ -20,6 +21,7 @@ the agent fills in its own charter from the conversation, so nobody hand-edits p
 | `profile.md` `goals.md` `commitments.md` `decisions.md` `reports.md` | Working memory |
 | `operating-model.md` | Cadence, notifications, autonomy, delegates (AGREED at Part 5) |
 | `playbooks/` | Routines, role lenses, helper brief, data checklist, tune-up, permission sets |
+| `interview-app/` | A friendly 10-minute interview page for non-technical principals; answers flow to the agent |
 | `GITHUB-SETUP.md` | Step-by-step repo creation and Claude connection |
 | `SETUP-LESSONS.md` | Known setup issues and fixes from real onboardings; add to it every time |
 | `log/` `drafts/` `workstreams/` | Daily evidence, unsent drafts, per-client or per-unit notes |

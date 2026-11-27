@@ -1,0 +1,253 @@
+<title>Meet Your Chief of Staff</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@700;900&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday, warm: a friendly first-day conversation, not a form
+   IDEA hiring your chief of staff: you answer, their ID badge gets printed
+   PICTURE a large gold-edged staff badge that fills in live as you answer
+   COLOUR near-black #1a1200 ground band, warm paper, PGA gold #c9a227, deep gold #a07818
+   TYPE Playfair Display + Inter
+   LAYOUT laptop: question card left, sticky badge right; phone: slim badge strip on top, card below */
+:root{color-scheme:light dark;--bg:light-dark(#f7f3ea,#120d02);--paper:light-dark(#fffdf8,#1d1606);--ink:light-dark(#1f1a10,#f3ead6);--mute:light-dark(#6d634f,#b9ab8c);--line:light-dark(#e4dac4,#3a2f15);--gold:#c9a227;--gold-d:light-dark(#8a6610,#e0bb45);--night:#1a1200;--chip:light-dark(#f3ecdc,#2a210b)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+.top{background:var(--night);color:#f3ead6;margin-top:calc(-1*env(safe-area-inset-top,0px));padding-top:calc(env(safe-area-inset-top,0px) + 22px);padding-bottom:22px;padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px));border-bottom:3px solid var(--gold)}
+.top .in{max-width:1180px;margin:0 auto;display:flex;flex-wrap:wrap;gap:12px 24px;align-items:end;justify-content:space-between}
+.brand{font:900 15px/1 "Playfair Display",Georgia,serif;color:var(--gold);letter-spacing:.01em}
+h1{font:900 clamp(30px,4.4vw,46px)/1.05 "Playfair Display",Georgia,serif;letter-spacing:-.02em;margin:6px 0 0}
+.sub{color:#d8cbaa;margin:6px 0 0;max-width:46ch}
+.dots{display:flex;gap:6px;flex-wrap:wrap}
+.dot{width:26px;height:6px;border-radius:3px;background:#4a3d1c;border:0;padding:0;cursor:pointer}
+.dot.on{background:var(--gold)}.dot.now{background:#f0d060}
+.main{padding-block:clamp(20px,3vw,40px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.grid{max-width:1180px;margin:0 auto;display:grid;gap:28px;grid-template-columns:minmax(0,1fr)}
+@media(min-width:900px){.grid{grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);align-items:start}.side{position:sticky;top:20px}}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:clamp(20px,3vw,34px)}
+.step{font-weight:600;color:var(--gold-d);font-size:14px}
+h2{font:700 clamp(24px,3vw,32px)/1.12 "Playfair Display",Georgia,serif;letter-spacing:-.01em;margin:4px 0 6px}
+.why{color:var(--mute);margin:0 0 18px}
+label.q{display:block;font-weight:600;margin:18px 0 6px}
+.hint{font-weight:400;color:var(--mute);font-size:14px}
+input[type=text],select,textarea{width:100%;font:16px Inter,sans-serif;color:var(--ink);background:var(--bg);border:1.5px solid var(--line);border-radius:10px;padding:11px 12px}
+textarea{min-height:76px;resize:vertical}
+input:focus,select:focus,textarea:focus,button:focus-visible{outline:3px solid color-mix(in srgb,var(--gold) 55%,transparent);outline-offset:1px;border-color:var(--gold)}
+.row2{display:grid;grid-template-columns:repeat(auto-fit,minmax(11em,1fr));gap:12px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{font:500 15px Inter,sans-serif;color:var(--ink);background:var(--chip);border:1.5px solid transparent;border-radius:999px;padding:9px 15px;min-height:44px;cursor:pointer}
+.chip:hover{border-color:var(--gold)}
+.chip[aria-pressed=true]{background:var(--night);color:#f7e6a8;border-color:var(--gold)}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(13em,1fr));gap:10px}
+.tile{text-align:left;font:15px/1.35 Inter,sans-serif;color:var(--ink);background:var(--chip);border:1.5px solid transparent;border-radius:14px;padding:14px;cursor:pointer;min-height:44px}
+.tile b{display:block;font-size:16px;margin-bottom:2px}
+.tile span{color:var(--mute)}
+.tile[aria-pressed=true]{border-color:var(--gold);background:color-mix(in srgb,var(--gold) 16%,var(--paper))}
+.goal{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:8px;align-items:center;margin-bottom:8px}
+.goal .n{font:900 20px "Playfair Display",serif;color:var(--gold-d);width:1.2em}
+.risk{font:13px Inter,sans-serif;border:1.5px solid var(--line);background:transparent;color:var(--mute);border-radius:999px;padding:8px 10px;min-height:40px;cursor:pointer;white-space:nowrap}
+.risk[aria-pressed=true]{background:#b3402e;border-color:#b3402e;color:#fff}
+.guard{display:grid;gap:6px;margin-bottom:14px}
+.seg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border:1.5px solid var(--line);border-radius:12px;overflow:hidden}
+.seg button{font:500 14px Inter,sans-serif;border:0;background:transparent;color:var(--ink);padding:10px 6px;min-height:44px;cursor:pointer}
+.seg button+button{border-left:1.5px solid var(--line)}
+.seg button[aria-pressed=true]{background:var(--night);color:#f7e6a8}
+.nav{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;margin-top:26px;padding-top:18px;border-top:1px solid var(--line)}
+.btn{font:600 16px Inter,sans-serif;border-radius:12px;padding:12px 22px;min-height:48px;cursor:pointer;border:1.5px solid var(--line);background:transparent;color:var(--ink)}
+.btn.go{background:var(--gold);border-color:var(--gold);color:#1a1200}
+.btn.go:hover{background:#d9b236}
+.skip{background:none;border:0;color:var(--mute);text-decoration:underline;font:15px Inter,sans-serif;cursor:pointer;min-height:44px}
+.status{font-size:14px;color:var(--mute);min-height:1.4em;margin-top:10px}
+/* badge */
+.badge{position:relative;background:linear-gradient(160deg,#0d0900,#1a1200 65%,#2b2006);color:#f3ead6;border-radius:22px;padding:26px 24px 22px;border:2px solid var(--gold);box-shadow:0 1px 0 #f0d060 inset}
+.clip{width:64px;height:12px;border-radius:0 0 8px 8px;background:var(--gold);margin:-26px auto 16px}
+.bhead{display:flex;gap:16px;align-items:center}
+.mono{flex:none;width:72px;height:72px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#f0d060,#a07818);color:#1a1200;display:grid;place-items:center;font:900 34px "Playfair Display",serif}
+.bname{font:900 clamp(28px,3.4vw,38px)/1 "Playfair Display",serif}
+.brole{color:#d8cbaa;font-size:14px;margin-top:4px}
+.bsec{margin-top:16px;padding-top:12px;border-top:1px solid #3d3215}
+.bk{font-size:13px;color:#c9a227;font-weight:600}
+.bv{font-size:15px;margin-top:2px}
+.bv.empty{color:#7d6f4f;font-style:italic}
+.blist{margin:4px 0 0;padding-left:18px;font-size:15px}
+.blist li.risky::marker{color:#ff8a70}
+.day{position:relative;height:22px;margin-top:8px;border-radius:6px;background:#2b2209;overflow:hidden}
+.day i{position:absolute;top:0;bottom:0;background:var(--gold);border-radius:6px}
+.day b{position:absolute;top:0;bottom:0;width:3px;background:#fff}
+.ticks{display:flex;justify-content:space-between;font-size:13px;color:#a8996f;margin-top:3px}
+.pct{height:5px;background:#3d3215;border-radius:3px;margin-top:18px;overflow:hidden}.pct i{display:block;height:100%;background:var(--gold);transition:width .4s}
+.stamp{position:absolute;right:16px;top:16px;transform:rotate(8deg);border:2px solid #f0d060;color:#f0d060;border-radius:8px;padding:2px 8px;font:700 13px Inter;opacity:0;transition:opacity .4s}
+.stamp.on{opacity:1}
+.next{display:grid;gap:12px;margin-top:8px;counter-reset:n}
+.next div{display:grid;grid-template-columns:auto minmax(0,1fr);gap:12px;align-items:start}
+.next div::before{counter-increment:n;content:counter(n);width:30px;height:30px;border-radius:50%;background:var(--gold);color:#1a1200;display:grid;place-items:center;font-weight:700}
+@media(max-width:899px){.side{order:-1}.badge .bsec{display:none}.badge{padding:18px 18px 16px}.mono{width:56px;height:56px;font-size:26px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+
+<header class="top"><div class="in">
+  <div><div class="brand">Precision Growth Advisors</div>
+  <h1>Meet your chief of staff</h1>
+  <p class="sub">Ten minutes, nine short steps. Tap, type a few words, or skip anything and we'll use a sensible default.</p></div>
+  <nav class="dots" id="dots" aria-label="Progress"></nav>
+</div></header>
+
+<main class="main"><div class="grid">
+  <section class="card" aria-live="polite">
+    <div id="stage"></div>
+    <div class="nav">
+      <button class="btn" id="back" type="button">Back</button>
+      <button class="skip" id="skip" type="button">Skip, you decide</button>
+      <button class="btn go" id="next" type="button">Next</button>
+    </div>
+    <div class="status" id="status"></div>
+  </section>
+
+  <aside class="side">
+    <div class="badge" aria-label="Your chief of staff's badge">
+      <div class="clip"></div>
+      <div class="stamp" id="stamp">Hired</div>
+      <div class="bhead"><div class="mono" id="bMono">?</div>
+        <div><div class="bname" id="bName">Your chief of staff</div>
+        <div class="brole" id="bRole">Chief of staff to you</div></div></div>
+      <div class="bsec"><div class="bk">Workday</div><div class="day" id="bDay"></div><div class="ticks"><span>6am</span><span>noon</span><span>6pm</span><span>9pm</span></div></div>
+      <div class="bsec"><div class="bk">Big wins to protect</div><ol class="blist" id="bGoals"></ol></div>
+      <div class="bsec more"><div class="bk">VIPs who jump the queue</div><div class="bv" id="bVips"></div></div>
+      <div class="bsec more"><div class="bk">Style</div><div class="bv" id="bStyle"></div></div>
+      <div class="bsec more"><div class="bk">Works with</div><div class="bv" id="bTools"></div></div>
+      <div class="pct"><i id="bPct" style="width:0"></i></div>
+    </div>
+  </aside>
+</div></main>
+
+<script>
+{
+const D = {name:"",title:"",org:"",agent:"",tone:"Straight to the point",tz:"Eastern",start:"8:00",end:"17:00",weekends:"Quiet",brief:"8:30",kind:"",remit:"",goals:["","",""],risk:-1,notDoing:"",vips:[],assistant:"No",assistantName:"",late:[],putOff:"",offPlate:"",tools:[],mail:"",guard:{replies:"Draft for my OK",calendar:"Always ask",followups:"Draft for my OK"},pings:"Decisions + urgent VIPs",skipped:[]};
+let A = JSON.parse(JSON.stringify(D)), i = 0, db = null, ref = null, done = false;
+const $ = s => document.querySelector(s);
+const NAMES = ["Max","Sterling","Archer","Quinn","Atlas","Nova"];
+const TIMES = ["6:00","6:30","7:00","7:30","8:00","8:30","9:00","9:30","10:00"];
+const ENDS = ["15:00","16:00","16:30","17:00","17:30","18:00","19:00","20:00"];
+const KINDS = [["executive","I run the company","CEO, president, owner, general manager"],["advisor","I advise clients","Consultant, coach, agency, fractional leader"],["revenue","I own a number","Sales, partnerships, account management"],["functional","I lead a team or department","Finance, operations, marketing, HR, IT"],["specialist","I'm the hands-on expert","Engineer, analyst, designer, project lead"]];
+const LATE = ["Unhappy customers","Deadlines slipping","Team problems","Numbers going sideways","Things I promised people","Decisions waiting on me","Meetings I'm not ready for"];
+const TOOLS = ["Gmail","Outlook","Google Calendar","Outlook Calendar","Slack","Microsoft Teams","Zoom","Granola","Otter","Fireflies","Google Drive","OneDrive / SharePoint","Notion","HubSpot","Salesforce","Asana","Monday","Excel / Sheets"];
+const chips = (k, list, multi) => `<div class="chips" data-k="${k}" data-multi="${multi?1:0}">` + list.map(v => `<button type="button" class="chip" data-v="${v}">${v}</button>`).join("") + `</div>`;
+const sel = (id, list) => `<select id="${id}">` + list.map(v => `<option>${v}</option>`).join("") + `</select>`;
+
+const STEPS = [
+ {t:"Let's start with you", w:"So your chief of staff knows who they work for.", h:()=>`
+  <label class="q" for="f-name">Your first and last name</label><input type="text" id="f-name" autocomplete="name">
+  <div class="row2"><div><label class="q" for="f-title">Your title</label><input type="text" id="f-title" placeholder="e.g. CEO"></div>
+  <div><label class="q" for="f-org">Company</label><input type="text" id="f-org" autocomplete="organization"></div></div>`},
+ {t:"Name your chief of staff", w:"Pick a name you'd say out loud in a meeting: \"Max, follow up on this.\" Unusual names work best, because they're easy to spot in meeting notes.", h:()=>`
+  ${chips("agent", NAMES, false)}
+  <label class="q" for="f-agent">Or type your own</label><input type="text" id="f-agent" placeholder="Any name you like">
+  <label class="q">How should they talk to you?</label>${chips("tone", ["Straight to the point","Warm and encouraging","Numbers first"], false)}`},
+ {t:"Your rhythm", w:"They'll work around your day and stay quiet outside it.", h:()=>`
+  <div class="row2"><div><label class="q" for="f-tz">Time zone</label>${sel("f-tz",["Eastern","Central","Mountain","Pacific","Alaska","Hawaii","UK","Central Europe","Other"])}</div>
+  <div><label class="q" for="f-brief">Morning brief arrives at</label>${sel("f-brief",TIMES)}</div></div>
+  <div class="row2"><div><label class="q" for="f-start">Day starts</label>${sel("f-start",TIMES)}</div><div><label class="q" for="f-end">Day ends</label>${sel("f-end",ENDS)}</div></div>
+  <label class="q">Weekends</label>${chips("weekends", ["Quiet","Urgent only","Same as weekdays"], false)}`},
+ {t:"What kind of work do you do?", w:"Pick the closest. It changes what they watch for.", h:()=>`
+  <div class="tiles" data-k="kind">` + KINDS.map(k=>`<button type="button" class="tile" data-v="${k[0]}"><b>${k[1]}</b><span>${k[2]}</span></button>`).join("") + `</div>
+  <label class="q" for="f-remit">In one sentence, what are you responsible for? <span class="hint">Optional</span></label><textarea id="f-remit" placeholder="e.g. Growing revenue 20% while keeping our best customers happy"></textarea>`},
+ {t:"Your three big wins", w:"If this year goes great, what are the three things that happened? Then tap the one that worries you most.", h:()=>`
+  ${[0,1,2].map(n=>`<div class="goal"><span class="n">${n+1}</span><input type="text" id="f-g${n}" aria-label="Win ${n+1}"><button type="button" class="risk" data-r="${n}">Most at risk</button></div>`).join("")}
+  <label class="q" for="f-not">What are you deliberately NOT doing this quarter? <span class="hint">Most people skip this. It's the most useful answer.</span></label><textarea id="f-not"></textarea>`},
+ {t:"Your people", w:"Whose messages should always jump the queue? Type a name and press Enter.", h:()=>`
+  <label class="q" for="f-vip">VIPs <span class="hint">Your boss, board, top clients, key team members</span></label>
+  <input type="text" id="f-vip" placeholder="Type a name, press Enter"><div class="chips" id="vipList" style="margin-top:10px"></div>
+  <label class="q">Does an assistant help with your calendar or inbox?</label>${chips("assistant", ["No","Yes"], false)}
+  <div id="asstWrap"><label class="q" for="f-asst">Their first name</label><input type="text" id="f-asst"></div>`},
+ {t:"What bugs you?", w:"This is where a chief of staff earns their keep.", h:()=>`
+  <label class="q">I find out too late about… <span class="hint">Tap any</span></label>${chips("late", LATE, true)}
+  <label class="q" for="f-putoff">Something I keep putting off</label><textarea id="f-putoff"></textarea>
+  <label class="q" for="f-plate">Take this off my plate in week one</label><textarea id="f-plate"></textarea>`},
+ {t:"Your tools", w:"Tap what you use. No setup now: your consultant connects them with you.", h:()=>`
+  ${chips("tools", TOOLS, true)}
+  <label class="q">Your work email runs on…</label>${chips("mail", ["Google","Microsoft","Something else","Not sure"], false)}`},
+ {t:"Set the ground rules", w:"Your chief of staff never sends anything as you without your OK. You decide how much they prepare on their own.", h:()=>`
+  ${[["replies","Email replies"],["followups","Following up with people"],["calendar","Calendar changes"]].map(g=>`<div class="guard"><b>${g[1]}</b><div class="seg" data-g="${g[0]}">`+["Do it and tell me","Draft for my OK","Always ask"].map(o=>`<button type="button" data-v="${o}">${o}</button>`).join("")+`</div></div>`).join("")}
+  <label class="q">Buzz my phone for…</label>${chips("pings", ["Decisions only","Decisions + urgent VIPs","Keep me posted"], false)}`},
+];
+const FINAL = {t:"", h:()=>`<div class="step">All done</div><h2 id="doneTitle"></h2><p class="why" id="doneWhy"></p>
+  <div class="next"><div><span>Your consultant reviews your answers with your new chief of staff. Nothing is connected or sent yet.</span></div>
+  <div><span>You connect your email, calendar and notes together in a short setup call.</span></div>
+  <div><span>Your first morning brief arrives. You tell it what to change, in plain words.</span></div></div>
+  <div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:20px"><button class="btn" type="button" id="edit">Change an answer</button><button class="btn" type="button" id="copy">Copy my answers</button></div>`};
+
+function render(){
+  const s = done ? FINAL : STEPS[i];
+  $("#stage").innerHTML = done ? s.h() : `<div class="step">Step ${i+1} of ${STEPS.length}</div><h2>${s.t}</h2><p class="why">${s.w}</p>` + s.h();
+  $("#back").hidden = done || i===0; $("#skip").hidden = done; $("#next").hidden = done;
+  $("#next").textContent = i===STEPS.length-1 ? "Finish" : "Next";
+  if (done){ $("#doneTitle").textContent = (A.agent||"Your chief of staff") + " is on the team"; $("#doneWhy").textContent = "Thanks" + (A.name? ", "+A.name.split(" ")[0] : "") + ". Here's what happens next."; $("#edit").onclick = ()=>{done=false;i=0;render();}; $("#copy").onclick = async()=>{ try{ await navigator.clipboard.writeText(JSON.stringify(A,null,2)); $("#status").textContent="Copied. Paste it into an email to your consultant if they ask for it."; }catch(_){ $("#status").textContent="Copying isn't available here. Your answers are saved on this device."; } }; }
+  fill(); dots(); badge();
+}
+function fill(){
+  const v = (id,x)=>{const e=document.getElementById(id); if(e) e.value=x;};
+  v("f-name",A.name);v("f-title",A.title);v("f-org",A.org);v("f-agent",NAMES.includes(A.agent)?"":A.agent);v("f-tz",A.tz);v("f-brief",A.brief);v("f-start",A.start);v("f-end",A.end);v("f-remit",A.remit);v("f-not",A.notDoing);v("f-asst",A.assistantName);v("f-putoff",A.putOff);v("f-plate",A.offPlate);
+  [0,1,2].forEach(n=>v("f-g"+n,A.goals[n]));
+  document.querySelectorAll(".chips[data-k]").forEach(c=>{const k=c.dataset.k;c.querySelectorAll(".chip").forEach(b=>b.setAttribute("aria-pressed",String(Array.isArray(A[k])?A[k].includes(b.dataset.v):A[k]===b.dataset.v)));});
+  document.querySelectorAll(".tiles .tile").forEach(b=>b.setAttribute("aria-pressed",String(A.kind===b.dataset.v)));
+  document.querySelectorAll(".risk").forEach(b=>b.setAttribute("aria-pressed",String(A.risk===+b.dataset.r)));
+  document.querySelectorAll(".seg").forEach(sg=>sg.querySelectorAll("button").forEach(b=>b.setAttribute("aria-pressed",String(A.guard[sg.dataset.g]===b.dataset.v))));
+  const aw=$("#asstWrap"); if(aw) aw.hidden = A.assistant!=="Yes";
+  const vl=$("#vipList"); if(vl){ vl.textContent=""; A.vips.forEach((n,ix)=>{const b=document.createElement("button");b.type="button";b.className="chip";b.setAttribute("aria-pressed","true");b.textContent=n+"  ×";b.title="Remove";b.onclick=()=>{A.vips.splice(ix,1);fill();badge();};vl.appendChild(b);}); }
+}
+function read(){
+  const g=id=>{const e=document.getElementById(id);return e?e.value.trim():null;};
+  const set=(k,id)=>{const x=g(id); if(x!==null) A[k]=x;};
+  set("name","f-name");set("title","f-title");set("org","f-org");set("tz","f-tz");set("brief","f-brief");set("start","f-start");set("end","f-end");set("remit","f-remit");set("notDoing","f-not");set("assistantName","f-asst");set("putOff","f-putoff");set("offPlate","f-plate");
+  const ag=g("f-agent"); if(ag) A.agent=ag;
+  [0,1,2].forEach(n=>{const x=g("f-g"+n); if(x!==null) A.goals[n]=x;});
+}
+function dots(){
+  const d=$("#dots"); d.textContent="";
+  STEPS.forEach((s,n)=>{const b=document.createElement("button");b.type="button";b.className="dot"+(n<i||done?" on":"")+(n===i&&!done?" now":"");b.setAttribute("aria-label","Step "+(n+1)+": "+s.t);b.onclick=()=>{read();done=false;i=n;render();};d.appendChild(b);});
+}
+function badge(){
+  const nm=A.agent||""; $("#bName").textContent=nm||"Your chief of staff"; $("#bMono").textContent=nm?nm[0].toUpperCase():"?";
+  $("#bRole").textContent="Chief of staff to "+(A.name||"you")+(A.org?" · "+A.org:"");
+  const toH=t=>{const [h,m]=t.split(":").map(Number);return h+m/60;}, x=h=>Math.max(0,Math.min(100,(h-6)/15*100));
+  const day=$("#bDay"); day.textContent=""; const bar=document.createElement("i"); bar.style.left=x(toH(A.start))+"%"; bar.style.width=(x(toH(A.end))-x(toH(A.start)))+"%"; day.appendChild(bar);
+  const br=document.createElement("b"); br.style.left=x(toH(A.brief))+"%"; br.title="Morning brief"; day.appendChild(br);
+  const gl=$("#bGoals"); gl.textContent=""; const gs=A.goals.map((t,n)=>[t,n]).filter(z=>z[0]);
+  if(!gs.length){const li=document.createElement("li");li.className="bv empty";li.style.listStyle="none";li.textContent="Waiting for your answers";gl.appendChild(li);} else gs.forEach(([t,n])=>{const li=document.createElement("li");li.textContent=t+(A.risk===n?"  (at risk)":"");if(A.risk===n)li.className="risky";gl.appendChild(li);});
+  const put=(id,t)=>{const e=$(id);e.textContent=t||"Waiting for your answers";e.className="bv"+(t?"":" empty");};
+  put("#bVips",A.vips.join(", ")); put("#bStyle",A.tone+(A.pings?" · phone buzzes for: "+A.pings:"")); put("#bTools",A.tools.join(", "));
+  const filled=[A.name,A.agent,A.kind,A.goals[0],A.vips.length,A.late.length||A.putOff,A.tools.length,A.mail].filter(Boolean).length;
+  $("#bPct").style.width=(done?100:Math.round(filled/8*100))+"%"; $("#stamp").classList.toggle("on",done);
+}
+document.addEventListener("click",e=>{
+  const c=e.target.closest(".chips[data-k] .chip"), t=e.target.closest(".tile"), r=e.target.closest(".risk"), sg=e.target.closest(".seg button");
+  if(c){const box=c.parentElement,k=box.dataset.k,v=c.dataset.v; if(box.dataset.multi==="1"){A[k]=A[k].includes(v)?A[k].filter(z=>z!==v):[...A[k],v];} else {A[k]=v; if(k==="agent"){const f=$("#f-agent"); if(f) f.value="";}} }
+  else if(t){A.kind=t.dataset.v;} else if(r){A.risk=A.risk===+r.dataset.r?-1:+r.dataset.r;} else if(sg){A.guard[sg.parentElement.dataset.g]=sg.dataset.v;} else return;
+  read(); fill(); badge(); keep();
+});
+document.addEventListener("input",e=>{ if(e.target.id==="f-agent"&&e.target.value.trim()){A.agent=e.target.value.trim();fill();} if(e.target.matches("input,textarea,select")){read();badge();keep();} });
+document.addEventListener("change",e=>{ if(e.target.matches("select")){read();badge();keep();} });
+document.addEventListener("keydown",e=>{ if(e.target.id==="f-vip"&&e.key==="Enter"){e.preventDefault();const v=e.target.value.trim(); if(v&&!A.vips.includes(v)&&A.vips.length<15){A.vips.push(v.slice(0,60));} e.target.value="";fill();badge();keep();} });
+function keep(){ try{localStorage.setItem("cos-interview",JSON.stringify({A,i,done}));}catch(_){} }
+async function save(final){
+  keep(); if(!ref) { $("#status").textContent = final ? "Saved on this device. Your consultant will collect your answers with you." : ""; return; }
+  try{ await ref.set({v:1,answers:A,step:i,done:!!final,updatedAt:new Date().toISOString()}); $("#status").textContent = final ? "Sent. Your consultant can see your answers now." : "Saved"; }
+  catch(err){ $("#status").textContent = "Couldn't save online just now. Your answers are kept on this device."; }
+}
+$("#next").onclick=async()=>{ read(); if(i<STEPS.length-1){i++;render();window.scrollTo({top:0,behavior:"smooth"});save(false);} else {done=true;render();save(true);} };
+$("#back").onclick=()=>{ read(); if(i>0){i--;render();} };
+$("#skip").onclick=()=>{ read(); const k=STEPS[i].t; if(!A.skipped.includes(k)) A.skipped.push(k); $("#next").click(); };
+function start(snap){
+  if(snap&&snap.A){A=Object.assign(JSON.parse(JSON.stringify(D)),snap.A);i=snap.i||0;done=!!snap.done;}
+  else { try{const s=JSON.parse(localStorage.getItem("cos-interview")||"null"); if(s&&s.A){A=Object.assign(JSON.parse(JSON.stringify(D)),s.A);i=s.i||0;done=!!s.done;}}catch(_){} }
+  render();
+  window.claude?.hot?.snapshot?.(()=>({A,i,done}));
+  (async()=>{ try{
+    const u=await window.claude?.use?.("user"); db=await window.claude?.use?.("db"); const uid=u?await u.id():null;
+    if(db&&uid){ ref=db.doc("interviews/"+uid); const s=await ref.get(); if(s.exists&&s.data().answers&&!(snap&&snap.A)){const d=s.data();A=Object.assign(JSON.parse(JSON.stringify(D)),d.answers);i=d.step||0;done=!!d.done;render();$("#status").textContent="Welcome back. We kept your answers.";} }
+  }catch(_){ ref=null; } })();
+}
+window.claude?.hot?.ready ? window.claude.hot.ready(start) : start(window.claude?.hot?.data ?? {});
+}
+</script>
