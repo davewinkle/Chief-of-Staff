@@ -39,7 +39,7 @@ access, or add exact domains). Then start a new session. Details: `SETUP-LESSONS
 
 ## Active (Part 1)
 <!-- One line per source after a test read. Format:
-- Gmail · PASS 2026-12-01 · read 1 thread
+- Gmail · PASS 2026-12-01 · work Workspace account (confirmed) · read 1 thread
 - Slack · FAIL 2026-12-01 · proxy 403, fix in network settings (?) -->
 
 ## Not connected / gaps

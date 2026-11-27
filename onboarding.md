@@ -19,7 +19,9 @@ Treat this like a new chief of staff's first week. **It's an interview, not a fo
       proxy 403), the environment's network access is Limited. Stop and have the principal fix it
       (see `SETUP-LESSONS.md` L1) before testing connectors. Then, for each tool in the inventory, map it to a connector
       (`connectors.md` § Capability map). Do one read-only test call per source and log the result
-      under § Active. Build `.claude/settings.json` and `playbooks/helper-allowed-tools.json` from
+      under § Active, **including which account is signed in** (described, e.g. "personal Gmail", not the
+      address; L7). A source passes only when the read works **and** the principal confirms it's the right
+      account (L5). Check each tool is a claude.ai connector, not just a plugin's server (L6). Build `.claude/settings.json` and `playbooks/helper-allowed-tools.json` from
       `playbooks/permission-sets/` for the sources that passed. Report gaps in one line each.
 - [ ] **Part 2. Role & responsibilities** → `profile.md`: accountable outcomes, who they report to
       and what each stakeholder expects, team, what only they can do, working style. Add the archetype module.
