@@ -11,6 +11,10 @@ Treat this like a new chief of staff's first week. **It's an interview, not a fo
 - If they only have a few minutes, use the **20-minute executive path** in `interview-guide.md`.
 - After each part: write the file, commit, give a 3-bullet recap, and check the box here.
 
+**Non-technical principal? Start with the interview app** (`interview-app/`): a 10-minute,
+tap-and-type page. **Dave's copy:** https://claude.ai/artifact/RVjX4hJEuJHZWqmEVHWRPd Read the answers with `ArtifactData`, fill Parts 0, 2 and 3 from them, and ask in chat only
+about what's missing or skipped. The checklist below still applies; the app just answers most of it up front.
+
 - [ ] **Part 0. Intake** (about 10 min) → fill the Setup values table in `CLAUDE.md`; choose the role
       archetype; list the tools they use in `connectors.md` § Inventory. Run `get_session` for the session ID.
 - [ ] **Part 1. Connect & verify** → **first, the network check:** fetch the principal's company
