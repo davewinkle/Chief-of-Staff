@@ -16,6 +16,13 @@
 Use whichever connector matches their tool. Connect connectors at **claude.ai → Settings → Connectors**,
 signed in as the principal. Permission sets live in `playbooks/permission-sets/`.
 
+**Connect the work account, not a personal one.** Connectors use whichever account you sign into, and a
+Claude account usually holds one account per connector, used across all its chats. Before Day 1, ask: "Is
+your work email on Google Workspace, Microsoft 365 or something else? Which CRM portal is the business one?"
+When signing in, use the work account. If a personal account is already connected: claude.ai → Settings →
+Connectors → the connector → **Disconnect**, then **Connect** again and pick the work account in the
+sign-in window (use "Use another account" if needed). See `SETUP-LESSONS.md` L5.
+
 | Capability | Common tools | Permission set |
 |---|---|---|
 | Email | Gmail · Outlook | `google-workspace.json` · `microsoft-365.json` |
@@ -46,6 +53,9 @@ access, or add exact domains). Then start a new session. Details: `SETUP-LESSONS
 - HubSpot · READ OK · portal user is on a different business's domain; portal not onboarded · ACCOUNT TO CONFIRM
 - Notion · READ OK · personal workspace ("David Winkle's Notion") · ACCOUNT TO CONFIRM
 - Granola · NOT CONNECTED · no Granola connector on claude.ai (an earlier Granola entry came from a plugin and failed on the network)
+
+## Decisions
+- 2026-11-27 · Dave: switch Gmail, Calendar and Drive to the PGA work Google account; HubSpot should be the PGA portal.
 
 ## Not connected / gaps
 <!-- What's missing and what it costs us, e.g. "No meeting notes → can't capture verbal commitments." -->
