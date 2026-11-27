@@ -2,12 +2,12 @@
 
 ## Inventory (Part 0)
 <!-- What the principal said they use, in their words. -->
-- Email:
-- Calendar:
-- Chat:
-- Meeting notes / recordings:
-- Docs / files:
-- CRM:
+- Email: Gmail
+- Calendar: Google Calendar
+- Chat: (none mentioned)
+- Meeting notes / recordings: Granola
+- Docs / files: Google Drive, Notion
+- CRM: HubSpot
 - Tasks / projects:
 - Dashboards / BI:
 - Other:
@@ -38,9 +38,14 @@ access, or add exact domains). Then start a new session. Details: `SETUP-LESSONS
 | Public site (e.g. a news site) | |
 
 ## Active (Part 1)
-<!-- One line per source after a test read. Format:
-- Gmail · PASS 2026-12-01 · read 1 thread
-- Slack · FAIL 2026-12-01 · proxy 403, fix in network settings (?) -->
+<!-- Part 1 run 2026-11-27. Each line: source · result · signed-in account · verdict -->
+- Network · PASS 2026-11-27 · curl works; built-in web fetch failed (L2), so use curl
+- Gmail · READ OK · personal Gmail account, not the PGA business address · ACCOUNT TO CONFIRM
+- Google Calendar · READ OK · same personal account; shows personal events · ACCOUNT TO CONFIRM
+- Google Drive · READ OK · same personal account; shows personal files · ACCOUNT TO CONFIRM
+- HubSpot · READ OK · portal user is on a different business's domain; portal not onboarded · ACCOUNT TO CONFIRM
+- Notion · READ OK · personal workspace ("David Winkle's Notion") · ACCOUNT TO CONFIRM
+- Granola · NOT CONNECTED · no Granola connector on claude.ai (an earlier Granola entry came from a plugin and failed on the network)
 
 ## Not connected / gaps
 <!-- What's missing and what it costs us, e.g. "No meeting notes → can't capture verbal commitments." -->

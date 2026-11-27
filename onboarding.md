@@ -11,7 +11,7 @@ Treat this like a new chief of staff's first week. **It's an interview, not a fo
 - If they only have a few minutes, use the **20-minute executive path** in `interview-guide.md`.
 - After each part: write the file, commit, give a 3-bullet recap, and check the box here.
 
-- [ ] **Part 0. Intake** (about 10 min) → fill the Setup values table in `CLAUDE.md`; choose the role
+- [x] **Part 0. Intake** (about 10 min) → fill the Setup values table in `CLAUDE.md`; choose the role
       archetype; list the tools they use in `connectors.md` § Inventory. Run `get_session` for the session ID.
 - [ ] **Part 1. Connect & verify** → **first, the network check:** fetch the principal's company
       website and one well-known public site, with both web fetch and `curl`. If web fetch fails but
