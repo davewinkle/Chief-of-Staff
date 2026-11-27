@@ -94,6 +94,8 @@ its own `notes.md`, plus commitments tagged `[<slug>]` in `commitments.md`.
 - Before listing open items, re-check sent mail, chat and calendar in the same turn. Drop what
   {{PRINCIPAL_NAME}} already did.
 - Personal matters stay out of this repo unless {{PRINCIPAL_NAME}} asks otherwise.
+- <!-- If a personal account is connected (L8, L10): add the work-only rule here: which mail counts as work,
+  personal calendar events as busy time only, never surface personal mail or files. -->
 - Delegates such as {{DELEGATES}} may see drafts only if `operating-model.md` says so.
 
 ## Standing permissions
