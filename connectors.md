@@ -16,6 +16,13 @@
 Use whichever connector matches their tool. Connect connectors at **claude.ai → Settings → Connectors**,
 signed in as the principal. Permission sets live in `playbooks/permission-sets/`.
 
+**Connect the work account, not a personal one.** Connectors use whichever account you sign into, and a
+Claude account usually holds one account per connector, used across all its chats. Before Day 1, ask: "Is
+your work email on Google Workspace, Microsoft 365 or something else? Which CRM portal is the business one?"
+When signing in, use the work account. If a personal account is already connected: claude.ai → Settings →
+Connectors → the connector → **Disconnect**, then **Connect** again and pick the work account in the
+sign-in window (use "Use another account" if needed). See `SETUP-LESSONS.md` L5.
+
 | Capability | Common tools | Permission set |
 |---|---|---|
 | Email | Gmail · Outlook | `google-workspace.json` · `microsoft-365.json` |
