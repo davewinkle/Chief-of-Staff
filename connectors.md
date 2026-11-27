@@ -47,7 +47,7 @@ access, or add exact domains). Then start a new session. Details: `SETUP-LESSONS
 ## Active (Part 1)
 <!-- Part 1 run 2026-11-27. Each line: source · result · signed-in account · verdict -->
 - Network · PASS 2026-11-27 · curl works; built-in web fetch failed (L2), so use curl
-- Gmail · READ OK · personal Gmail account, not the PGA business address · ACCOUNT TO CONFIRM
+- Gmail · READ OK · personal Gmail account · CONFIRMED by Dave (keep); business mail not flowing in yet
 - Google Calendar · READ OK · same personal account; shows personal events · ACCOUNT TO CONFIRM
 - Google Drive · READ OK · same personal account; shows personal files · ACCOUNT TO CONFIRM
 - HubSpot · READ OK · portal user is on a different business's domain; portal not onboarded · ACCOUNT TO CONFIRM
@@ -55,7 +55,8 @@ access, or add exact domains). Then start a new session. Details: `SETUP-LESSONS
 - Granola · FAIL 2026-11-27 · connector added, but the signed-in account has no Granola account (L9) · reconnect with the Granola app's account
 
 ## Decisions
-- 2026-11-27 · Dave: switch Gmail, Calendar and Drive to the PGA work Google account; HubSpot should be the PGA portal.
+- 2026-11-27 · Dave: first chose to switch Google to the work account, then decided to **keep the personal Google account** (one Google account per connector, L8). HubSpot should be the PGA portal.
+- 2026-11-27 · Check: only about 6 business-address threads reached the personal inbox in 60 days, mostly self-sent copies. Business mail is not forwarded yet, so Max can't see client email until it is (L10).
 
 ## Not connected / gaps
 <!-- What's missing and what it costs us, e.g. "No meeting notes → can't capture verbal commitments." -->

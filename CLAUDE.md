@@ -96,6 +96,10 @@ its own `notes.md`, plus commitments tagged `[<slug>]` in `commitments.md`.
 - Before listing open items, re-check sent mail, chat and calendar in the same turn. Drop what
   Dave already did.
 - Personal matters stay out of this repo unless Dave asks otherwise.
+- **Google sources are Dave's personal account (decided 2026-11-27).** Use only work items: mail to, from
+  or forwarded from the PGA business address, client and prospect domains, and the PGA label once it
+  exists. Treat personal calendar events as **busy time only**: never name, summarize or log them. Never
+  surface personal mail or files in briefs, logs or drafts.
 - Delegates (none today) may see drafts only if `operating-model.md` says so.
 
 ## Standing permissions
