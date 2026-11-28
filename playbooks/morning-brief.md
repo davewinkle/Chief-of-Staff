@@ -1,18 +1,13 @@
-# Morning brief (Dave's format, set 2026-11-28)
-Runs daily at 7:30 ET, weekends included (Dave asked for "each day"). This format overrides the
-5-bullet limit for this one message only. Keep each section tight.
+# Morning brief (work only, updated 2026-11-28)
+Runs daily at 7:30 ET. On weekends, post only if something work-related needs Dave.
+Gratitude, weather and news moved to Dave's personal assistant (2026-11-28).
 
 ## Gather (smallest views first)
 1. `TZ=America/New_York date`, `git pull`. Read `goals.md`, `commitments.md`, the latest `log/` file and
-   `profile.md` § Location.
-2. **Weather:** `curl -s "wttr.in/<Location>?format=%l:+%C,+%t+(feels+%f),+high/low+from+forecast,+rain+%p"`,
-   or `curl -s "wttr.in/<Location>?format=j1"` for the high, low and rain chance. If no location is set,
-   say "Location not set" in one line.
-3. **News:** one standard web search for today's top headlines. Pick the 5 that matter most (US/world
-   first, then business/AI/B2B revenue where relevant to PGA). One line each, with the source link.
-4. **Calendar:** today's events (`list_events`, today only). Work events get time, title and prep needed.
+   `profile.md`.
+2. **Calendar:** today's events (`list_events`, today only). Work events get time, title and prep needed.
    Personal events show only as "Busy 6–7pm" (hard rule).
-5. **Email:** work mail since `last_scanned` (CLAUDE.md work-only rule). Re-check sent mail first.
+3. **Email:** work mail since `last_scanned` (CLAUDE.md work-only rule). Re-check sent mail first.
 
 ## Act on email
 - For each important work email that needs a reply: `create_draft` in Gmail, in Dave's voice
@@ -23,19 +18,9 @@ Runs daily at 7:30 ET, weekends included (Dave asked for "each day"). This forma
 ```
 Good morning, Dave. <Day, Month D>
 
-Gratitude
-<A short, fresh prayer of gratitude for the day: 2–3 sentences, never repeated.>
-
-Weather · <Location>
-<Conditions, high/low, rain chance, one line on anything notable>
-
 Today
 - <time> <event> · <prep needed or "no prep">
 - Busy <time> (personal)
-
-Top 5 news
-1. <headline> (source link)
-...
 
 Inbox
 - Draft ready: <who> re <topic>. Approve in Gmail Drafts.

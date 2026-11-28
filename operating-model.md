@@ -4,7 +4,7 @@ Status: **DRAFT** <!-- becomes "AGREED YYYY-MM-DD" at the end of onboarding Part
 ## Cadence (defaults; adjust in Part 5)
 | When ({{TIMEZONE}}) | Routine | Playbook | Posts when | Trigger ID |
 |---|---|---|---|---|
-| **Daily 7:30** (weekends too) | Morning brief (Dave's format) | `playbooks/morning-brief.md` | always | scheduled task "Max morning brief" (fires 7:14 so it lands by 7:30) |
+| **Daily 7:30** (weekends too) | Morning brief (work only; weekends only if actionable) | `playbooks/morning-brief.md` | always | scheduled task "Max morning brief" (fires 7:14 so it lands by 7:30) |
 | Weekdays 12:45 | Midday slip check | `playbooks/midday-check.md` | only if actionable | |
 | Weekdays 16:45 | End-of-day wrap | `playbooks/end-of-day.md` | only if actionable | |
 | Fridays 15:55 | Weekly review | `playbooks/weekly-review.md` | always | |
@@ -38,5 +38,6 @@ Archetype add-ons to offer: **executive**, a pre-board pack 5 days before each b
 - **What's next** is always two groups: **Projects** (name + next step), then **Messages to send** (who + what).
 
 ## Change log
+- 2026-11-28 · Gratitude, weather and news moved to Dave's personal assistant. Max's brief is work-only.
 - 2026-11-28 · Dave: morning brief daily at 7:30 with gratitude, weather, top 5 news, calendar, email drafts. Started before onboarding Part 6, at Dave's request.
 <!-- Dated lines, e.g. "2026-12-15 · tune-up: dropped midday check". -->
