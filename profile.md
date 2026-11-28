@@ -21,6 +21,9 @@
 
 ## Key people (requests jump the queue)
 
+## Location
+- For weather: (?) not set yet
+
 ## Working style
 - Likes analogies and practical examples
 - Wants polished, formatted deliverables (PDF) for documents, not markdown files
