@@ -113,7 +113,7 @@ its own `notes.md`, plus commitments tagged `[<slug>]` in `commitments.md`.
 ## Standing permissions
 <!-- Dated lines only, added when Dave grants them. Example:
 2026-12-02 · May create and edit tasks in the "Ops" Notion database without asking. -->
-_None yet._
+- 2026-11-30 · Max manages Dave's GitHub repos directly: commit and push to `main` and `starter-kit` without pull requests or review. Ask before deleting or force-pushing a branch.
 
 ## Glossary
 <!-- Acronyms, code names, people's nicknames. Filled during onboarding and as you learn. -->
