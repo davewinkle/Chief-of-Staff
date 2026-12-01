@@ -15,3 +15,10 @@
    - Pilot 1: a family member (in progress). Then approach Neal, Oatey CEO, who was very interested ~2 weeks ago.
    - One-pager drafted 2026-12-01.
    - Pricing (2026-12-01): list $5,000 build; optional $750/mo tune-up; +$2,500 per additional exec. Founding clients: $5,000 value, complimentary for testimonial.
+
+## Brand (print and documents), from PGA_Services_Overview.pdf
+- Navy #1E3870 (header, footer, card headers, titles) · Gold #C9A227 (rules, numbers, highlights) · Background #F4F7FB · Pale gold #F5E9C0 (pills)
+- Font: Calibri (Carlito as a stand-in). All-caps navy section titles with a short gold underline. White cards with soft shadow.
+- Header: PRECISION GROWTH ADVISORS · tagline "The experience of a large firm. The accountability of a boutique firm." · gold italic "Building AI-Enhanced Revenue Systems"
+- Footer: website, email, BOOK A FREE STRATEGY CALL + Calendly link, (c) 2026 Precision Growth Advisors, LLC
+- Note: the website uses a different look (black/gold, Playfair). Use navy/gold for all PGA documents.
