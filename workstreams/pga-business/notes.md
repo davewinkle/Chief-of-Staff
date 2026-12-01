@@ -14,3 +14,4 @@
    - Launch plan: Founding Client Program, low cost or free in exchange for a testimonial.
    - Pilot 1: a family member (in progress). Then approach Neal, Oatey CEO, who was very interested ~2 weeks ago.
    - One-pager drafted 2026-12-01.
+   - Pricing (2026-12-01): list $5,000 build; optional $750/mo tune-up; +$2,500 per additional exec. Founding clients: $5,000 value, complimentary for testimonial.
