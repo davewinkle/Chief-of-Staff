@@ -116,6 +116,9 @@ its own `notes.md`, plus commitments tagged `[<slug>]` in `commitments.md`.
 - 2026-11-30 · Max manages Dave's GitHub repos directly: commit and push to `main` and `starter-kit` without pull requests or review. Ask before deleting or force-pushing a branch.
 - 2026-12-01 · Max may read the Drive folder **Precision Growth Advisors** (id 1HxxOXdDijkUB2GplOuzqQZjOBJsQO4xP,
   incl. PGA Pitch Deck and PGA One Page Handout) as context for work jobs.
+- 2026-12-01 · **Full working access to the Precision Growth Advisors folder:** read everything, and create and
+  edit files and subfolders inside it without asking. Still never delete, trash or share files, and never
+  move files out of it. PGA is Dave's company and his current work.
 
 ## Glossary
 <!-- Acronyms, code names, people's nicknames. Filled during onboarding and as you learn. -->
