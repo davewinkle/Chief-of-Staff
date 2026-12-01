@@ -7,3 +7,10 @@
 |---|---|---|
 | The Talent School | Closed, did not convert (as of 2026-12-01) | Materials in Drive: PGA folder > Talent School (incl. School Choice Tracker). Reusable as a sample of past work. |
 | Oatey (CEO) | Active prospect (as of 2026-12-01) | AI chief-of-staff deployment. Not yet signed. Details in workstreams/oatey/notes.md. |
+
+## Services (as of 2026-12-01)
+1. Revenue Precision Audit™ (diagnose) 2. Growth Execution Sprint™ (deploy) 3. Fractional Growth Advisory™ (sustain)
+4. **Executive AI Chief of Staff™ (new):** build and implement an AI chief of staff for busy executives.
+   - Launch plan: Founding Client Program, low cost or free in exchange for a testimonial.
+   - Pilot 1: a family member (in progress). Then approach Neal, Oatey CEO, who was very interested ~2 weeks ago.
+   - One-pager drafted 2026-12-01.
