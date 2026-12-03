@@ -22,3 +22,4 @@
 - Header: PRECISION GROWTH ADVISORS · tagline "The experience of a large firm. The accountability of a boutique firm." · gold italic "Building AI-Enhanced Revenue Systems"
 - Footer: website, email, BOOK A FREE STRATEGY CALL + Calendly link, (c) 2026 Precision Growth Advisors, LLC
 - Note: the website uses a different look (black/gold, Playfair). Use navy/gold for all PGA documents.
+| Jules (pilot 1) | Setup session 2026-12-03 5:00pm | First CoS build; founding client / testimonial. |
