@@ -31,3 +31,4 @@
 - Keep template subjects simple (one placeholder). A bad {{ }} anywhere in a template gives the subject "One or more dynamic variables are corrupted".
 - Site hosted on Netlify (project golden-beijinho-f5193a); domain at Squarespace DNS.
 - 2026-12-04: patched survey.html (in website/) adds Netlify Forms backup ("survey-leads") and a visible email-failure notice. Deployed via Netlify Drop 2026-12-04; results email verified.
+- 2026-12-04: CoS one-pager FINAL (streamlined; steps: Learn Your World Day 1 / Go Live Day 2 / Coach & Refine Days 14 & 30; "Personalized Setup & 30-Day Coaching", $5,000 value, no charge for founding clients). Source HTML in collateral/.
