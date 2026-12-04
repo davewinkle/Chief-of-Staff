@@ -22,6 +22,7 @@ the agent fills in its own charter from the conversation, so nobody hand-edits p
 | `operating-model.md` | Cadence, notifications, autonomy, delegates (AGREED at Part 5) |
 | `playbooks/` | Routines, role lenses, helper brief, data checklist, tune-up, permission sets |
 | `interview-app/` | A friendly 10-minute interview page for non-technical principals; answers flow to the agent |
+| `SETUP-CHECKLIST.md` | Step-by-step setup checklist (the 3 rules, before / during / after) |
 | `GITHUB-SETUP.md` | Step-by-step repo creation and Claude connection |
 | `SETUP-LESSONS.md` | Known setup issues and fixes from real onboardings; add to it every time |
 | `log/` `drafts/` `workstreams/` | Daily evidence, unsent drafts, per-client or per-unit notes |
