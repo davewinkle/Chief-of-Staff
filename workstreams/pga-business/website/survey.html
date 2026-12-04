@@ -1,0 +1,922 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI Readiness Assessment | Precision Growth Advisors</title>
+  <meta name="description" content="Take the free Precision Growth AI Readiness Assessment. 10 questions, 3 minutes. Get a personalized score and revenue system recommendation.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <!-- EmailJS CDN -->
+  <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+</head>
+<body>
+<!-- Backup lead capture: Netlify Forms (detected at deploy; submissions appear in Netlify > Forms) -->
+<form name="survey-leads" data-netlify="true" netlify-honeypot="bot-field" hidden>
+  <input name="bot-field"><input name="first_name"><input name="last_name"><input name="email">
+  <input name="company"><input name="title"><input name="score"><input name="tier">
+</form>
+
+<!-- ═══════════════════ NAVBAR ═══════════════════ -->
+<nav class="navbar">
+  <div class="container">
+    <div class="navbar-inner">
+      <a class='navbar-brand' href='/'>
+        <span class="navbar-logo">
+          <svg width="42" height="42" viewBox="0 0 42 42" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <radialGradient id="circleGrad" cx="50%" cy="50%" r="50%">
+                <stop offset="0%" stop-color="#1a1200"/>
+                <stop offset="100%" stop-color="#0d0900"/>
+              </radialGradient>
+              <linearGradient id="ringGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#f0d060"/>
+                <stop offset="40%" stop-color="#c9a227"/>
+                <stop offset="100%" stop-color="#a07818"/>
+              </linearGradient>
+              <linearGradient id="arrowGrad" x1="0%" y1="100%" x2="100%" y2="0%">
+                <stop offset="0%" stop-color="#c9a227"/>
+                <stop offset="50%" stop-color="#f0d060"/>
+                <stop offset="100%" stop-color="#c9a227"/>
+              </linearGradient>
+              <linearGradient id="barGrad" x1="0%" y1="100%" x2="0%" y2="0%">
+                <stop offset="0%" stop-color="#a07818"/>
+                <stop offset="100%" stop-color="#f0d060"/>
+              </linearGradient>
+            </defs>
+            <circle cx="21" cy="21" r="19.5" stroke="url(#ringGrad)" stroke-width="2.5" fill="url(#circleGrad)"/>
+            <circle cx="21" cy="21" r="16.5" stroke="#c9a227" stroke-width="0.6" fill="none" opacity="0.4"/>
+            <polygon points="13,9.5 13.7,11.7 16,11.7 14.2,13 14.9,15.2 13,13.9 11.1,15.2 11.8,13 10,11.7 12.3,11.7" fill="#c9a227" opacity="0.9"/>
+            <polygon points="9,14.5 9.5,16.1 11.2,16.1 9.85,17.1 10.35,18.7 9,17.7 7.65,18.7 8.15,17.1 6.8,16.1 8.5,16.1" fill="#c9a227" opacity="0.8" transform="scale(0.75) translate(3,6)"/>
+            <polygon points="9,14.5 9.5,16.1 11.2,16.1 9.85,17.1 10.35,18.7 9,17.7 7.65,18.7 8.15,17.1 6.8,16.1 8.5,16.1" fill="#c9a227" opacity="0.7" transform="scale(0.65) translate(5,16)"/>
+            <polygon points="9,14.5 9.5,16.1 11.2,16.1 9.85,17.1 10.35,18.7 9,17.7 7.65,18.7 8.15,17.1 6.8,16.1 8.5,16.1" fill="#c9a227" opacity="0.6" transform="scale(0.5) translate(2,28)"/>
+            <rect x="20" y="27" width="2.5" height="5" fill="url(#barGrad)" rx="0.3"/>
+            <rect x="23.2" y="24" width="2.5" height="8" fill="url(#barGrad)" rx="0.3"/>
+            <rect x="26.4" y="21" width="2.5" height="11" fill="url(#barGrad)" rx="0.3"/>
+            <rect x="29.6" y="18.5" width="2.5" height="13.5" fill="url(#barGrad)" rx="0.3"/>
+            <line x1="8" y1="34" x2="34" y2="8" stroke="url(#arrowGrad)" stroke-width="1.5" opacity="0.5"/>
+            <line x1="10" y1="32" x2="30" y2="10" stroke="url(#arrowGrad)" stroke-width="3" stroke-linecap="round"/>
+            <polygon points="30,10 24,10 30,16" fill="url(#arrowGrad)"/>
+            <polygon points="10,32 10,26 16,32" fill="url(#arrowGrad)" opacity="0.7"/>
+          </svg>
+        </span>
+        <span class="navbar-brand-text">
+          <span class="brand-name">Precision Growth Advisors</span>
+          <span class="brand-tag">Building AI-Enhanced Revenue Systems</span>
+        </span>
+      </a>
+      <div class="navbar-links">
+        <a href='/'>Home</a>
+        <a href='/services'>Services</a>
+        <a href='/about'>About</a>
+        <a href='/results'>Results</a>
+        <a class='nav-survey-link active' href='/survey'>AI Assessment</a>
+        <a class='nav-cta' href='/contact'>Get In Touch</a>
+      </div>
+      <button class="nav-hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+  <div class="navbar-mobile" id="mobileNav">
+    <a href='/'>Home</a>
+    <a href='/services'>Services</a>
+    <a href='/about'>About</a>
+    <a href='/results'>Results</a>
+    <a class='nav-survey-link' href='/survey'>AI Assessment</a>
+    <a class='nav-cta' href='/contact'>Get In Touch</a>
+  </div>
+</nav>
+
+<!-- ═══════════════════ SURVEY HERO ═══════════════════ -->
+<section class="survey-hero">
+  <div class="container">
+    <div class="survey-eyebrow">Free Assessment · 3 Minutes · Instant Results</div>
+    <h1>AI Revenue Readiness Assessment</h1>
+    <p>Answer 10 questions about your current revenue system. Get a personalized score, breakdown, and service recommendation — instantly.</p>
+  </div>
+</section>
+
+<!-- ═══════════════════ SURVEY SHELL ═══════════════════ -->
+<section class="section-light" style="padding-top:48px; padding-bottom:80px;">
+  <div class="container">
+
+    <div class="survey-shell" id="surveyShell">
+
+      <!-- Progress Bar -->
+      <div class="survey-progress-bar">
+        <div class="survey-progress-fill" id="progressFill" style="width:0%"></div>
+      </div>
+      <div class="survey-progress-text">
+        <span id="progressLabel">Question <strong>1</strong> of 10</span>
+        <span id="progressPct">0% complete</span>
+      </div>
+
+      <!-- Question Container -->
+      <div id="questionContainer"></div>
+
+      <!-- Navigation -->
+      <div class="survey-nav" id="surveyNav">
+        <button class="btn btn-outline-white" id="btnBack" onclick="goBack()"
+          style="background:transparent; border-color:var(--border); color:var(--text-muted);"
+          disabled>← Back</button>
+        <div class="survey-nav-right">
+          <span id="qCounter" style="font-size:.83rem; color:var(--text-muted);">1 / 10</span>
+          <button class="btn btn-navy" id="btnNext" onclick="goNext()" disabled>Next →</button>
+        </div>
+      </div>
+
+      <!-- Contact Step -->
+      <div id="contactStep">
+        <h2>Almost There — Where Should We Send Your Results?</h2>
+        <p>Enter your details to receive your personalized AI Readiness Score and service recommendation by email.</p>
+        <form id="contactStepForm">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="csFirstName">First Name *</label>
+              <input type="text" id="csFirstName" placeholder="Jane" required>
+            </div>
+            <div class="form-group">
+              <label for="csLastName">Last Name *</label>
+              <input type="text" id="csLastName" placeholder="Smith" required>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="csEmail">Work Email *</label>
+            <input type="email" id="csEmail" placeholder="jane@company.com" required>
+          </div>
+          <div class="form-group">
+            <label for="csCompany">Company Name *</label>
+            <input type="text" id="csCompany" placeholder="Acme Corp" required>
+          </div>
+          <div class="form-group">
+            <label for="csTitle">Job Title</label>
+            <input type="text" id="csTitle" placeholder="VP of Sales">
+          </div>
+          <div class="form-privacy">
+            <input type="checkbox" id="csPrivacy" required>
+            <label for="csPrivacy">I agree to receive my assessment results and occasional insights from Precision Growth Advisors. No spam. Unsubscribe any time.</label>
+          </div>
+          <button type="button" class="btn btn-gold btn-full btn-lg" onclick="handleSubmit()">See My Results →</button>
+          <div style="text-align:center; margin-top:12px;">
+            <button type="button" class="retake-btn" onclick="goBack()">← Back to last question</button>
+          </div>
+        </form>
+      </div>
+
+      <!-- Results Step -->
+      <div id="resultsStep">
+
+        <div class="results-header">
+          <h2>Your AI Readiness Results</h2>
+          <p class="results-sub">Based on your answers, here's your personalized revenue system assessment.</p>
+
+          <div class="score-ring-wrap" style="margin: 0 auto 12px;">
+            <svg width="140" height="140" viewBox="0 0 140 140">
+              <circle class="score-ring-bg" cx="70" cy="70" r="52" fill="none" stroke-width="12"/>
+              <circle class="score-ring-fill" id="scoreRingFill"
+                cx="70" cy="70" r="52" fill="none" stroke-width="12"
+                stroke-dasharray="326.7"
+                stroke-dashoffset="326.7"/>
+            </svg>
+            <div style="display:flex; flex-direction:column; align-items:center; z-index:1;">
+              <span class="score-number-display" id="scoreDisplay">0</span>
+              <span class="score-max">/50</span>
+            </div>
+          </div>
+
+          <div id="tierBadgeWrap">
+            <span class="tier-badge" id="tierBadge"></span>
+          </div>
+          <div class="tier-title" id="tierTitle"></div>
+          <p class="tier-desc" id="tierDesc"></p>
+        </div>
+
+        <div class="results-body">
+
+          <!-- Breakdown Bars -->
+          <div class="breakdown-section">
+            <h3>Score Breakdown by Category</h3>
+            <div class="breakdown-bars" id="breakdownBars"></div>
+          </div>
+
+          <!-- Recommendation -->
+          <div class="rec-block" id="recBlock">
+            <h4 id="recHeading"></h4>
+            <p id="recBody"></p>
+          </div>
+
+          <!-- Email Confirm -->
+          <div class="email-confirm" id="emailConfirm">
+            ✓ Your full results are being sent to <strong id="emailConfirmAddr"></strong>
+          </div>
+
+          <!-- CTA Block -->
+          <div class="results-cta-block">
+            <h3>Ready to Build Your Revenue System?</h3>
+            <p>Schedule a free 30-minute call with Dave to review your results and map out the highest-impact next steps for your business.</p>
+            <div class="results-cta-buttons">
+              <a href="https://calendly.com/dave-precisiongrowthadv/30min" target="_blank" rel="noopener" class="btn btn-gold btn-lg">Schedule a Free Strategy Call</a>
+              <a class='btn btn-outline-white' href='/services'>View Services</a>
+            </div>
+          </div>
+
+          <button class="retake-btn" onclick="retakeSurvey()">↺ Retake the Assessment</button>
+
+        </div>
+      </div>
+
+    </div><!-- /survey-shell -->
+
+  </div>
+</section>
+
+<!-- ═══════════════════ FOOTER ═══════════════════ -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="brand-name">Precision Growth Advisors, LLC</div>
+        <div class="brand-tag">Building AI-Enhanced Revenue Systems</div>
+        <p>We help B2B companies replace unpredictable revenue with systematic, AI-powered growth engines that scale without heroic effort.</p>
+        <div class="footer-email">
+          <a href="mailto:dave@precisiongrowthadv.com">dave@precisiongrowthadv.com</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Services</h4>
+        <ul>
+          <li><a href='/services#audit'>Revenue Audit</a></li>
+          <li><a href='/services#sprint'>Revenue Sprint</a></li>
+          <li><a href='/services#advisory'>Revenue Advisory</a></li>
+          <li><a href='/services'>AI Agent Deployment</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Company</h4>
+        <ul>
+          <li><a href='/about'>About Dave Winkle</a></li>
+          <li><a href='/results'>Results &amp; Case Studies</a></li>
+          <li><a href='/survey'>AI Readiness Assessment</a></li>
+          <li><a href='/contact'>Get In Touch</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 Precision Growth Advisors, LLC. All rights reserved.</p>
+      <p><a href="mailto:dave@precisiongrowthadv.com">dave@precisiongrowthadv.com</a></p>
+    </div>
+  </div>
+</footer>
+
+<script>
+// ═══════════════════════════════════════════════════════════════
+//  EMAILJS CONFIGURATION — See emailjs_setup_guide.md
+// ═══════════════════════════════════════════════════════════════
+const EMAILJS_PUBLIC_KEY        = 'gUsMzu_Bbe_C8ONWt';
+const EMAILJS_SERVICE_ID        = 'service_lcjdalq';
+const EMAILJS_TEMPLATE_ID       = 'template_p89oqke';       // Respondent results email
+const EMAILJS_ADMIN_TEMPLATE_ID = 'template_ksxwr0p'; // Lead notification → Dave
+
+// Initialize EmailJS
+(function() {
+  emailjs.init({ publicKey: EMAILJS_PUBLIC_KEY });
+})();
+
+// ═══════════════════════════════════════════════════════════════
+//  QUESTIONS ARRAY
+// ═══════════════════════════════════════════════════════════════
+const questions = [
+  {
+    id: 'q1',
+    category: 'ICP & Targeting',
+    icon: '🎯',
+    text: 'How well-defined is your Ideal Customer Profile (ICP)?',
+    options: [
+      { value: 1, label: 'We target anyone who might buy — no formal ICP definition' },
+      { value: 2, label: 'We have a rough sense of who we sell to, but it\'s not documented' },
+      { value: 3, label: 'We have a documented ICP but don\'t consistently use it to filter leads' },
+      { value: 4, label: 'We have a clear ICP and use it to prioritize outreach and deals' },
+      { value: 5, label: 'We have a data-validated ICP with AI signal scoring and real-time monitoring' }
+    ],
+    tips: [
+      null,
+      `You're casting too wide a net, which burns budget and time on the wrong accounts. <strong>Quick win:</strong> List your last 5 closed-won deals and write down what they had in common — industry, company size, buyer title, and top pain point. That pattern is your ICP starting point. <em>Best practice: a data-validated ICP with AI signal scoring surfaces ready-to-buy accounts before competitors reach them.</em>`,
+      `Your buyer intuition is a real asset — it just needs to be documented before it can scale across your team. <strong>Quick win:</strong> Write your ICP on a single page (industry, company size, buyer title, top pain point) and share it this week. <em>Best practice: a validated ICP with specific firmographic criteria automatically filters out the majority of wrong-fit leads at the top of your funnel.</em>`,
+      `Having a documented ICP is a genuine advantage. The gap is that you're not using it consistently to filter day-to-day decisions. <strong>Quick win:</strong> Add an 'ICP fit score' field to your CRM and require reps to complete it before any deal moves past the first meeting. <em>Best practice: AI signal monitoring surfaces in-ICP accounts showing active buying signals before your competitors reach them.</em>`,
+      `You're operating at a high level here. The next upgrade: layer AI signal scoring onto your ICP — job change alerts, funding events, and tech stack triggers that surface accounts showing active buying intent before they reach out to you. This shifts you from reactive to predictive.`,
+      `You're at best practice. Keep refreshing your ICP quarterly as win/loss data accumulates — ideal customer profiles shift as products and markets evolve, and the best revenue teams evolve with them.`
+    ]
+  },
+  {
+    id: 'q2',
+    category: 'Messaging & Positioning',
+    icon: '💬',
+    text: 'How consistent and effective is your sales messaging across your team?',
+    options: [
+      { value: 1, label: 'Every rep says something different — no shared messaging framework' },
+      { value: 2, label: 'We have some shared talking points but reps mostly wing it' },
+      { value: 3, label: 'We have a messaging framework but it\'s not tested or consistently used' },
+      { value: 4, label: 'We have proven messaging that reps follow with regular coaching and updates' },
+      { value: 5, label: 'Our messaging is AI-personalized per segment, tested continuously, and converts predictably' }
+    ],
+    tips: [
+      null,
+      `Inconsistent messaging is invisible revenue loss — your best approach dies when your top rep leaves. <strong>Quick win:</strong> Record your best performer on their next 3 calls, transcribe them, and extract the language patterns that land. That's your messaging starting point. <em>Best practice: AI-personalized messaging tested continuously against real response data, so your best pitch scales across every rep.</em>`,
+      `Shared talking points are better than nothing, but inconsistency between reps means deals are slipping that shouldn't. <strong>Quick win:</strong> Build a 1-page messaging matrix: top 3 buyer personas, each one's #1 pain, and your strongest proof point for each. <em>Best practice: proven messaging frameworks reps use consistently, coached on regularly, and updated as markets shift.</em>`,
+      `You have messaging infrastructure — the gap is that it's untested and therefore unmeasurable. <strong>Quick win:</strong> A/B test two different subject lines on your next 50 outbound emails and let response data — not opinion — guide your next update. <em>Best practice: AI-personalized messaging by segment, A/B tested continuously against real conversion data.</em>`,
+      `Strong messaging foundation. The best-in-class upgrade: AI-assisted personalization by segment — different pain emphasis for enterprise vs. mid-market, or by vertical — so your messaging adapts automatically without rep effort.`,
+      `You're at best practice. The next frontier is real-time competitive message adaptation — updating your positioning as market conditions shift, with AI monitoring competitive moves continuously so you're never caught flat-footed.`
+    ]
+  },
+  {
+    id: 'q3',
+    category: 'Pipeline Management',
+    icon: '📊',
+    text: 'How well do your pipeline stages reflect actual buyer behavior?',
+    options: [
+      { value: 1, label: 'Our CRM stages are default — they don\'t match how we actually sell' },
+      { value: 2, label: 'We\'ve customized stages but they\'re not consistently maintained by reps' },
+      { value: 3, label: 'Stages are defined and mostly clean but deal progression is manual and inconsistent' },
+      { value: 4, label: 'Stages are buyer-aligned with clear exit criteria and regular inspection' },
+      { value: 5, label: 'Stages are fully optimized with AI-verified deal health and automated progression tracking' }
+    ],
+    tips: [
+      null,
+      `Default CRM stages create false confidence — deals look healthy until they suddenly don't. <strong>Quick win:</strong> Audit your last 10 lost deals and identify which stage they most commonly stalled in. That's your biggest pipeline process gap and the right place to start fixing. <em>Best practice: buyer-aligned stages with AI-verified deal health and automated progression tracking.</em>`,
+      `Custom stages are real progress — but without clear exit criteria, deals pile up at whatever stage gives reps the most wiggle room. <strong>Quick win:</strong> Define 3 specific exit criteria for your top 2 pipeline stages and review compliance in your next team meeting. <em>Best practice: buyer-aligned stages with clear exit criteria and a weekly deal inspection cadence.</em>`,
+      `You have structure — the gap is manual enforcement creating inconsistency between reps. <strong>Quick win:</strong> Build a weekly pipeline review cadence where every deal requires a documented next step with a date. Deals without one get flagged and addressed immediately. <em>Best practice: AI-based deal health scoring that flags at-risk deals based on engagement signals — not just rep judgment.</em>`,
+      `Excellent pipeline discipline. The next upgrade: AI-based deal health scoring that flags stagnating deals based on engagement signals and activity gaps before they become losses — proactive risk management instead of reactive damage control.`,
+      `You're at best practice. Maintain it by reviewing stage-to-stage conversion rates quarterly — when win rates shift, your exit criteria and coaching priorities should update to match.`
+    ]
+  },
+  {
+    id: 'q4',
+    category: 'Forecasting',
+    icon: '📈',
+    text: 'How accurate is your quarterly revenue forecast?',
+    options: [
+      { value: 1, label: 'We don\'t have a formal forecast — it\'s gut feel from leadership' },
+      { value: 2, label: 'We submit a forecast but it regularly misses by 25%+ of actual' },
+      { value: 3, label: 'We forecast but miss by 15–25% — it\'s directionally useful but not reliable' },
+      { value: 4, label: 'We forecast consistently within 10–15% of actual by mid-quarter' },
+      { value: 5, label: 'Our AI-assisted forecast is within 5% of actual — leadership plans business around it' }
+    ],
+    tips: [
+      null,
+      `Without a forecast, you're managing toward a number you can't see. <strong>Quick win:</strong> This week, list every deal over your average deal size, assign it a close date, and attach a probability (conservative: 25%, likely: 60%, confident: 85%). That's forecast v1 — imperfect but infinitely better than gut feel. <em>Best practice: AI-assisted forecasting within 5% of actual that leadership plans the entire business around.</em>`,
+      `A forecast that misses by 25%+ creates planning decisions built on sand. <strong>Quick win:</strong> Start separating 'commit' deals (high confidence) from 'upside' deals (possible), and track your accuracy by category each quarter. Knowing which bucket you consistently miss in tells you exactly what behavior to change. <em>Best practice: consistent accuracy within 10–15% of actual by mid-quarter.</em>`,
+      `Directionally useful is real value — reliable is the goal. <strong>Quick win:</strong> After this quarter closes, spend 30 minutes reviewing which committed deals slipped and what they had in common. That pattern is your forecast accuracy gap to close. <em>Best practice: best/likely/worst scenario modeling so leadership can plan around the full probability range — not just one number.</em>`,
+      `Strong forecasting discipline. The next upgrade: model a best/likely/worst scenario so leadership can plan resourcing and investments around the full range — rather than betting everything on a single mid-point number that could go either way.`,
+      `You're at best practice. The next level: AI-assisted forecasting that updates in real time as deal engagement signals change — not just at your weekly review — so leadership always has the freshest possible picture.`
+    ]
+  },
+  {
+    id: 'q5',
+    category: 'AI & Automation',
+    icon: '🤖',
+    text: 'How much of your revenue workflow is automated or AI-assisted?',
+    options: [
+      { value: 1, label: 'Almost nothing — reps do everything manually including research, outreach, and CRM' },
+      { value: 2, label: 'We use basic automation (email sequences, CRM reminders) but no real AI' },
+      { value: 3, label: 'We\'ve experimented with AI tools (ChatGPT, etc.) but no systematic deployment' },
+      { value: 4, label: 'We have AI-assisted workflows for 2–3 parts of our revenue cycle' },
+      { value: 5, label: 'AI agents handle prospecting, outreach, CRM hygiene, and forecasting across our full cycle' }
+    ],
+    tips: [
+      null,
+      `Your reps are spending hours on tasks AI can complete in minutes. <strong>Quick win:</strong> This week, have every rep draft their next 5 prospect emails using AI assistance. It takes 10 minutes to start and most teams reclaim 3+ hours per week from day one alone. <em>Best practice: AI agents handling prospecting, outreach, CRM hygiene, and forecasting across the full revenue cycle.</em>`,
+      `Basic automation is a foundation — AI can go much further. <strong>Quick win:</strong> Identify the one task eating the most rep time each week (usually research or follow-up drafting) and run a 2-week test with an AI tool built specifically for that task. <em>Best practice: AI-assisted workflows covering at least 3–4 distinct parts of your revenue cycle, compounding efficiency gains.</em>`,
+      `You've experimented with AI but haven't systematized it — which means the value isn't compounding. <strong>Quick win:</strong> Pick one AI tool your team has already tried and make it mandatory for one specific workflow this quarter. Consistency turns experiments into measurable, reportable ROI. <em>Best practice: AI infrastructure deployed systematically across multiple revenue workflows with connected data flow.</em>`,
+      `Solid AI adoption. The next upgrade: connect your AI tools to each other so data flows automatically — a prospect enriched in one tool should populate your CRM without any manual entry, eliminating rework across your stack.`,
+      `You're at best practice. AI capabilities evolve rapidly — review your toolstack quarterly to ensure you're leveraging the latest capabilities before your competitors discover the same advantages.`
+    ]
+  },
+  {
+    id: 'q6',
+    category: 'Rep Efficiency',
+    icon: '⚡',
+    text: 'What percentage of your sales reps\' time is spent on actual selling activities?',
+    options: [
+      { value: 1, label: 'Less than 30% — most time goes to admin, research, and non-selling tasks' },
+      { value: 2, label: '30–40% — significant time lost to CRM updates, email prep, and admin' },
+      { value: 3, label: '40–50% — about half selling, half admin and support activities' },
+      { value: 4, label: '50–65% — reasonable selling time with some automation in place' },
+      { value: 5, label: '65%+ — AI handles most admin so reps focus almost entirely on selling' }
+    ],
+    tips: [
+      null,
+      `Paying sales salaries for admin work is the most expensive inefficiency in B2B revenue operations. <strong>Quick win:</strong> Have each rep track their time for one week across 4 buckets: selling, research, admin, other. The data will tell you exactly where to intervene first — and it's almost always a surprise. <em>Best practice: 65%+ selling time, with AI handling most administrative and research tasks automatically.</em>`,
+      `At 30–40% selling time, you're paying for sales capacity you're largely not getting. <strong>Quick win:</strong> Identify the top 2 admin tasks consuming the most rep time and commit to automating or delegating one of them this quarter — just one, done well. <em>Best practice: AI call summaries, automated CRM logging, and AI-assisted research eliminate the biggest time sinks without requiring reps to change their behavior.</em>`,
+      `About half selling, half overhead is better than average — but there's significant upside available from relatively straightforward changes. <strong>Quick win:</strong> Audit your CRM logging requirements. Most teams have reps manually entering data that could be captured automatically from email and calendar sync. Fixing this alone often frees 45–60 minutes per rep per day. <em>Best practice: AI handles most admin so reps focus almost entirely on selling conversations.</em>`,
+      `Good efficiency ratio. Best practice upgrade: deploy AI call summaries (Gong, Chorus, or Fireflies) so reps never manually write call notes again — typically saves 20–30 minutes per call and actually improves note accuracy and CRM hygiene simultaneously.`,
+      `You're at best practice. Keep benchmarking selling time quarterly — it tends to drift back toward admin without active measurement and accountability systems maintaining the discipline.`
+    ]
+  },
+  {
+    id: 'q7',
+    category: 'Customer Expansion',
+    icon: '🔄',
+    text: 'How proactive is your approach to customer retention and expansion?',
+    options: [
+      { value: 1, label: 'Reactive — we learn about churn risk when customers cancel or complain' },
+      { value: 2, label: 'We check in at renewal but have no early warning system for at-risk accounts' },
+      { value: 3, label: 'We have some health scoring but it\'s manual and not consistently acted on' },
+      { value: 4, label: 'We have automated health monitoring with proactive outreach triggered by signals' },
+      { value: 5, label: 'AI agents monitor all accounts in real time with churn prevention and expansion triggers' }
+    ],
+    tips: [
+      null,
+      `Reactive churn management is the most expensive revenue protection strategy available. <strong>Quick win:</strong> Pull your last 5 churned customers and identify what signal existed 60–90 days before they left. It's almost always visible in hindsight — your job is to catch it in real time going forward. <em>Best practice: AI agents monitoring all accounts with automated churn prevention and expansion triggers.</em>`,
+      `Renewal-only touchpoints leave both retention and expansion revenue on the table. <strong>Quick win:</strong> Define your top 3 at-risk signals — usage drop, champion departure, support ticket spike — and build a simple weekly tracker to surface any account hitting them. <em>Best practice: automated health monitoring with proactive, triggered outreach that responds to signals, not calendar dates.</em>`,
+      `You have health scoring but manual follow-through creates execution gaps between what you know and what you do. <strong>Quick win:</strong> Set up automated alerts in your CRM when any account hits a predefined risk threshold — remove the human dependency on remembering to check the dashboard. <em>Best practice: automated health monitoring with proactive outreach triggered automatically by risk signals.</em>`,
+      `Proactive approach is solid. Best practice upgrade: build a quarterly business review (QBR) process that explicitly includes expansion conversations in every account — not just health check-ins — so growth becomes a consistent part of every customer relationship.`,
+      `You're at best practice. The next frontier: AI-powered expansion signal detection that identifies which customers are most likely to expand before they raise their hand — so you're having the growth conversation before any competitor does.`
+    ]
+  },
+  {
+    id: 'q8',
+    category: 'Data & Analytics',
+    icon: '📋',
+    text: 'How data-driven are your revenue decisions?',
+    options: [
+      { value: 1, label: 'Decisions are mostly gut feel — we don\'t have reliable revenue data' },
+      { value: 2, label: 'We have data in our CRM but rarely use it systematically for decisions' },
+      { value: 3, label: 'We review pipeline reports regularly but struggle to turn data into action' },
+      { value: 4, label: 'We have dashboards and review them in weekly cadences to drive decisions' },
+      { value: 5, label: 'AI-powered revenue intelligence surfaces insights automatically and drives daily actions' }
+    ],
+    tips: [
+      null,
+      `Gut feel doesn't scale — and it doesn't survive leadership changes. <strong>Quick win:</strong> This week, pull one report from your CRM — even just 'deals closed last 90 days by rep' — and use it to drive one real decision. That's how data-driven culture starts: one decision at a time, consistently. <em>Best practice: AI-powered revenue intelligence that surfaces actionable insights automatically and drives daily team actions.</em>`,
+      `Data in a CRM nobody uses is just expensive noise. <strong>Quick win:</strong> Choose 3 metrics that matter most to your revenue goal and build a simple weekly dashboard showing only those. Suggested starting point: pipeline added, pipeline closed, and forecast vs. actual. <em>Best practice: dashboards reviewed in structured weekly cadences with decisions and actions tied directly to the data.</em>`,
+      `You're reviewing data but struggling to translate it into action — a gap that's more common than most leaders admit. <strong>Quick win:</strong> In your next pipeline review, require every insight to generate an explicit action: who does what, by when. Data without accountability attached is just reporting. <em>Best practice: AI-powered intelligence that surfaces insights automatically so your team acts on data, not on what they remember from last week's meeting.</em>`,
+      `Strong data culture. Best practice upgrade: move from descriptive analytics (what happened) to predictive analytics (what will happen) — start by analyzing which specific deal attributes most strongly correlate with your closed-won outcomes.`,
+      `You're at best practice. Keep investing in data quality — AI models are only as accurate as the underlying data they're built on, and data quality compounds in value over time.`
+    ]
+  },
+  {
+    id: 'q9',
+    category: 'Outbound & Prospecting',
+    icon: '🚀',
+    text: 'How systematic is your outbound prospecting engine?',
+    options: [
+      { value: 1, label: 'No formal outbound — reps build their own lists and outreach ad hoc' },
+      { value: 2, label: 'We have some outbound but it\'s inconsistent and manual across reps' },
+      { value: 3, label: 'We have outreach sequences but they\'re generic and not frequently updated' },
+      { value: 4, label: 'We have multi-channel sequences with testing and regular optimization' },
+      { value: 5, label: 'AI agents handle prospect identification, research, personalization, and sequence execution' }
+    ],
+    tips: [
+      null,
+      `Ad hoc outbound produces ad hoc pipeline — unpredictable by design. <strong>Quick win:</strong> Build a shared ICP prospect list of 50 accounts this week, assign 5 per rep, and require 3 documented touch attempts before removing any account from active pursuit. Structure first, volume second. <em>Best practice: AI agents handling prospect identification, research, personalization, and sequence execution at scale.</em>`,
+      `Inconsistent outbound is the leading cause of inconsistent pipeline — the revenue you need and the revenue you get are directly correlated to the outbound discipline you maintain. <strong>Quick win:</strong> Implement one shared outreach sequence — even a simple 4-email, 2-week cadence — and require all reps to use it for 30 days before any customization. Consistency first, personalization second. <em>Best practice: multi-channel sequences with regular testing and continuous optimization.</em>`,
+      `You have sequences but they've gone stale — and stale sequences produce stale results. <strong>Quick win:</strong> Pull open and reply rates for your last 100 outbound emails by subject line. Rewrite your 2 worst performers this week. Fresh copy on existing infrastructure is the fastest outbound win available to you right now. <em>Best practice: multi-channel sequences that are continuously tested and optimized against real engagement data.</em>`,
+      `Multi-channel with testing is best practice adjacent. The next upgrade: add LinkedIn touchpoints to your existing email sequences and measure which channel combinations drive the highest reply-to-meeting conversion rate for your specific ICP.`,
+      `You're at best practice. The next level: intent data overlays — third-party buying signals that tell you which ICP accounts are actively researching solutions like yours right now, so your outbound lands when buying intent is highest.`
+    ]
+  },
+  {
+    id: 'q10',
+    category: 'Leadership & Strategy',
+    icon: '🏆',
+    text: 'How confident is your leadership team in your current revenue system?',
+    options: [
+      { value: 1, label: 'Not confident — we know something is broken but don\'t know what to fix first' },
+      { value: 2, label: 'Somewhat concerned — we have plans but execution is inconsistent' },
+      { value: 3, label: 'Cautiously optimistic — we\'re making progress but results are still unpredictable' },
+      { value: 4, label: 'Confident — our system works and we\'re optimizing to accelerate growth' },
+      { value: 5, label: 'Highly confident — our revenue system is a competitive advantage we\'re actively expanding' }
+    ],
+    tips: [
+      null,
+      `Knowing something is broken is actually the most important starting point — most companies don't even get that far honestly. <strong>Quick win:</strong> Get leadership together for 60 minutes and answer one question: "What is the single biggest reason we lose deals we should win?" Alignment on the problem is the prerequisite to solving it. <em>Best practice: a revenue system documented and systematized well enough that it scales without dependence on any individual's heroic effort.</em>`,
+      `Plans without consistent execution produce whiplash instead of results. <strong>Quick win:</strong> Identify the one revenue initiative that, if executed well this quarter, would have the largest impact on your number — then make that singular priority visible, protected, and held accountable weekly. <em>Best practice: leadership confidence backed by systematic, AI-powered revenue processes that deliver predictable outcomes.</em>`,
+      `Cautious optimism is actually a healthy signal — it means you're measuring reality instead of hoping. <strong>Quick win:</strong> Set one specific revenue predictability benchmark for next quarter (e.g., "forecast within 10% of actual by week 4") and track it weekly. What gets measured gets improved. <em>Best practice: a revenue system so strong it's a genuine competitive advantage you're actively expanding into new markets.</em>`,
+      `Leadership confidence is a revenue multiplier — it attracts better talent and enables bigger strategic bets. Best practice upgrade: document your revenue system thoroughly enough that it can scale without dependence on any individual's heroic effort. Build the system, not the hero.`,
+      `You're at best practice. The next challenge: building defensible AI capability. As AI tools become widely accessible, your competitive advantage must come from how you deploy and integrate them — the quality of your system, not just the fact that you use AI at all.`
+    ]
+  }
+];
+
+// ═══════════════════════════════════════════════════════════════
+//  STATE
+// ═══════════════════════════════════════════════════════════════
+let currentQ = 0;
+let answers  = {};   // { q1: 3, q2: 5, ... }
+let userData = {};   // { firstName, lastName, email, company, title }
+
+// ═══════════════════════════════════════════════════════════════
+//  RENDER QUESTION
+// ═══════════════════════════════════════════════════════════════
+function renderQuestion(index) {
+  const q    = questions[index];
+  const pct  = Math.round((index / questions.length) * 100);
+  const saved = answers[q.id];
+
+  // Update progress
+  document.getElementById('progressFill').style.width = pct + '%';
+  document.getElementById('progressLabel').innerHTML =
+    'Question <strong>' + (index + 1) + '</strong> of ' + questions.length;
+  document.getElementById('progressPct').textContent = pct + '% complete';
+  document.getElementById('qCounter').textContent = (index + 1) + ' / ' + questions.length;
+
+  // Build options HTML
+  const optionsHTML = q.options.map((opt, i) => `
+    <button class="option-btn ${saved === opt.value ? 'selected' : ''}"
+      onclick="selectAnswer(${opt.value}, this, '${q.id}')"
+      data-value="${opt.value}">
+      ${opt.label}
+    </button>
+  `).join('');
+
+  document.getElementById('questionContainer').innerHTML = `
+    <div class="question-icon">${q.icon}</div>
+    <div class="question-category">${q.category}</div>
+    <div class="question-text">${q.text}</div>
+    <div class="option-buttons">${optionsHTML}</div>
+  `;
+
+  // Update nav buttons
+  const btnBack = document.getElementById('btnBack');
+  const btnNext = document.getElementById('btnNext');
+  btnBack.disabled = index === 0;
+  btnNext.disabled = !saved;
+
+  if (index === questions.length - 1) {
+    btnNext.textContent = 'Get My Results →';
+  } else {
+    btnNext.textContent = 'Next →';
+  }
+
+  // Show/hide sections
+  document.getElementById('questionContainer').style.display = 'block';
+  document.getElementById('surveyNav').style.display = 'flex';
+  document.getElementById('contactStep').style.display = 'none';
+  document.getElementById('resultsStep').style.display = 'none';
+}
+
+// ═══════════════════════════════════════════════════════════════
+//  SELECT ANSWER
+// ═══════════════════════════════════════════════════════════════
+function selectAnswer(value, el, qId) {
+  // Deselect all options in this question
+  document.querySelectorAll('.option-btn').forEach(btn => btn.classList.remove('selected'));
+  el.classList.add('selected');
+  answers[qId] = value;
+  document.getElementById('btnNext').disabled = false;
+}
+
+// ═══════════════════════════════════════════════════════════════
+//  NAVIGATION
+// ═══════════════════════════════════════════════════════════════
+function goNext() {
+  const q = questions[currentQ];
+  if (!answers[q.id]) return; // shouldn't happen but guard
+
+  if (currentQ === questions.length - 1) {
+    showContactStep();
+    return;
+  }
+  currentQ++;
+  renderQuestion(currentQ);
+}
+
+function goBack() {
+  if (document.getElementById('contactStep').style.display === 'block') {
+    renderQuestion(currentQ);
+    return;
+  }
+  if (currentQ > 0) {
+    currentQ--;
+    renderQuestion(currentQ);
+  }
+}
+
+// ═══════════════════════════════════════════════════════════════
+//  CONTACT STEP
+// ═══════════════════════════════════════════════════════════════
+function showContactStep() {
+  document.getElementById('questionContainer').style.display = 'none';
+  document.getElementById('surveyNav').style.display = 'none';
+  document.getElementById('contactStep').style.display = 'block';
+  document.getElementById('resultsStep').style.display = 'none';
+
+  // Update progress bar to 100%
+  document.getElementById('progressFill').style.width = '100%';
+  document.getElementById('progressLabel').innerHTML = 'Almost done!';
+  document.getElementById('progressPct').textContent = '100% complete';
+}
+
+// ═══════════════════════════════════════════════════════════════
+//  HANDLE SUBMIT
+// ═══════════════════════════════════════════════════════════════
+function handleSubmit() {
+  const firstName = document.getElementById('csFirstName').value.trim();
+  const lastName  = document.getElementById('csLastName').value.trim();
+  const email     = document.getElementById('csEmail').value.trim();
+  const company   = document.getElementById('csCompany').value.trim();
+  const title     = document.getElementById('csTitle').value.trim();
+  const privacy   = document.getElementById('csPrivacy').checked;
+
+  if (!firstName || !lastName || !email || !company || !privacy) {
+    alert('Please fill in all required fields and accept the privacy agreement.');
+    return;
+  }
+
+  userData = { firstName, lastName, email, company, title };
+
+  const score = calculateScore();
+  const tier  = getTier(score);
+
+  saveLeadBackup(score, tier);
+  sendEmails(score, tier);
+  showResults(score, tier);
+}
+
+// ═══════════════════════════════════════════════════════════════
+//  CALCULATE SCORE
+// ═══════════════════════════════════════════════════════════════
+function calculateScore() {
+  return Object.values(answers).reduce((sum, val) => sum + val, 0);
+}
+
+// ═══════════════════════════════════════════════════════════════
+//  GET TIER
+// ═══════════════════════════════════════════════════════════════
+function getTier(score) {
+  if (score <= 19) {
+    return {
+      label: 'Early Stage',
+      color: '#e53e3e',
+      badgeBg: 'rgba(229,62,62,.15)',
+      badgeColor: '#c53030',
+      title: 'Revenue System Foundation Needed',
+      description: 'Your revenue operation is largely manual and reactive. The good news: you have enormous upside. A structured Revenue Audit followed by a Sprint can transform your results within 6–8 weeks.',
+      recommendation: {
+        heading: 'Recommended: Revenue Audit + Sprint',
+        body: 'Start with our 2-week Revenue Audit to precisely identify your biggest levers, then move into a Revenue Sprint to build your AI-enhanced foundation. Companies at this stage typically see the fastest and most dramatic improvements.'
+      }
+    };
+  } else if (score <= 29) {
+    return {
+      label: 'Developing',
+      color: '#dd6b20',
+      badgeBg: 'rgba(221,107,32,.15)',
+      badgeColor: '#c05621',
+      title: 'Solid Foundation, Significant Gaps',
+      description: 'You have some systems in place but significant gaps in AI adoption, pipeline discipline, or forecasting accuracy are holding your revenue potential back. A focused Sprint can close these gaps rapidly.',
+      recommendation: {
+        heading: 'Recommended: Revenue Sprint',
+        body: 'Your team has the foundation but needs AI infrastructure to unlock the next level. An 8-week Revenue Sprint will deploy AI agents across your pipeline gaps, build forecast reliability, and free your reps to sell more.'
+      }
+    };
+  } else if (score <= 39) {
+    return {
+      label: 'Progressing',
+      color: '#d69e2e',
+      badgeBg: 'rgba(214,158,46,.15)',
+      badgeColor: '#b7791f',
+      title: 'Good Systems, Ready for AI Acceleration',
+      description: 'You\'ve built solid revenue infrastructure and your team is disciplined. Now is the time to layer in AI to multiply your output, sharpen your forecast, and find the expansion revenue hiding in your customer base.',
+      recommendation: {
+        heading: 'Recommended: Targeted Sprint or Advisory',
+        body: 'With your existing foundation, a focused Revenue Sprint on your top 2–3 gaps — or an ongoing Revenue Advisory engagement — will deliver the biggest ROI. Let\'s talk about where AI can add the most leverage in your specific system.'
+      }
+    };
+  } else {
+    return {
+      label: 'Advanced',
+      color: '#38a169',
+      badgeBg: 'rgba(56,161,105,.15)',
+      badgeColor: '#276749',
+      title: 'AI-Powered Revenue Machine',
+      description: 'Your revenue system is operating at a high level. You\'re using AI across multiple parts of your cycle and seeing predictable results. A strategic Advisory partnership can help you stay ahead of the curve as AI capabilities evolve.',
+      recommendation: {
+        heading: 'Recommended: Revenue Advisory',
+        body: 'At this level, a monthly Revenue Advisory retainer keeps your AI systems optimized, helps you identify emerging opportunities, and gives you a senior strategy partner as you scale into new markets or segments.'
+      }
+    };
+  }
+}
+
+// ═══════════════════════════════════════════════════════════════
+//  SEND EMAILS (EmailJS)
+// ═══════════════════════════════════════════════════════════════
+function sendEmails(score, tier) {
+
+  // Score-to-color mapping for bar accents in the email
+  const barColors = ['', '#e53e3e', '#dd6b20', '#d69e2e', '#3182ce', '#38a169'];
+
+  // Build per-question tips HTML block for the respondent email
+  const questionTipsHTML = questions.map(q => {
+    const val   = answers[q.id] || 0;
+    const opt   = q.options.find(o => o.value === val);
+    const tip   = q.tips[val] || '';
+    const color = barColors[val] || '#999';
+    const stars = '★'.repeat(val) + '☆'.repeat(5 - val);
+    return `
+      <div style="margin-bottom:20px;padding:16px 18px;border-left:4px solid ${color};background:#f8faff;border-radius:0 8px 8px 0;">
+        <div style="font-weight:700;color:#0d1b2a;margin-bottom:5px;font-size:15px;">${q.icon} ${q.category} &mdash; ${val}/5 &nbsp;<span style="color:${color};font-size:13px;">${stars}</span></div>
+        <div style="color:#666;font-size:13px;margin-bottom:10px;font-style:italic;">"${opt ? opt.label : 'N/A'}"</div>
+        <div style="color:#2d3748;font-size:14px;line-height:1.65;">${tip}</div>
+      </div>`;
+  }).join('');
+
+  // ── Respondent email ──────────────────────────────────────────
+  const templateParams = {
+    to_email:            userData.email,
+    to_name:             userData.firstName + ' ' + userData.lastName,
+    first_name:          userData.firstName,
+    company:             userData.company,
+    title:               userData.title || 'N/A',
+    score:               score,
+    max_score:           50,
+    tier_label:          tier.label,
+    tier_title:          tier.title,
+    tier_desc:           tier.description,
+    rec_heading:         tier.recommendation.heading,
+    rec_body:            tier.recommendation.body,
+    question_tips_html:  questionTipsHTML,
+    calendly_link:       'https://calendly.com/dave-precisiongrowthadv/30min',
+    reply_to:            'dave@precisiongrowthadv.com'
+  };
+
+  emailjs.send(EMAILJS_SERVICE_ID, EMAILJS_TEMPLATE_ID, templateParams)
+    .then(() => console.log('Results email sent to respondent.'))
+    .catch(err => { console.error('EmailJS respondent error:', err); showEmailNotice(); });
+
+  // ── Admin notification → Dave ─────────────────────────────────
+  const adminParams = {
+    to_email:     'dave@precisiongrowthadv.com',
+    to_name:      'Dave',
+    lead_name:    userData.firstName + ' ' + userData.lastName,
+    lead_email:   userData.email,
+    lead_company: userData.company,
+    lead_title:   userData.title || 'N/A',
+    score:        score,
+    max_score:    50,
+    tier_label:   tier.label,
+    tier_title:   tier.title,
+    calendly_link:'https://calendly.com/dave-precisiongrowthadv/30min'
+  };
+
+  emailjs.send(EMAILJS_SERVICE_ID, EMAILJS_ADMIN_TEMPLATE_ID, adminParams)
+    .then(() => console.log('Lead notification sent to Dave.'))
+    .catch(err => console.error('EmailJS admin error:', err));
+}
+
+// ═══════════════════════════════════════════════════════════════
+//  SHOW RESULTS
+// ═══════════════════════════════════════════════════════════════
+
+// ═══════════════════════════════════════════════════════════════
+//  BACKUP LEAD CAPTURE + VISIBLE EMAIL-FAILURE NOTICE
+// ═══════════════════════════════════════════════════════════════
+function saveLeadBackup(score, tier) {
+  const data = {
+    'form-name': 'survey-leads',
+    first_name: userData.firstName, last_name: userData.lastName, email: userData.email,
+    company: userData.company, title: userData.title || '', score: score + '/50', tier: tier.label
+  };
+  fetch('/', {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+    body: new URLSearchParams(data).toString()
+  }).catch(err => console.error('Backup lead capture error:', err));
+}
+
+function showEmailNotice() {
+  if (document.getElementById('emailNotice')) return;
+  const n = document.createElement('div');
+  n.id = 'emailNotice';
+  n.setAttribute('role', 'status');
+  n.style.cssText = 'position:fixed;left:50%;bottom:20px;transform:translateX(-50%);max-width:560px;width:calc(100% - 32px);background:#1e3870;color:#fff;padding:14px 18px;border-radius:8px;border-left:5px solid #c9a227;box-shadow:0 6px 20px rgba(0,0,0,.25);font:15px/1.45 Inter,sans-serif;z-index:9999';
+  n.textContent = "We couldn't email your results just now. They're shown on this page, so save or print it. Dave has your details and will follow up, or email dave@precisiongrowthadv.com.";
+  const x = document.createElement('button');
+  x.textContent = '×'; x.setAttribute('aria-label', 'Close');
+  x.style.cssText = 'margin-left:12px;background:none;border:0;color:#fff;font-size:20px;cursor:pointer;float:right;line-height:1';
+  x.onclick = () => n.remove();
+  n.prepend(x);
+  document.body.appendChild(n);
+}
+
+function showResults(score, tier) {
+  // Hide other sections
+  document.getElementById('questionContainer').style.display = 'none';
+  document.getElementById('surveyNav').style.display = 'none';
+  document.getElementById('contactStep').style.display = 'none';
+  document.getElementById('resultsStep').style.display = 'block';
+
+  // Progress bar
+  document.getElementById('progressFill').style.width = '100%';
+  document.getElementById('progressLabel').innerHTML = 'Assessment Complete!';
+  document.getElementById('progressPct').textContent = '100% complete';
+
+  // Tier badge
+  const tierBadge = document.getElementById('tierBadge');
+  tierBadge.textContent = tier.label;
+  tierBadge.style.background = tier.badgeBg;
+  tierBadge.style.color = tier.badgeColor;
+
+  document.getElementById('tierTitle').textContent = tier.title;
+  document.getElementById('tierDesc').textContent = tier.description;
+
+  // Animate score ring
+  const circumference = 326.7;
+  const maxScore = 50;
+  const fillRatio = score / maxScore;
+  const dashOffset = circumference - (circumference * fillRatio);
+
+  const ringFill = document.getElementById('scoreRingFill');
+  ringFill.style.stroke = tier.color;
+  setTimeout(() => {
+    ringFill.style.strokeDashoffset = dashOffset;
+  }, 100);
+
+  // Animate score counter
+  const scoreDisplay = document.getElementById('scoreDisplay');
+  let current = 0;
+  const increment = score / 40;
+  const counter = setInterval(() => {
+    current = Math.min(current + increment, score);
+    scoreDisplay.textContent = Math.round(current);
+    if (current >= score) clearInterval(counter);
+  }, 25);
+
+  // Build breakdown bars
+  const breakdownEl = document.getElementById('breakdownBars');
+  breakdownEl.innerHTML = questions.map(q => {
+    const val = answers[q.id] || 0;
+    const pct = (val / 5) * 100;
+    return `
+      <div class="breakdown-bar">
+        <div class="breakdown-label">
+          <span>${q.icon} ${q.category}</span>
+          <span class="bar-score">${val}/5</span>
+        </div>
+        <div class="bar-track">
+          <div class="bar-fill" style="width:0%; background:${getBarColor(val)};"
+            data-target="${pct}"></div>
+        </div>
+      </div>
+    `;
+  }).join('');
+
+  // Animate bars
+  setTimeout(() => {
+    document.querySelectorAll('.bar-fill').forEach(bar => {
+      bar.style.width = bar.getAttribute('data-target') + '%';
+    });
+  }, 300);
+
+  // Recommendation
+  document.getElementById('recHeading').textContent = tier.recommendation.heading;
+  document.getElementById('recBody').textContent = tier.recommendation.body;
+
+  // Email confirm
+  document.getElementById('emailConfirmAddr').textContent = userData.email;
+
+  // Scroll to results
+  document.getElementById('resultsStep').scrollIntoView({ behavior: 'smooth', block: 'start' });
+}
+
+function getBarColor(val) {
+  if (val <= 1) return '#e53e3e';
+  if (val <= 2) return '#dd6b20';
+  if (val <= 3) return '#d69e2e';
+  if (val <= 4) return '#3182ce';
+  return '#38a169';
+}
+
+// ═══════════════════════════════════════════════════════════════
+//  RETAKE SURVEY
+// ═══════════════════════════════════════════════════════════════
+function retakeSurvey() {
+  currentQ = 0;
+  answers  = {};
+  userData = {};
+  document.getElementById('contactStepForm').reset();
+  document.getElementById('scoreRingFill').style.strokeDashoffset = '326.7';
+  renderQuestion(0);
+}
+
+// ═══════════════════════════════════════════════════════════════
+//  INIT
+// ═══════════════════════════════════════════════════════════════
+document.addEventListener('DOMContentLoaded', () => {
+  renderQuestion(0);
+
+  // Hamburger
+  const hamburger = document.getElementById('hamburger');
+  const mobileNav = document.getElementById('mobileNav');
+  hamburger.addEventListener('click', () => {
+    hamburger.classList.toggle('open');
+    mobileNav.classList.toggle('open');
+  });
+});
+</script>
+</body>
+</html>
