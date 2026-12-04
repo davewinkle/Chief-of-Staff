@@ -18,4 +18,4 @@
 ## Owed by the agent
 | What | Asked | Due | Status |
 |---|---|---|---|
-| Diagnose AI Readiness survey emails (EmailJS): keys and service valid; nothing delivered; waiting on EmailJS Email History or a test send | 2026-12-04 | 2026-12-05 | in progress |
+| Survey emails fixed 2026-12-04: Gmail grant reconnected in EmailJS; template subjects corrected. Remaining idea: visible error + backup lead capture on the page (needs site host) | 2026-12-04 | — | done (follow-up optional) |

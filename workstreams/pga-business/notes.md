@@ -23,3 +23,9 @@
 - Footer: website, email, BOOK A FREE STRATEGY CALL + Calendly link, (c) 2026 Precision Growth Advisors, LLC
 - Note: the website uses a different look (black/gold, Playfair). Use navy/gold for all PGA documents.
 | Jules (pilot 1) | Setup session 2026-12-03 5:00pm | First CoS build; founding client / testimonial. |
+
+## Website survey (precisiongrowthadv.com/survey)
+- Emails sent by EmailJS (service_lcjdalq; results template_p89oqke; lead alert template_ksxwr0p) through the PGA Gmail.
+- 2026-12-04 outage: "Gmail_API: Invalid grant", and the page hides send errors from visitors. Fix: EmailJS > Email Services > service > Disconnect, then Connect Account (tick "send email on your behalf").
+- Reconnect EmailJS after any Google password change or security reset.
+- Keep template subjects simple (one placeholder). A bad {{ }} anywhere in a template gives the subject "One or more dynamic variables are corrupted".
