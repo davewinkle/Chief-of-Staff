@@ -1,4 +1,5 @@
-# Setup checklist (v1.1, from pilot 1)
+# Setup checklist (v1.2, from pilot 1)
+Standard delivery: a Zoom call where the client shares their screen and the consultant guides.
 A person-facing PDF version lives in the PGA Drive folder. The agent uses this file to check progress.
 
 ## The 3 rules
@@ -13,20 +14,21 @@ A person-facing PDF version lives in the PGA Drive folder. The agent uses this f
 - [ ] List of tools, noting which login is the work account
 - [ ] 2–3 agent name ideas
 - [ ] **Download `Chief-of-Staff-Setup-Guide.md` to the desktop** (the .md file itself, not a Doc or PDF copy)
-- [ ] Consultant: kit ready, interview page copy shared (optional), setup guide sent
+- [ ] Consultant: Zoom booked; setup .md shared from Drive; checklist sent. Client joins from the computer they will use.
 
 ## B. During the session (45–60 min)
 - [ ] Rule 1: in Claude Code, not chat
 - [ ] Rule 2: Network access set to Full, and the session runs in the cloud ("Continue in Cloud" if it's local) (L14)
 - [ ] Rule 3: GitHub connected from Claude Code; Claude GitHub App authorized
 - [ ] Empty private repo created (no README); the app has access to it
-- [ ] Kit files loaded into the repo
 - [ ] Connectors added under the right (work) account, one account per connector (L5, L8)
-- [ ] **Drag the setup .md from the desktop into the Claude Code chat** and send: "Use this file to set up my chief of staff."
-- [ ] Session started with the repo selected: "Read CLAUDE.md and start onboarding."
+- [ ] New Claude Code session started with the repo selected (cloud, network Full)
+- [ ] **Drag the setup .md from the desktop into the chat** and send: "Use this file to set up my chief of staff." Claude creates every repo file (CLAUDE.md, onboarding.md, playbooks...) from it, then starts the interview. No separate kit loading.
 - [ ] Agent named; connector check shows PASS **and** the right account for every source
 - [ ] Safety settings confirmed (send, delete and share are blocked)
 - [ ] Session renamed and pinned on every device
+
+> **Alternative (B):** the consultant loads the kit files into the client repo (needs collaborator access). Skip the drag and send "Read CLAUDE.md and start onboarding."
 
 ## C. After the session
 - [ ] Interview finished (day 1–2) · routines live (day 2–3) · week-1 feedback · day-14 tune-up · day-30 handover and testimonial
