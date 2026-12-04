@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Services | Precision Growth Advisors</title>
+  <meta name="description" content="Revenue Audit, Revenue Sprint, and Revenue Advisory services from Precision Growth Advisors — plus AI agent deployment across your full revenue cycle.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- ═══════════════════ NAVBAR ═══════════════════ -->
+<nav class="navbar">
+  <div class="container">
+    <div class="navbar-inner">
+      <a class='navbar-brand' href='/'>
+        <span class="navbar-logo">
+          <svg width="42" height="42" viewBox="0 0 42 42" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <radialGradient id="circleGrad" cx="50%" cy="50%" r="50%">
+                <stop offset="0%" stop-color="#1a1200"/>
+                <stop offset="100%" stop-color="#0d0900"/>
+              </radialGradient>
+              <linearGradient id="ringGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#f0d060"/>
+                <stop offset="40%" stop-color="#c9a227"/>
+                <stop offset="100%" stop-color="#a07818"/>
+              </linearGradient>
+              <linearGradient id="arrowGrad" x1="0%" y1="100%" x2="100%" y2="0%">
+                <stop offset="0%" stop-color="#c9a227"/>
+                <stop offset="50%" stop-color="#f0d060"/>
+                <stop offset="100%" stop-color="#c9a227"/>
+              </linearGradient>
+              <linearGradient id="barGrad" x1="0%" y1="100%" x2="0%" y2="0%">
+                <stop offset="0%" stop-color="#a07818"/>
+                <stop offset="100%" stop-color="#f0d060"/>
+              </linearGradient>
+            </defs>
+            <circle cx="21" cy="21" r="19.5" stroke="url(#ringGrad)" stroke-width="2.5" fill="url(#circleGrad)"/>
+            <circle cx="21" cy="21" r="16.5" stroke="#c9a227" stroke-width="0.6" fill="none" opacity="0.4"/>
+            <polygon points="13,9.5 13.7,11.7 16,11.7 14.2,13 14.9,15.2 13,13.9 11.1,15.2 11.8,13 10,11.7 12.3,11.7" fill="#c9a227" opacity="0.9"/>
+            <polygon points="9,14.5 9.5,16.1 11.2,16.1 9.85,17.1 10.35,18.7 9,17.7 7.65,18.7 8.15,17.1 6.8,16.1 8.5,16.1" fill="#c9a227" opacity="0.8" transform="scale(0.75) translate(3,6)"/>
+            <polygon points="9,14.5 9.5,16.1 11.2,16.1 9.85,17.1 10.35,18.7 9,17.7 7.65,18.7 8.15,17.1 6.8,16.1 8.5,16.1" fill="#c9a227" opacity="0.7" transform="scale(0.65) translate(5,16)"/>
+            <polygon points="9,14.5 9.5,16.1 11.2,16.1 9.85,17.1 10.35,18.7 9,17.7 7.65,18.7 8.15,17.1 6.8,16.1 8.5,16.1" fill="#c9a227" opacity="0.6" transform="scale(0.5) translate(2,28)"/>
+            <rect x="20" y="27" width="2.5" height="5" fill="url(#barGrad)" rx="0.3"/>
+            <rect x="23.2" y="24" width="2.5" height="8" fill="url(#barGrad)" rx="0.3"/>
+            <rect x="26.4" y="21" width="2.5" height="11" fill="url(#barGrad)" rx="0.3"/>
+            <rect x="29.6" y="18.5" width="2.5" height="13.5" fill="url(#barGrad)" rx="0.3"/>
+            <line x1="8" y1="34" x2="34" y2="8" stroke="url(#arrowGrad)" stroke-width="1.5" opacity="0.5"/>
+            <line x1="10" y1="32" x2="30" y2="10" stroke="url(#arrowGrad)" stroke-width="3" stroke-linecap="round"/>
+            <polygon points="30,10 24,10 30,16" fill="url(#arrowGrad)"/>
+            <polygon points="10,32 10,26 16,32" fill="url(#arrowGrad)" opacity="0.7"/>
+          </svg>
+        </span>
+        <span class="navbar-brand-text">
+          <span class="brand-name">Precision Growth Advisors</span>
+          <span class="brand-tag">Building AI-Enhanced Revenue Systems</span>
+        </span>
+      </a>
+      <div class="navbar-links">
+        <a href='/'>Home</a>
+        <a class='active' href='/services'>Services</a>
+        <a href='/about'>About</a>
+        <a href='/results'>Results</a>
+        <a class='nav-survey-link' href='/survey'>AI Assessment</a>
+        <a class='nav-cta' href='/contact'>Get In Touch</a>
+      </div>
+      <button class="nav-hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+  <div class="navbar-mobile" id="mobileNav">
+    <a href='/'>Home</a>
+    <a href='/services'>Services</a>
+    <a href='/about'>About</a>
+    <a href='/results'>Results</a>
+    <a class='nav-survey-link' href='/survey'>AI Assessment</a>
+    <a class='nav-cta' href='/contact'>Get In Touch</a>
+  </div>
+</nav>
+
+<!-- ═══════════════════ PAGE HERO ═══════════════════ -->
+<section class="page-hero">
+  <div class="container">
+    <div class="page-hero-eyebrow">Our Services</div>
+    <h1>Revenue Systems Built for Scale</h1>
+    <p>Three distinct engagements designed to diagnose, build, and sustain an AI-enhanced revenue engine — no matter where you're starting from.</p>
+  </div>
+</section>
+
+<!-- ═══════════════════ REVENUE BREAKDOWN TABLE ═══════════════════ -->
+<section class="section-light">
+  <div class="container">
+    <div class="section-header">
+      <h2>What We Fix Across Your Revenue System</h2>
+      <p>Every engagement targets the six core levers of scalable B2B revenue. Here's how our services stack up.</p>
+    </div>
+    <div style="overflow-x:auto;">
+      <table class="services-table">
+        <thead>
+          <tr>
+            <th>Revenue Lever</th>
+            <th class="center">Revenue Audit</th>
+            <th class="center">Revenue Sprint</th>
+            <th class="center">Revenue Advisory</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>
+              <strong>ICP &amp; Targeting</strong><br>
+              <span style="color:var(--text-muted);font-size:.85rem;">Identify your best-fit buyers with AI signal scoring</span>
+            </td>
+            <td class="check">✓ Diagnose</td>
+            <td class="check">✓ Build</td>
+            <td class="check">✓ Optimize</td>
+          </tr>
+          <tr>
+            <td>
+              <strong>Messaging &amp; Positioning</strong><br>
+              <span style="color:var(--text-muted);font-size:.85rem;">Value props, sequences, and talk tracks that convert</span>
+            </td>
+            <td class="check">✓ Diagnose</td>
+            <td class="check">✓ Build</td>
+            <td class="partial">◑ Review</td>
+          </tr>
+          <tr>
+            <td>
+              <strong>Pipeline Management</strong><br>
+              <span style="color:var(--text-muted);font-size:.85rem;">Stage gates, velocity metrics, and deal inspection</span>
+            </td>
+            <td class="check">✓ Diagnose</td>
+            <td class="check">✓ Build</td>
+            <td class="check">✓ Manage</td>
+          </tr>
+          <tr>
+            <td>
+              <strong>Forecasting</strong><br>
+              <span style="color:var(--text-muted);font-size:.85rem;">AI-assisted forecast models with commit/upside tiers</span>
+            </td>
+            <td class="partial">◑ Assess</td>
+            <td class="check">✓ Build</td>
+            <td class="check">✓ Run</td>
+          </tr>
+          <tr>
+            <td>
+              <strong>Customer Expansion</strong><br>
+              <span style="color:var(--text-muted);font-size:.85rem;">Renewal health scoring, upsell triggers, NRR optimization</span>
+            </td>
+            <td class="partial">◑ Assess</td>
+            <td class="check">✓ Build</td>
+            <td class="check">✓ Monitor</td>
+          </tr>
+          <tr>
+            <td>
+              <strong>Marketing ROI</strong><br>
+              <span style="color:var(--text-muted);font-size:.85rem;">Attribution, sourced pipeline tracking, budget optimization</span>
+            </td>
+            <td class="partial">◑ Assess</td>
+            <td class="partial">◑ Design</td>
+            <td class="check">✓ Optimize</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════ AUDIT ═══════════════════ -->
+<section class="section" id="audit">
+  <div class="container">
+    <div class="service-detail">
+      <div class="detail-info">
+        <div class="service-number">1</div>
+        <span class="service-card-badge badge-audit">Foundation</span>
+        <h2>Revenue Audit</h2>
+        <div class="price-tag">4-Week Diagnostic · Fixed Fee</div>
+        <p>Before you can build a better revenue system, you need to know exactly what's broken and why. The Revenue Audit gives you a complete, honest picture of your current GTM operation — and a prioritized roadmap to fix it.</p>
+        <p>We interview your sales, marketing, and CS leaders. We analyze your CRM data, pipeline history, and win/loss patterns. Then we deliver a comprehensive playbook with specific, sequenced recommendations you can act on immediately.</p>
+        <div class="what-you-get">
+          <h4>What You Get</h4>
+          <ul>
+            <li>Full revenue system diagnostic (ICP, messaging, pipeline, forecast, expansion, marketing)</li>
+            <li>AI readiness scorecard with prioritized opportunity map</li>
+            <li>Stakeholder interviews across sales, marketing, and CS</li>
+            <li>CRM data analysis and pipeline health report</li>
+            <li>Win/loss pattern analysis and competitive positioning review</li>
+            <li>90-day priority action roadmap with ROI estimates</li>
+            <li>Executive readout presentation</li>
+            <li>Optional: Sprint scoping session to implement the roadmap</li>
+          </ul>
+        </div>
+        <a class='btn btn-navy' href='/contact'>Talk to Us About an Audit</a>
+      </div>
+      <div class="detail-content">
+        <div class="highlight-box">
+          <h3>Who This Is For</h3>
+          <p>The Revenue Audit is perfect for companies that know something isn't working in their revenue engine — but aren't sure where the real problem is. Or for leadership teams about to make significant GTM investments and want to validate their assumptions first.</p>
+          <div class="big-outcome">4 weeks</div>
+          <div class="outcome-desc">From kickoff to full playbook delivery</div>
+          <div style="margin-top:28px; padding-top:24px; border-top:1px solid rgba(255,255,255,.15);">
+            <h3 style="margin-bottom:12px;">Common Findings</h3>
+            <ul style="list-style:none; padding:0;">
+              <li style="color:rgba(255,255,255,.75); font-size:.88rem; padding:6px 0; border-bottom:1px solid rgba(255,255,255,.08);">ICP too broad — chasing deals that can't close</li>
+              <li style="color:rgba(255,255,255,.75); font-size:.88rem; padding:6px 0; border-bottom:1px solid rgba(255,255,255,.08);">Pipeline stages don't reflect buyer reality</li>
+              <li style="color:rgba(255,255,255,.75); font-size:.88rem; padding:6px 0; border-bottom:1px solid rgba(255,255,255,.08);">60–70% of rep time on non-selling work</li>
+              <li style="color:rgba(255,255,255,.75); font-size:.88rem; padding:6px 0; border-bottom:1px solid rgba(255,255,255,.08);">Messaging built around features, not outcomes</li>
+              <li style="color:rgba(255,255,255,.75); font-size:.88rem; padding:6px 0;">No early warning signals for at-risk accounts</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════ SPRINT ═══════════════════ -->
+<section class="section-mid" id="sprint">
+  <div class="container">
+    <div class="service-detail reverse">
+      <div class="detail-info">
+        <div class="service-number">2</div>
+        <span class="service-card-badge badge-sprint">Most Popular</span>
+        <h2>Revenue Sprint</h2>
+        <div class="price-tag">8-Week Intensive · Project Fee</div>
+        <p>The Revenue Sprint is where strategy becomes a live, operating AI-enhanced revenue system. In eight weeks, we build your ICP model, deploy AI agents across your revenue cycle, write your playbooks, and train your team.</p>
+        <p>This is a hands-on, build-with-you engagement. By week eight, your reps are running the system, your pipeline is visible, and your forecast is trustworthy. This isn't consulting — it's implementation.</p>
+        <div class="what-you-get">
+          <h4>What You Get</h4>
+          <ul>
+            <li>Week 1–2: ICP model refinement and AI signal scoring setup</li>
+            <li>Week 2–3: Messaging architecture and sequence development</li>
+            <li>Week 3–4: AI agent deployment (prospecting, outreach, CRM automation)</li>
+            <li>Week 4–5: Pipeline dashboard and forecast model build</li>
+            <li>Week 5–6: Rep enablement, training, and system go-live</li>
+            <li>Week 6–8: Performance monitoring, optimization, and team coaching</li>
+            <li>30-day post-launch check-in included</li>
+          </ul>
+        </div>
+        <a class='btn btn-navy' href='/contact'>Talk to Us About a Sprint</a>
+      </div>
+      <div class="detail-content">
+        <div class="highlight-box">
+          <h3>Sprint Outcomes</h3>
+          <p>Companies that complete a Revenue Sprint typically see measurable results within 90 days of go-live.</p>
+          <div class="big-outcome">95%</div>
+          <div class="outcome-desc">Pipeline visibility improvement in our flagship case study</div>
+          <div style="margin-top:28px; padding-top:24px; border-top:1px solid rgba(255,255,255,.15);">
+            <h3 style="margin-bottom:12px;">Typical Sprint Results</h3>
+            <ul style="list-style:none; padding:0;">
+              <li style="color:rgba(255,255,255,.75); font-size:.88rem; padding:6px 0; border-bottom:1px solid rgba(255,255,255,.08);">40% reduction in non-selling time for reps</li>
+              <li style="color:rgba(255,255,255,.75); font-size:.88rem; padding:6px 0; border-bottom:1px solid rgba(255,255,255,.08);">3× improvement in inbound lead response time</li>
+              <li style="color:rgba(255,255,255,.75); font-size:.88rem; padding:6px 0; border-bottom:1px solid rgba(255,255,255,.08);">Forecast accuracy within 5% by mid-quarter</li>
+              <li style="color:rgba(255,255,255,.75); font-size:.88rem; padding:6px 0; border-bottom:1px solid rgba(255,255,255,.08);">Outbound pipeline up 2–4× within 60 days</li>
+              <li style="color:rgba(255,255,255,.75); font-size:.88rem; padding:6px 0;">Churn warning signals active on 100% of accounts</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════ ADVISORY ═══════════════════ -->
+<section class="section" id="advisory">
+  <div class="container">
+    <div class="service-detail">
+      <div class="detail-info">
+        <div class="service-number">3</div>
+        <span class="service-card-badge badge-audit">Ongoing</span>
+        <h2>Revenue Advisory</h2>
+        <div class="price-tag">Monthly Retainer · Ongoing</div>
+        <p>Revenue systems need to evolve as your business grows, your market shifts, and AI capabilities advance. The Revenue Advisory keeps a senior partner embedded in your business — reviewing performance, optimizing your AI agents, and helping leadership make better revenue decisions.</p>
+        <p>Think of it as having a fractional Chief Revenue Officer with deep AI expertise, without the full-time executive price tag. Most clients engage Advisory after completing a Sprint, though we also work with companies that already have RevOps teams and need senior oversight.</p>
+        <div class="what-you-get">
+          <h4>What You Get</h4>
+          <ul>
+            <li>Monthly strategy session with founder Dave Winkle</li>
+            <li>Quarterly revenue system review and optimization</li>
+            <li>Ongoing AI agent monitoring, tuning, and updates</li>
+            <li>Pipeline and forecast review cadence</li>
+            <li>Slack/email access for real-time questions</li>
+            <li>Expansion opportunity identification and playbook updates</li>
+            <li>New rep onboarding support</li>
+            <li>Competitive intelligence and market positioning updates</li>
+          </ul>
+        </div>
+        <a class='btn btn-navy' href='/contact'>Talk to Us About Advisory</a>
+      </div>
+      <div class="detail-content">
+        <div class="highlight-box">
+          <h3>Who This Is For</h3>
+          <p>The Revenue Advisory is for companies that have an AI-enhanced revenue system in place and want to keep it sharp as they scale — or for leadership teams that need a senior revenue strategy partner without adding headcount.</p>
+          <div style="margin-top:28px; padding-top:24px; border-top:1px solid rgba(255,255,255,.15);">
+            <h3 style="margin-bottom:12px;">Advisory Focus Areas</h3>
+            <ul style="list-style:none; padding:0;">
+              <li style="color:rgba(255,255,255,.75); font-size:.88rem; padding:6px 0; border-bottom:1px solid rgba(255,255,255,.08);">AI agent performance and model drift detection</li>
+              <li style="color:rgba(255,255,255,.75); font-size:.88rem; padding:6px 0; border-bottom:1px solid rgba(255,255,255,.08);">New market segment expansion planning</li>
+              <li style="color:rgba(255,255,255,.75); font-size:.88rem; padding:6px 0; border-bottom:1px solid rgba(255,255,255,.08);">Sales team performance and coaching cadence</li>
+              <li style="color:rgba(255,255,255,.75); font-size:.88rem; padding:6px 0; border-bottom:1px solid rgba(255,255,255,.08);">Quarterly board-level revenue narrative</li>
+              <li style="color:rgba(255,255,255,.75); font-size:.88rem; padding:6px 0;">Technology stack optimization and vendor selection</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════ AI AGENTS ═══════════════════ -->
+<section class="section-dark">
+  <div class="container">
+    <div class="section-header">
+      <h2>AI Agents We Deploy</h2>
+      <p style="color:rgba(255,255,255,.72);">We build and deploy purpose-built AI agents across your full revenue cycle — not generic AI tools, but agents tuned to your ICP, your data, and your process.</p>
+    </div>
+    <div class="agents-grid">
+      <div class="agent-card">
+        <div class="agent-icon">🔍</div>
+        <h3>Prospect Research Agent</h3>
+        <p>Prepares full account briefs before every call — identifying key decision makers, competitive insights, and relevant triggers. Delivers a <strong style="color:var(--gold);">70–80% reduction in account research time</strong> so reps show up prepared, not improvising.</p>
+      </div>
+      <div class="agent-card">
+        <div class="agent-icon">🤝</div>
+        <h3>Sales Assistant Agent</h3>
+        <p>Generates meeting prep including account strategies, drafts personalized proposals, and composes follow-up emails — saving each rep <strong style="color:var(--gold);">5+ hours per week</strong> they can redirect to high-value selling activities.</p>
+      </div>
+      <div class="agent-card">
+        <div class="agent-icon">🏆</div>
+        <h3>AI Sales Coach</h3>
+        <p>Analyzes calls to identify discovery gaps and checks messaging effectiveness against your best performers. Continuous coaching feedback drives a <strong style="color:var(--gold);">10% win rate improvement</strong> without adding management overhead.</p>
+      </div>
+      <div class="agent-card">
+        <div class="agent-icon">📊</div>
+        <h3>Pipeline Intelligence Agent</h3>
+        <p>Monitors your CRM continuously, flags deal risk early, and identifies unhealthy deals before they slip — giving leadership time to intervene. Results in <strong style="color:var(--gold);">20–30% fewer stalled deals</strong> quarter over quarter.</p>
+      </div>
+      <div class="agent-card">
+        <div class="agent-icon">📈</div>
+        <h3>Customer Expansion Agent</h3>
+        <p>Surfaces upsell and cross-sell signals systematically across your entire customer base — matching usage patterns, contract milestones, and growth indicators to your expansion playbook so no opportunity is missed.</p>
+      </div>
+      <div class="agent-card">
+        <div class="agent-icon">📣</div>
+        <h3>AI Marketing Agent</h3>
+        <p>Tests and optimizes marketing campaigns in real time — analyzing response rates, creative variants, and messaging performance to continuously improve pipeline generation without manual A/B testing effort.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════ CTA ═══════════════════ -->
+<section class="section-cta">
+  <div class="container text-center">
+    <h2 class="text-white" style="margin-bottom:16px;">Not Sure Which Service Is Right for You?</h2>
+    <p style="color:rgba(255,255,255,.72); max-width:520px; margin:0 auto 32px;">
+      Take our free AI Readiness Assessment to get a personalized recommendation — or schedule a 30-minute call and we'll figure it out together.
+    </p>
+    <div class="hero-buttons">
+      <a href="https://calendly.com/dave-precisiongrowthadv/30min" target="_blank" rel="noopener" class="btn btn-gold btn-lg">Schedule a Free Call</a>
+      <a class='btn btn-outline-white btn-lg' href='/survey'>Take the AI Assessment</a>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════ FOOTER ═══════════════════ -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="brand-name">Precision Growth Advisors, LLC</div>
+        <div class="brand-tag">Building AI-Enhanced Revenue Systems</div>
+        <p>We help B2B companies replace unpredictable revenue with systematic, AI-powered growth engines that scale without heroic effort.</p>
+        <div class="footer-email">
+          <a href="mailto:dave@precisiongrowthadv.com">dave@precisiongrowthadv.com</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Services</h4>
+        <ul>
+          <li><a href='/services#audit'>Revenue Audit</a></li>
+          <li><a href='/services#sprint'>Revenue Sprint</a></li>
+          <li><a href='/services#advisory'>Revenue Advisory</a></li>
+          <li><a href='/services'>AI Agent Deployment</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Company</h4>
+        <ul>
+          <li><a href='/about'>About Dave Winkle</a></li>
+          <li><a href='/results'>Results &amp; Case Studies</a></li>
+          <li><a href='/survey'>AI Readiness Assessment</a></li>
+          <li><a href='/contact'>Get In Touch</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 Precision Growth Advisors, LLC. All rights reserved.</p>
+      <p><a href="mailto:dave@precisiongrowthadv.com">dave@precisiongrowthadv.com</a></p>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const hamburger = document.getElementById('hamburger');
+  const mobileNav = document.getElementById('mobileNav');
+  hamburger.addEventListener('click', () => {
+    hamburger.classList.toggle('open');
+    mobileNav.classList.toggle('open');
+  });
+</script>
+</body>
+</html>
