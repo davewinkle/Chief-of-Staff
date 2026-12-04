@@ -30,4 +30,4 @@
 - Reconnect EmailJS after any Google password change or security reset.
 - Keep template subjects simple (one placeholder). A bad {{ }} anywhere in a template gives the subject "One or more dynamic variables are corrupted".
 - Site hosted on Netlify (project golden-beijinho-f5193a); domain at Squarespace DNS.
-- 2026-12-04: patched survey.html (in website/) adds Netlify Forms backup ("survey-leads") and a visible email-failure notice. Pending deploy by Dave.
+- 2026-12-04: patched survey.html (in website/) adds Netlify Forms backup ("survey-leads") and a visible email-failure notice. Deployed via Netlify Drop 2026-12-04; results email verified.
