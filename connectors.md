@@ -52,7 +52,7 @@ access, or add exact domains). Then start a new session. Details: `SETUP-LESSONS
 - Google Drive · READ OK · same personal account; shows personal files · ACCOUNT TO CONFIRM
 - HubSpot · READ OK · portal user is on a different business's domain; portal not onboarded · ACCOUNT TO CONFIRM
 - Notion · READ OK · personal workspace ("David Winkle's Notion") · ACCOUNT TO CONFIRM
-- Granola · FAIL 2026-11-27 · connector added, but the signed-in account has no Granola account (L9) · reconnect with the Granola app's account
+- Granola · PASS 2026-12-04 · PGA business account; captured the pilot 1 calls
 
 ## Decisions
 - 2026-11-27 · Dave: first chose to switch Google to the work account, then decided to **keep the personal Google account** (one Google account per connector, L8). HubSpot should be the PGA portal.
