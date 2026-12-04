@@ -6,6 +6,7 @@
 | Who | What | Due | Source | Status | Goal |
 |---|---|---|---|---|---|
 | Jules [pilot-1] | Day-14 tune-up for Oliver; then ask for the testimonial | ~2026-12-17 | kit playbook | open | CoS launch |
+| Neal [oatey] | Approach with the Founding Client offer, using pilot 1 results | after Jules's feedback (~Dec 9–11) | decision 2026-12-04 | waiting | CoS launch |
 
 ## Owed TO the principal
 | Who | What | Due | Source | Status | Goal |
