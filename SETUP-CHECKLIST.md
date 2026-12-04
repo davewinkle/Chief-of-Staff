@@ -1,4 +1,4 @@
-# Setup checklist (v1.2, from pilot 1)
+# Setup checklist (v1.3, from pilot 1)
 Standard delivery: a Zoom call where the client shares their screen and the consultant guides.
 A person-facing PDF version lives in the PGA Drive folder. The agent uses this file to check progress.
 
@@ -31,4 +31,4 @@ A person-facing PDF version lives in the PGA Drive folder. The agent uses this f
 > **Alternative (B):** the consultant loads the kit files into the client repo (needs collaborator access). Skip the drag and send "Read CLAUDE.md and start onboarding."
 
 ## C. After the session
-- [ ] Interview finished (day 1–2) · routines live (day 2–3) · week-1 feedback · day-14 tune-up · day-30 handover and testimonial
+- [ ] Interview finished (day 1–2) · routines live (day 2–3) · week-1 feedback · day-14 tune-up · day-30 check-in and testimonial
