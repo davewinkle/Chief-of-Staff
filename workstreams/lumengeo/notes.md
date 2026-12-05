@@ -6,3 +6,4 @@
 - Status (2026-12-05): just received UL approval for the US (which products and which UL standard: to confirm). Raising capital. Sells through agents, dealers (with reps) and designated rep firms.
 - Engagement path: a few hours of consulting (foot in the door) → possible CoS build → possible head of sales and marketing role after the raise (PGA contract or direct hire, possibly with equity).
 - 2026-12-05: Dave asked for a US go-to-market plan.
+- 2026-12-05: US GTM plan draft v1 done (us-gtm-plan.html; PDF sent to Dave). Key open questions: where cells and modules are made; UL scope and standard; pricing, lead times and capacity; US warranty entity.
