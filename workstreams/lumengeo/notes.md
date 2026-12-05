@@ -9,4 +9,4 @@
 - 2026-12-05: US GTM plan draft v1 done (us-gtm-plan.html; PDF sent to Dave). Key open questions: where cells and modules are made; UL scope and standard; pricing, lead times and capacity; US warranty entity.
 - 2026-12-05: channel strategy and sales cycles draft (channel-strategy.html): spec-and-partner hybrid; cycle A façades 12-24 months, B canopies 3-9 months, C partner recruiting.
 - 2026-12-05: online binder built (Claude Docs "LumenGeo US Market Binder", https://claude.ai/artifact/BeP7iZ4VoT947DuZPGbpTe): 8 tabs, 4 charts (TAM range bars, threat map, sales-cycle Gantt, path-to-revenue). Competitors: only SolarWindow (OTC: WNDW, pre-revenue) and Tesla (TSLA, Solar Roof not broken out) are public; no public US BIPV share data. Next: estimate share from rival US project counts (1-2 days).
-- 2026-12-05: Dave chose not to estimate competitor market share for now (B).
+- 2026-12-05: Dave first chose B (no share estimate), then reversed: placeholder shares added to the Competitors tab; helper session running the project-count estimate (due ~Dec 9).

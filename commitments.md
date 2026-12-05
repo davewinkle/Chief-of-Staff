@@ -16,6 +16,7 @@
 | Jeff [pilot-1] | Send Jules the setup pitfall notes from Dave's onboarding | soon (?) | Granola 2026-12-03 | open | CoS launch |
 
 ## Owed by the agent
+- [lumengeo] Replace placeholder competitor share estimates in the GTM Strategy binder (Competitors tab) with the helper's project-count analysis · due ~2026-12-09
 | What | Asked | Due | Status |
 |---|---|---|---|
 | Survey emails fixed 2026-12-04: Gmail grant reconnected in EmailJS; template subjects corrected. Remaining idea: visible error + backup lead capture on the page (needs site host) | 2026-12-04 | — | done (follow-up optional) |
