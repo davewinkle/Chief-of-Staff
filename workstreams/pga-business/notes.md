@@ -6,6 +6,7 @@
 | Prospect | Status | Notes |
 |---|---|---|
 | The Talent School | Closed, did not convert (as of 2026-12-01) | Materials in Drive: PGA folder > Talent School (incl. School Choice Tracker). Reusable as a sample of past work. |
+| LumenGeo (CEO Leandre Adifon) | New prospect 2026-12-05 | Consulting hours → CoS → possible sales/marketing lead after raise. See workstreams/lumengeo. |
 | Oatey (CEO) | Active prospect (as of 2026-12-01) | AI chief-of-staff deployment. Not yet signed. Details in workstreams/oatey/notes.md. |
 
 ## Services (as of 2026-12-01)
