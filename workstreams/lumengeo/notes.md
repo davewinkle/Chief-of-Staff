@@ -12,3 +12,4 @@
 - 2026-12-05: Dave first chose B (no share estimate), then reversed: placeholder shares added to the Competitors tab; helper session running the project-count estimate (due ~Dec 9).
 - 2026-12-05: added 5 template tabs to the GTM Strategy binder (Pricing & economics, Certifications & policy, Budget & forecast, KPIs & dashboard with chart, Target accounts). Each has a 'Needed from Leandre' checklist; numbers TBD until Dave gets inputs from Leandre.
 - 2026-12-05: share analysis done (helper). US commercial BIPV incl. carports ~$0.3-1.05B/yr (carports ~83%); architectural BIPV only ~$40-150M. Onyx 0.5-3% (~7% of architectural), Mitrex <0.5%, Roofit <0.3%, transparent ~0. Placeholder shares replaced. Open: TAM/SAM in Market tab likely too high; Dave to decide whether to restate.
+- 2026-12-05: 'Session prep' tab added to binder (4 decisions + 15 questions for Leandre).
