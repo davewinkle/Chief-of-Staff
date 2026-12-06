@@ -31,3 +31,4 @@
 - 2026-12-06 · Case studies: 'Still needed from Leandre' restored as 4 plain bullet statements (no 'ask for' wording). PDF re-exported.
 - 2026-12-06 · Removed binder byline (cover carries it); PDF footer now includes 'December 6, 2026'. PDF re-exported.
 - 2026-12-06 · Exec summary tab: removed doc-title heading and duplicate 'Executive summary' heading (cover carries title). PDF re-exported.
+- 2026-12-06 · Removed 9 duplicate H1s (Drivers, Competitors, ICP, Where to play, Messaging, Channels, Pricing, Certifications, Budget) so each PDF section shows one heading. PDF re-exported; contents numbers shifted.
