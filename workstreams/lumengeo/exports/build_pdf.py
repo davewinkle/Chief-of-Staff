@@ -77,7 +77,7 @@ def footer(num, blank_old):
         oc.setFillColorRGB(1,1,1); oc.rect(510,9,70,18,stroke=0,fill=1)
     oc.setStrokeColor(HexColor('#D9D9D9')); oc.setLineWidth(0.6); oc.line(48,40,W-48,40)
     oc.setFillColor(grey); oc.setFont('Sans',9)
-    oc.drawString(48,26,'LumenGeo US Go-To-Market Strategy  ·  Working draft')
+    oc.drawString(48,26,'LumenGeo US Go-To-Market Strategy  ·  Working draft  ·  December 6, 2026')
     oc.drawRightString(W-48,26,f'Page {num} of {TOTAL}'); oc.save()
     return pypdf.PdfReader(io.BytesIO(ob.getvalue())).pages[0]
 w=pypdf.PdfWriter()
