@@ -34,7 +34,7 @@ buf=io.BytesIO(); c=canvas.Canvas(buf,pagesize=(W,H))
 c.setFillColor(navy); c.rect(0,H-330,W,330,stroke=0,fill=1)
 c.setFillColor(gold); c.rect(0,H-336,W,6,stroke=0,fill=1)
 c.setFillColor(HexColor('#FFFFFF')); c.setFont('SansB',11); c.drawString(60,H-90,'WORKING DRAFT  ·  CONFIDENTIAL')
-c.setFont('SerifB',40); c.drawString(60,H-200,'LumenGeo'); c.drawString(60,H-246,'US GTM Strategy')
+c.setFont('SerifB',40); c.drawString(60,H-200,'LumenGeo'); c.drawString(60,H-246,'US Go-To-Market Strategy')
 c.setFont('Sans',15); c.setFillColor(HexColor('#D6E0EC')); c.drawString(60,H-290,'Bringing building-integrated solar to the US commercial market')
 y=H-420
 def block(label,lines):
@@ -45,7 +45,7 @@ def block(label,lines):
         c.setFont('Serif' if i==0 else 'Sans',16 if i==0 else 12); c.drawString(60,y,l); y-=18 if i==0 else 16
     y-=22
 block('Prepared for',['Leandre Adifon','CEO, LumenGeo'])
-block('Prepared by',['Dave Winkle','Founder and Principal Advisor, Precision Growth Advisors'])
+block('Prepared by',['David Winkle','Founder and Principal Advisor, Precision Growth Advisors'])
 block('Date',['December 6, 2026'])
 c.setStrokeColor(HexColor('#D9D9D9')); c.line(60,92,W-60,92)
 c.setFillColor(grey); c.setFont('SansI',10)
@@ -77,7 +77,7 @@ def footer(num, blank_old):
         oc.setFillColorRGB(1,1,1); oc.rect(510,9,70,18,stroke=0,fill=1)
     oc.setStrokeColor(HexColor('#D9D9D9')); oc.setLineWidth(0.6); oc.line(48,40,W-48,40)
     oc.setFillColor(grey); oc.setFont('Sans',9)
-    oc.drawString(48,26,'LumenGeo US GTM Strategy  ·  Working draft')
+    oc.drawString(48,26,'LumenGeo US Go-To-Market Strategy  ·  Working draft')
     oc.drawRightString(W-48,26,f'Page {num} of {TOTAL}'); oc.save()
     return pypdf.PdfReader(io.BytesIO(ob.getvalue())).pages[0]
 w=pypdf.PdfWriter()
@@ -91,5 +91,5 @@ for n,pg,rect in links:
     w.add_annotation(page_number=1, annotation=Link(rect=rect, target_page_index=off+pg-1))
 w.add_outline_item('Cover',0); w.add_outline_item('Contents',1)
 for n in names: w.add_outline_item(n, off+start[n]-1)
-w.add_metadata({'/Title':'LumenGeo US GTM Strategy','/Author':'Precision Growth Advisors'})
+w.add_metadata({'/Title':'LumenGeo US Go-To-Market Strategy','/Author':'Precision Growth Advisors'})
 w.write(out); print('pages',len(w.pages),'body',N,'starts',start)
