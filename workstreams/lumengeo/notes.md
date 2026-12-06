@@ -22,3 +22,4 @@
 - 2026-12-06 · Drivers & scenarios tab: added 'The US power environment' (US vs China chart: 4,520 vs 10,578 TWh, 43 vs 315 GW solar in 2025; AI data centers 11.8% of US power by 2030 per LBNL; EIA commercial 14.53c/kWh Jul 2026 +3.4%; PJM wholesale +41% 2026). Implications: better payback, energy-security message, data-center campuses as possible targets (?).
 - 2026-12-06 · Target accounts: added 3 data-center rows (hyperscaler campuses near Charlotte e.g. Apple Maiden / Google Lenoir (?); colocation developers QTS/Digital Realty/Equinix; data-center architects Corgan/HDR (?)).
 - 2026-12-06 · PDF for Leandre exported (43 pp, Follow Up Items omitted): exports/LumenGeo-US-GTM-Strategy-2026-12-06.pdf. Fixed stale 'placeholder' caption on share donut first. Dave to send it himself.
+- 2026-12-06 · Gmail draft to Leandre (LAdifon@lumengeo.com) with the 43-pp PDF attached; in Dave's Gmail (personal account) drafts, not sent.
