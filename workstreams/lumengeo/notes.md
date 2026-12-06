@@ -26,3 +26,4 @@
 - 2026-12-06 · PDF v2: cover page + linked contents page + bookmarks added (45 pp: 2 front + 43 numbered). Removed 4 'Follow Up Items' references from Exec summary, Case studies, Market & TAM, Pricing so the PDF reads clean. Builder: exports/build_pdf.py.
 - 2026-12-06 · PDF v3: clear footer on every page but cover ('LumenGeo US GTM Strategy · Working draft' + 'Page N of 45'); contents page numbers now match (Exec summary p.3).
 - 2026-12-06 · PDF v4: cover says 'US Go-To-Market Strategy' and 'David Winkle'; footer spelled out; file renamed LumenGeo-US-Go-To-Market-Strategy-2026-12-06.pdf.
+- 2026-12-06 · Binder renamed 'LumenGeo US Go-To-Market Strategy'; byline now 'Dec 6, 2026 · David Winkle, Precision Growth Advisors'. PDF re-exported.
