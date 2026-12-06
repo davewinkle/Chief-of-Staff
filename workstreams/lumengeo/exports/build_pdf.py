@@ -14,7 +14,7 @@ cut=next(i for i,p in enumerate(full.pages) if (p.extract_text() or '').lstrip()
 body=full.pages[:cut]; N=len(body); TOT=len(full.pages)
 
 groups=[("The opportunity",["Executive summary","Case studies","Market & TAM","Drivers & scenarios","Competitors"]),
-        ("The strategy",["ICP","Where to play & win","GTM strategy","Messaging","Channels & cycles"]),
+        ("The strategy",["Ideal Customer Profile (ICP)","Where to play & win","GTM strategy","Messaging","Channels & cycles"]),
         ("Execution",["Plan & roadmap","Pricing & economics","Owner ROI case","Certifications & policy","Budget & forecast","KPIs & dashboard","Target accounts","Risks & scenarios"]),
         ("Reference",["Sources"])]
 names=[n for g in groups for n in g[1]]
