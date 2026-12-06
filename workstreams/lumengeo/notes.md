@@ -33,3 +33,4 @@
 - 2026-12-06 · Exec summary tab: removed doc-title heading and duplicate 'Executive summary' heading (cover carries title). PDF re-exported.
 - 2026-12-06 · Removed 9 duplicate H1s (Drivers, Competitors, ICP, Where to play, Messaging, Channels, Pricing, Certifications, Budget) so each PDF section shows one heading. PDF re-exported; contents numbers shifted.
 - 2026-12-06 · ICP tab renamed 'Ideal Customer Profile (ICP)'; PDF re-exported.
+- 2026-12-06 · Plan & roadmap: tightened items 1-2 so the section fits one page; PDF now 44 pp. Gmail: delete of older draft r8988225223529334614 was denied by Dave, so 2 drafts exist; latest PDF not yet in a draft.
