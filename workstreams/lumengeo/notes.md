@@ -23,3 +23,4 @@
 - 2026-12-06 · Target accounts: added 3 data-center rows (hyperscaler campuses near Charlotte e.g. Apple Maiden / Google Lenoir (?); colocation developers QTS/Digital Realty/Equinix; data-center architects Corgan/HDR (?)).
 - 2026-12-06 · PDF for Leandre exported (43 pp, Follow Up Items omitted): exports/LumenGeo-US-GTM-Strategy-2026-12-06.pdf. Fixed stale 'placeholder' caption on share donut first. Dave to send it himself.
 - 2026-12-06 · Gmail draft to Leandre (LAdifon@lumengeo.com) with the 43-pp PDF attached; in Dave's Gmail (personal account) drafts, not sent.
+- 2026-12-06 · PDF v2: cover page + linked contents page + bookmarks added (45 pp: 2 front + 43 numbered). Removed 4 'Follow Up Items' references from Exec summary, Case studies, Market & TAM, Pricing so the PDF reads clean. Builder: exports/build_pdf.py.
