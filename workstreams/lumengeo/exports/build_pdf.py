@@ -59,7 +59,7 @@ y=H-150; links=[]
 for g,items in groups:
     c.setFillColor(navy); c.setFont('SansB',10.5); c.drawString(60,y,g.upper()); y-=22
     for n in items:
-        pg=str(start[n]); c.setFillColor(ink); c.setFont('Sans',13); c.drawString(76,y,n)
+        pg=str(start[n]+2); c.setFillColor(ink); c.setFont('Sans',13); c.drawString(76,y,n)
         tw=pdfmetrics.stringWidth(n,'Sans',13); pw=pdfmetrics.stringWidth(pg,'Sans',13)
         c.setFillColor(HexColor('#B5B5B5')); c.setFont('Sans',13)
         dx=76+tw+8
@@ -67,19 +67,25 @@ for g,items in groups:
         c.setFillColor(ink); c.drawRightString(W-60,y,pg)
         links.append((n,start[n],(70,y-5,W-56,y+14))); y-=21
     y-=12
-c.setFillColor(grey); c.setFont('SansI',10); c.drawString(60,60,'Page numbers refer to the numbered pages that follow this contents page.')
 c.showPage(); c.save()
 front=pypdf.PdfReader(io.BytesIO(buf.getvalue()))
-# footer total fix
-ob=io.BytesIO(); oc=canvas.Canvas(ob,pagesize=(W,H))
-oc.setFillColorRGB(1,1,1); oc.rect(558.3,792-777.6,10,7.4,stroke=0,fill=1)
-oc.setFillColor(Color(0.42,0.42,0.42)); oc.setFont('Helvetica',6); oc.drawString(559.0,792-775.6,str(N)); oc.save()
-ov=pypdf.PdfReader(io.BytesIO(ob.getvalue())).pages[0]
+# footers: white out the exporter's tiny footer, draw a clear one on every page but the cover
+TOTAL=2+N
+def footer(num, blank_old):
+    ob=io.BytesIO(); oc=canvas.Canvas(ob,pagesize=(W,H))
+    if blank_old:
+        oc.setFillColorRGB(1,1,1); oc.rect(510,9,70,18,stroke=0,fill=1)
+    oc.setStrokeColor(HexColor('#D9D9D9')); oc.setLineWidth(0.6); oc.line(48,40,W-48,40)
+    oc.setFillColor(grey); oc.setFont('Sans',9)
+    oc.drawString(48,26,'LumenGeo US GTM Strategy  ·  Working draft')
+    oc.drawRightString(W-48,26,f'Page {num} of {TOTAL}'); oc.save()
+    return pypdf.PdfReader(io.BytesIO(ob.getvalue())).pages[0]
 w=pypdf.PdfWriter()
-for p in front.pages: w.add_page(p)
-for p in body:
-    if TOT!=N: p.merge_page(ov)
+for i,p in enumerate(front.pages):
+    if i>0: p.merge_page(footer(i+1,False))
     w.add_page(p)
+for i,p in enumerate(body):
+    p.merge_page(footer(i+3,True)); w.add_page(p)
 off=len(front.pages)
 for n,pg,rect in links:
     w.add_annotation(page_number=1, annotation=Link(rect=rect, target_page_index=off+pg-1))
