@@ -77,7 +77,7 @@ Fit: **3** = strong product fit and a live trigger. **2** = good fit with no dat
 13. **Distributor:** CED Greentech has been renamed Greentech Renewables. No BIPV line found.
 
 ## Could not verify
-- **WCJ Sales:** Principal, office location, and whether it is the same firm as W.C. Johnston Architectural Sales. A second search on 2026-12-07 found nothing new. The only W.C. Johnston reference is a 2017 bio of a former employee ([glassonweb](https://www.glassonweb.com/news/tubelite-adds-jeff-tate-client-development-manager-south-georgia-eastern-south-carolina-and), via search snippet). The source article (citybiz.co) blocks automated reading, so only search snippets were used.
+- **WCJ Sales:** Principal, office location, and whether it is the same firm as W.C. Johnston Architectural Sales. A second search on 2026-12-07 found nothing new. The only W.C. Johnston reference is a 2017 Tubelite announcement saying Chris McLelland worked at "W.C Johnston Architectural Sales" before founding Heritage Architectural Sales ([glassonweb](https://glassonweb.com/news/bob-boyer-represents-tubelite-southern-georgia-south-carolina-and-florida-panhandle); now 404, search snippet only). The source article (citybiz.co) blocks automated reading, so only search snippets were used.
 - **Contacts for Apple Maiden, Google Lenoir, AWS Richmond County, Payette (UNC Charlotte project lead), HDR (US), MJD Associates and 8MSolar:** No public name found.
 - **2026 titles, re-checked 2026-12-07:** Piselli and Radcliffe are confirmed on company pages. Bolick, Wright, Hofmeyer and Hedges remain unconfirmed for 2026.
 - **Clark Nexsen / Jennifer Todd:** Only one source, the firm's own release (2026-05-18). No press pickup was found.
