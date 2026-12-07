@@ -35,3 +35,4 @@
 - 2026-12-06 · ICP tab renamed 'Ideal Customer Profile (ICP)'; PDF re-exported.
 - 2026-12-06 · Plan & roadmap: tightened items 1-2 so the section fits one page; PDF now 44 pp. Gmail: delete of older draft r8988225223529334614 was denied by Dave, so 2 drafts exist; latest PDF not yet in a draft.
 - 2026-12-06 · Final Gmail draft to Leandre created with 44-pp PDF (draft r-8715458443961068870). Dave to delete the 2 older drafts and send.
+- 2026-12-07: helper started to verify and expand Target accounts (session_01JnSC9Z1UXXvGskBUQ8RFN1, branch helper/lumengeo-targets).
