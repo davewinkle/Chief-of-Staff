@@ -46,3 +46,4 @@
 - 2026-12-07: Dave: no 90-day BD plan in the binder until after lunch; first learn what Leandre has already done (sales tools, CRM, outreach).
 - 2026-12-07: Budget & forecast: hiring plan now says 'Hire or contract' (no PGA); removed 'Hiring preferences and budget for the head of sales role' from Needed from Leandre (Dave). PDF in Leandre draft r7096564441723618167 predates this.
 - 2026-12-07: Dave: keep remaining 'PGA estimate' labels in captions, tables and sources (only the hiring plan drops PGA).
+- 2026-12-07: PDF re-exported with hiring edits; FINAL Leandre draft r2587943633065176894. Dave to delete all 4 older Leandre drafts (incl. r7096564441723618167, r-8715458443961068870) and send.
