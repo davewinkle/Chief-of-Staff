@@ -44,3 +44,4 @@
 - 2026-12-07: New Leandre email draft r7096564441723618167 with the 2026-12-07 PDF (roadmap framing, lunch next week). Dave to delete the 3 older drafts (incl. r-8715458443961068870) and send.
 - 2026-12-07: Lunch topic (Dave): LumenGeo has someone building an in-house CRM; status unknown. Dave's view: likely a poor use of time. Ask: why build, how far along, email/calendar sync and rep access, who maintains it. Offer: configure HubSpot/Pipedrive instead, or run the top 10 accounts in both for 30 days.
 - 2026-12-07: Dave: no 90-day BD plan in the binder until after lunch; first learn what Leandre has already done (sales tools, CRM, outreach).
+- 2026-12-07: Budget & forecast: hiring plan now says 'Hire or contract' (no PGA); removed 'Hiring preferences and budget for the head of sales role' from Needed from Leandre (Dave). PDF in Leandre draft r7096564441723618167 predates this.
