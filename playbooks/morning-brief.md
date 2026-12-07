@@ -7,7 +7,7 @@ Gratitude, weather and news moved to Dave's personal assistant (2026-11-28).
    `profile.md`.
 2. **Calendar:** today's events (`list_events`, today only). Work events get time, title and prep needed.
    Personal events show only as "Busy 6–7pm" (hard rule).
-3. **Email:** work mail since `last_scanned` (CLAUDE.md work-only rule). Re-check sent mail first.
+3. **Email:** work mail since `last_scanned` (CLAUDE.md work-only rule): start with `label:precision-growth-advisors`. Re-check sent mail first (personal SENT plus PGA copies in that label).
 
 ## Act on email
 - For each important work email that needs a reply: `create_draft` in Gmail, in Dave's voice

@@ -47,7 +47,7 @@ access, or add exact domains). Then start a new session. Details: `SETUP-LESSONS
 ## Active (Part 1)
 <!-- Part 1 run 2026-11-27. Each line: source · result · signed-in account · verdict -->
 - Network · PASS 2026-11-27 · curl works; built-in web fetch failed (L2), so use curl
-- Gmail · READ OK · personal Gmail account · CONFIRMED by Dave (keep); business mail not flowing in yet
+- Gmail · READ OK · personal Gmail account · CONFIRMED by Dave (keep). PGA business mail copied in via Workspace routing rule, label 'Precision Growth Advisors': inbound VERIFIED 2026-12-07; outbound (sent-from-PGA copies) not yet verified. Drafts still come from the personal account.
 - Google Calendar · READ OK · same personal account; shows personal events · ACCOUNT TO CONFIRM
 - Google Drive · READ OK · same personal account; shows personal files · ACCOUNT TO CONFIRM
 - HubSpot · READ OK · portal user is on a different business's domain; portal not onboarded · ACCOUNT TO CONFIRM
