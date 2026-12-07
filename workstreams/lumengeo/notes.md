@@ -37,3 +37,6 @@
 - 2026-12-06 · Final Gmail draft to Leandre created with 44-pp PDF (draft r-8715458443961068870). Dave to delete the 2 older drafts and send.
 - 2026-12-07: helper started to verify and expand Target accounts (session_01JnSC9Z1UXXvGskBUQ8RFN1, branch helper/lumengeo-targets).
 - 2026-12-07: target accounts verified (helper, 2 rounds): 30 accounts with sourced contacts in research/target-accounts-verified.md. Gaps: 2nd NYC/NJ rep, hyperscaler contacts, WCJ principal.
+- 2026-12-07: Binder Target accounts tab replaced with 30 verified accounts (+ gaps line).
+- 2026-12-07: Dave chose A: market restated. Headline now architectural BIPV only: TAM $0.3–1.05B (core $40–150M), SAM $10–45M, SOM yr3 $0.5–4.5M (base ~$2M); standard carports shown as upside ($75–315M SAM, $1.5–10M SOM). $19–34B relabeled long-run headroom. Updated Exec summary, Market tab + chart, Risks revenue scenarios (Low 0.05/0.2/0.5, Base 0.2/0.8/2, High 0.5/2/4.5), Budget total. Carport scope decision still open.
+- 2026-12-07: PDF re-exported: exports/LumenGeo-US-Go-To-Market-Strategy-2026-12-07.pdf (46 pages).
