@@ -33,4 +33,4 @@
 - Site hosted on Netlify (project golden-beijinho-f5193a); domain at Squarespace DNS.
 - 2026-12-04: patched survey.html (in website/) adds Netlify Forms backup ("survey-leads") and a visible email-failure notice. Deployed via Netlify Drop 2026-12-04; results email verified.
 - 2026-12-04: CoS one-pager FINAL (streamlined; steps: Learn Your World Day 1 / Go Live Day 2 / Coach & Refine Days 14 & 30; "Personalized Setup & 30-Day Coaching", $5,000 value, no charge for founding clients). Source HTML in collateral/.
-- 2026-12-07: One-pager emailed (draft) to Dan Mills, Accent Computer Solutions (?), Rotary contact. Draft r8413980213749412688, awaiting Dave's send.
+- 2026-12-07: Dan Mills (owner, Accent Heating and Cooling; friend, Rotary) met Dave Fri 2026-12-04, very interested in the AI Chief of Staff. Dave sent him the one-pager himself from his PGA email (2026-12-07). My Gmail draft r8413980213749412688 (personal account) is redundant; Dave to delete it.
