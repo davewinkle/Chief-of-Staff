@@ -34,3 +34,4 @@
 - 2026-12-04: patched survey.html (in website/) adds Netlify Forms backup ("survey-leads") and a visible email-failure notice. Deployed via Netlify Drop 2026-12-04; results email verified.
 - 2026-12-04: CoS one-pager FINAL (streamlined; steps: Learn Your World Day 1 / Go Live Day 2 / Coach & Refine Days 14 & 30; "Personalized Setup & 30-Day Coaching", $5,000 value, no charge for founding clients). Source HTML in collateral/.
 - 2026-12-07: Dan Mills (owner, Accent Heating and Cooling; friend, Rotary) met Dave Fri 2026-12-04, very interested in the AI Chief of Staff. Dave sent him the one-pager himself from his PGA email (2026-12-07). My Gmail draft r8413980213749412688 (personal account) is redundant; Dave to delete it.
+- 2026-12-07: Dan Mills as founding-client prospect: Dave will decide after Dan responds.
