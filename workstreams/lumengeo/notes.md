@@ -40,3 +40,5 @@
 - 2026-12-07: Binder Target accounts tab replaced with 30 verified accounts (+ gaps line).
 - 2026-12-07: Dave chose A: market restated. Headline now architectural BIPV only: TAM $0.3–1.05B (core $40–150M), SAM $10–45M, SOM yr3 $0.5–4.5M (base ~$2M); standard carports shown as upside ($75–315M SAM, $1.5–10M SOM). $19–34B relabeled long-run headroom. Updated Exec summary, Market tab + chart, Risks revenue scenarios (Low 0.05/0.2/0.5, Base 0.2/0.8/2, High 0.5/2/4.5), Budget total. Carport scope decision still open.
 - 2026-12-07: PDF re-exported: exports/LumenGeo-US-Go-To-Market-Strategy-2026-12-07.pdf (46 pages).
+- 2026-12-07: Relationship context (Dave): Leandre asked for sales and marketing guidance. Dave advises informally and unpaid for now, as a friend, with periodic progress reviews; Leandre is raising capital and would compensate Dave after the raise. Leandre suggested lunch week of 2026-12-14.
+- 2026-12-07: New Leandre email draft r7096564441723618167 with the 2026-12-07 PDF (roadmap framing, lunch next week). Dave to delete the 3 older drafts (incl. r-8715458443961068870) and send.
