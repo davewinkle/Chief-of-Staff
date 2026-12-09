@@ -6,14 +6,14 @@
 | Who | What | Due | Source | Status | Goal |
 |---|---|---|---|---|---|
 | Jules [pilot-1] | Day-14 tune-up for Oliver; then ask for the testimonial | ~2026-12-17 | kit playbook | open | CoS launch |
-| Neal [oatey] | Approach with the Founding Client offer, using pilot 1 results | after Jules's feedback (~Dec 9–11) | decision 2026-12-04 | waiting | CoS launch |
+| Neal [oatey] | Approach with the Founding Client offer, using pilot 1 results | after Jules's feedback (~Dec 9–11) | decision 2026-12-04 | open (feedback in 12-09) | CoS launch |
 | Leandre [lumengeo] | Lunch to review GTM roadmap and how Dave helps (unpaid until capital raise) | week of 2026-12-14 (?) | Dave 2026-12-07 | open | LumenGeo |
 | Dan Mills [pga] | Follow up on the AI Chief of Staff one-pager; offer a short call or founding-client conversation | ~2026-12-11 (?) | Dave 2026-12-07 | open | CoS launch |
 
 ## Owed TO the principal
 | Who | What | Due | Source | Status | Goal |
 |---|---|---|---|---|---|
-| Jules [pilot-1] | Feedback on Oliver: what works, what doesn't | Wed 2026-12-09 (moved by Dave 12-07) | Granola 2026-12-03 | open | CoS launch |
+| Jules [pilot-1] | Feedback on Oliver: what works, what doesn't | Wed 2026-12-09 (moved by Dave 12-07) | Granola 2026-12-03 | done 2026-12-09 (Dave: likes it; wants proactive drafts + tasks without prompting, approval before send) | CoS launch |
 | Jules [pilot-1] | Finish Oliver's onboarding interview; turn on phone notifications | 2026-12-04 | Granola 2026-12-03 | open | CoS launch |
 | Jeff [pilot-1] | Send Jules the setup pitfall notes from Dave's onboarding | soon (?) | Granola 2026-12-03 | open | CoS launch |
 
