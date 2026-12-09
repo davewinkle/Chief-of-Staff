@@ -10,6 +10,7 @@ the agent fills in its own charter from the conversation, so nobody hand-edits p
 3. Non-technical principal? Publish the interview app for them first (`interview-app/README.md`).
 4. Open a new cloud session on the repo and send: **"Read CLAUDE.md and start onboarding."**
 5. Pin the session in the Claude app and turn on notifications. Routines fire into this session.
+6. Any time of day, say **"What's next"** for a fresh, grouped to-do list with drafts ready (`playbooks/whats-next.md`).
 
 ## Files
 | File | Purpose |
@@ -20,7 +21,7 @@ the agent fills in its own charter from the conversation, so nobody hand-edits p
 | `connectors.md` | Tool inventory → connector map → verified status |
 | `profile.md` `goals.md` `commitments.md` `decisions.md` `reports.md` | Working memory |
 | `operating-model.md` | Cadence, notifications, autonomy, delegates (AGREED at Part 5) |
-| `playbooks/` | Routines, role lenses, helper brief, data checklist, tune-up, permission sets |
+| `playbooks/` | Routines, "What's next" reset, role lenses, helper brief, data checklist, tune-up, permission sets |
 | `interview-app/` | A friendly 10-minute interview page for non-technical principals; answers flow to the agent |
 | `SETUP-CHECKLIST.md` | Step-by-step setup checklist (the 3 rules, before / during / after) |
 | `GITHUB-SETUP.md` | Step-by-step repo creation and Claude connection |

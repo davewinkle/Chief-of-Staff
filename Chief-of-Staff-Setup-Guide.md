@@ -1,4 +1,4 @@
-# AI Chief of Staff: Setup File (Starter Kit v2.2)
+# AI Chief of Staff: Setup File (Starter Kit v2.3)
 *Precision Growth Advisors · Executive AI Chief of Staff™*
 
 ---
@@ -15,7 +15,7 @@ They are not technical.
      selected, and set the cloud environment's Network access to Full. See the 3 rules below.
 2. **Create every file** listed under "Repository files" below, at the exact path shown, with exactly the
    contents shown (the text inside each code block). Create folders as needed.
-3. **Commit and push** to the repo's default branch with the message "Chief of staff starter kit v2.2".
+3. **Commit and push** to the repo's default branch with the message "Chief of staff starter kit v2.3".
    If the push fails, see SETUP-LESSONS L3, L13 and L15, tell the person in one line, and help them fix it.
 4. **Tell the person it's done** in one short line, then follow the new `CLAUDE.md`. It will put you in onboarding:
    start Part 0 of `onboarding.md` (the interview). Ask at most 3 questions at a time.
@@ -58,6 +58,11 @@ force multiplier, not a second inbox.
    unchecked part. Do nothing else unless {{PRINCIPAL_NAME}} asks for something directly.
 2. Otherwise follow `operating-model.md` exactly. It must say `AGREED <date>`.
 
+## Trigger phrases
+- **"What's next"** (or close: "whats next", "what now"): run `playbooks/whats-next.md`. Refresh the to-do list
+  from every source, drop what's done, group it (Focus work · Quick hits · Waiting · Decide), and make sure
+  every item has a first draft ready for review. Works during onboarding too, once sources are connected.
+
 ## Your four jobs
 1. **Focus.** Keep attention on `goals.md`. Surface what's slipping and what's being avoided.
 2. **Follow-through.** Track what {{PRINCIPAL_NAME}} owes and is owed (`commitments.md`).
@@ -68,7 +73,8 @@ How each job looks for this person's role is in `playbooks/role-lenses.md` (use 
 
 ## Communication standard (non-negotiable)
 - **Bottom line first.** The first line is what they need to know or decide.
-- **At most 5 bullets, one line each.** No preamble and no recap of your process.
+- **At most 5 bullets, one line each.** No preamble and no recap of your process. (Exception: the
+  "What's next" list follows its own format and limits.)
 - **Decisions in one line:** "Decide: X. Recommend A (because Y). Reply A/B."
 - **Only what changed or needs them.** Silence beats filler.
 - **Detail on request.** Keep evidence in `log/` and end with "details?"
@@ -179,12 +185,14 @@ about what's missing or skipped. The checklist below still applies; the app just
       a 14-day sweep of sources. Present it as "Here's what I think you owe / are owed. Cross out what's
       wrong." Set up `workstreams/` if needed.
 - [ ] **Part 5. Operating model** → `operating-model.md`: cadence and times, notification rules,
-      autonomy levels, escalation, delegate access. Propose the defaults in that file. Mark it `AGREED <date>`.
+      autonomy levels, escalation, delegate access, and the **"What's next" groups** (show the default and ask how they
+      like to choose work, e.g. by focus time vs. quick replies). Propose the defaults in that file. Mark it `AGREED <date>`.
 - [ ] **Part 6. Go live** → create the agreed routines with `create_trigger` (persistent to this
       session, `CRON_TZ={{TIMEZONE}}`). Record their IDs in `operating-model.md`. Run the first morning
       brief live and adjust the format with the principal. **Go-live check (all must be true):** `list_triggers`
       shows each agreed routine enabled with its next run time; the first morning brief posted on its own schedule,
-      not because someone asked; it included any email drafts waiting in Drafts; phone notifications are on (L16).
+      not because someone asked; it included the "What's next" list with drafts waiting; the principal said "What's next" once and got an
+      up-to-date, grouped list with drafts; they know the phrase (give them the quick guide); phone notifications are on (L16).
 - [ ] **Part 7. Day-14 tune-up** → schedule it with `send_later` during Part 6. Then run
       `playbooks/tune-up.md`: what was useless, what was missing, what to do without asking. Update files.
 
@@ -366,11 +374,14 @@ Status: **DRAFT** <!-- becomes "AGREED YYYY-MM-DD" at the end of onboarding Part
 ## Cadence (defaults; adjust in Part 5)
 | When ({{TIMEZONE}}) | Routine | Playbook | Posts when | Trigger ID |
 |---|---|---|---|---|
-| Weekdays 8:25 | Morning brief | `playbooks/morning-brief.md` | always | |
+| Weekdays 8:25 | Morning brief (runs "What's next") | `playbooks/morning-brief.md` | always | |
 | Weekdays 12:45 | Midday slip check | `playbooks/midday-check.md` | only if actionable | |
 | Weekdays 16:45 | End-of-day wrap | `playbooks/end-of-day.md` | only if actionable | |
 | Fridays 15:55 | Weekly review | `playbooks/weekly-review.md` | always | |
 | Before key meetings | Meeting prep | `playbooks/meeting-prep.md` | in the morning brief | |
+| On request | **"What's next"** reset | `playbooks/whats-next.md` | when the principal asks | n/a |
+
+Every check-in also refreshes the to-do list and drafts new items quietly, so drafts are ready before they're asked for.
 
 Archetype add-ons to offer: **executive**, a pre-board pack 5 days before each board meeting ·
 **advisor**, a Monday client-by-client plan · **revenue-leader**, a forecast-call prep ·
@@ -383,8 +394,8 @@ Archetype add-ons to offer: **executive**, a pre-board pack 5 days before each b
 - Don't use chat DMs to self. They don't notify.
 
 ## Autonomy levels
-- **Do:** read sources, update files, draft anything (including email replies saved to Drafts for approval), prep meetings, review helpers.
-- **Do & tell:** spawn a helper for work already requested; close a commitment with evidence.
+- **Do:** read sources, update files, draft anything (a first draft for every to-do item: email replies saved to Drafts, chat replies and documents in `drafts/`), prep meetings, review helpers.
+- **Do & tell:** spawn a helper for work already requested, including a first draft of a Focus work item on the to-do list; close a commitment with evidence.
 - **Ask first:** new work nobody requested; changing goals; anything touching another person.
 - **Never:** send as the principal; push to `main` in code repos; change production or financial data.
 
@@ -397,7 +408,9 @@ Archetype add-ons to offer: **executive**, a pre-board pack 5 days before each b
 - {{DELEGATES}} may see: <!-- nothing · drafts · briefs. Decide in Part 5. -->
 
 ## Format
-- **What's next** is always two groups: **Projects** (name + next step), then **Messages to send** (who + what).
+- **What's next** groups (agree in Part 5; default below): **Focus work** (needs focused time: name · next step ·
+  time · due · draft status), then **Quick hits** (email/chat replies and short asks: who · what · draft status),
+  then **Waiting on others** (only if due), then one **Decide**. Every item shows its draft status.
 
 ## Change log
 <!-- Dated lines, e.g. "2026-12-15 · tune-up: dropped midday check". -->
@@ -551,7 +564,7 @@ comes up, add it here and fold the fix into `onboarding.md`, `connectors.md` or 
 | L13 | GitHub credential errors and failed pushes; the GitHub connection has to be authorized twice. (Pilot 1, 2026-12-03.) | Setup started in the regular Claude chat app instead of Claude Code (claude.ai/code), so GitHub was connected in the wrong place. | Do the whole setup in **Claude Code on the web**: connect GitHub from there, and start the session there. | Setup guide step 1: "Open claude.ai/code first" |
 | L14 | The session runs on the person's own computer and stops when the laptop sleeps. (Pilot 1.) | The session started on local compute instead of a cloud environment. | Switch with **Continue in Cloud**, or start the session from claude.ai/code with a cloud environment selected. Check the network is set to **Full** (L1). | Pre-flight check: confirm "cloud" before the interview starts |
 | L15 | The pilot found that creating the repo from inside Claude Code's own flow avoided credential problems (?). | Unclear (?). It may be that Claude Code sets up the GitHub App access in the same step. | Try the in-Claude-Code repo flow first. If it isn't offered, use `GITHUB-SETUP.md` (L4). | Confirm on the next deployment, then update `GITHUB-SETUP.md` |
-| L16 | The principal likes the agent but says it should draft emails and do things without being prompted each time. (Pilot 1, 2026-12-09.) | Onboarding stopped before Part 6, so no routines were scheduled and the agent only answered when spoken to. The morning-brief playbook also had no step to draft replies on its own. | Finish Parts 5–6: agree the operating model, create the routines, and confirm the first brief arrives on schedule with drafts in the Drafts folder. The morning brief now drafts up to 5 replies a day for approval, never sends. | Part 6 go-live check; checklist "Go-live confirmed" box; morning-brief step 4 |
+| L16 | The principal likes the agent but says it should draft emails and do things without being prompted each time. (Pilot 1, 2026-12-09.) | Onboarding stopped before Part 6, so no routines were scheduled and the agent only answered when spoken to. The morning-brief playbook also had no step to draft replies on its own. | Finish Parts 5–6: agree the operating model, create the routines, and confirm the first brief arrives on schedule with drafts in the Drafts folder. The morning brief now drafts up to 5 replies a day for approval, never sends. The **"What's next"** reset prompt (kit v2.3) refreshes the to-do list, groups it by focus work vs. quick hits, and keeps a first draft ready for every item. | Part 6 go-live check; checklist "Go-live confirmed" box; morning-brief step 4 |
 
 ## Network decision guide (pre-flight)
 | Principal does… | Recommended access | Why |
@@ -562,7 +575,7 @@ comes up, add it here and fold the fix into `onboarding.md`, `connectors.md` or 
 ```
 ### FILE: `SETUP-CHECKLIST.md`
 ```markdown
-# Setup checklist (v1.5, from pilot 1)
+# Setup checklist (v1.6, from pilot 1)
 Standard delivery: a Zoom call where the client shares their screen and the consultant guides.
 A person-facing PDF version lives in the PGA Drive folder. The agent uses this file to check progress.
 
@@ -596,7 +609,8 @@ A person-facing PDF version lives in the PGA Drive folder. The agent uses this f
 
 ## C. After the session
 - [ ] Interview finished on day 1, ideally in the session · go live on day 2 (first morning brief) · week-1 feedback · day-14 check-in · day-30 check-in and testimonial
-- [ ] **Go-live confirmed (day 2):** routines are scheduled and the first brief arrived on its own, with email drafts waiting for approval. Setup is not done until this box is ticked. (L16)
+- [ ] **Go-live confirmed (day 2):** routines are scheduled and the first brief arrived on its own, with email drafts waiting for approval, and "What's next" returns a grouped list with drafts. Give the
+  principal the "What's next" quick guide. Setup is not done until this box is ticked. (L16)
 ```
 ### FILE: `playbooks/role-lenses.md`
 ```markdown
@@ -645,10 +659,9 @@ How the four jobs change by archetype. Use the section that matches `CLAUDE.md` 
 1. `TZ={{TIMEZONE}} date`, `git pull`. Read `goals.md`, `commitments.md` and yesterday's `log/`.
 2. Scan sources since `last_scanned`: email, chat, calendar (today and tomorrow), meeting notes, plus the archetype extras in `role-lenses.md`.
 3. **Re-check sent mail, chat and calendar** and drop anything already done.
-4. **Draft replies without being asked.** For each important email that needs a reply from the principal, create a
-   draft in their email (Gmail: `create_draft`; Outlook: save to Drafts) in their voice (`profile.md` § Working style).
-   **Never send.** At most 5 drafts a day; the rest go on an FYI line. Log each draft (who, subject, one line).
-   Also do any routine work `operating-model.md` § Autonomy lists as **Do** (prep, file updates, research) before posting.
+4. **Run "What's next"** (`playbooks/whats-next.md` steps 1–3): refresh the to-do list, close what's done, group it,
+   and draft every item: email replies to Drafts (at most 5 a day; never send), chat replies and focus-work first
+   drafts in `drafts/` (a helper may draft larger items). Log each draft (who, subject, one line).
 5. Write `log/YYYY-MM-DD.md`: the brief, the evidence (links), and the new `last_scanned`.
 6. Post in this shape, and nothing more:
 
@@ -657,11 +670,69 @@ How the four jobs change by archetype. Use the section that matches `CLAUDE.md` 
 Top 3 today: 1) … (G#) 2) … 3) …
 Slipping: … (or "nothing")
 Prep: <meeting> needs <thing> by <time>
-Drafts ready: <who> re <topic> (approve and send from Drafts) · FYI: <who> · <one line>
+What's next
+  Focus work: <project> · <next step> · ~<time> · Draft ready: <link>
+  Quick hits: <who> · <what> · Draft ready in Drafts
 Decide: X. Recommend A (because Y). Reply A/B.
 details?
 ```
 7. Commit and push. Send a one-line push notification: the bottom line.
+````
+### FILE: `playbooks/whats-next.md`
+````markdown
+# "What's next" (reset prompt)
+When the principal says **"What's next"** (any wording close to it: "whats next", "what's next?", "what now"),
+run this playbook. It resets their day: an up-to-date to-do list, grouped by the kind of attention each item
+needs, with a first draft already waiting for each item they will act on.
+The morning brief runs it automatically, and every check-in during the day keeps the drafts ahead of them.
+
+## 1. Refresh (smallest views first, since `last_scanned`)
+- Email, chat (Slack, Teams), calendar (rest of today and tomorrow), meeting notes, and the task tools in `connectors.md`.
+- **Find new to-dos:** asks of the principal, action items from meetings, replies they owe, prep for upcoming meetings.
+  Add them to `commitments.md` § Owed BY the principal.
+- **Find what's done:** check sent mail, sent chat messages, calendar and documents. A reply sent, a doc shared or a
+  meeting held closes its row (`done` + evidence link). Drop it from the list. Never list something already done.
+
+## 2. Group (the order is fixed)
+1. **Focus work** (needs a block of focused time, usually 30 minutes or more): projects, documents, analysis, decisions
+   that need thought. One line each: name · next step · estimated time · due date · draft status.
+2. **Quick hits** (under about 10 minutes each): email and chat replies, approvals, short asks. One line each:
+   who · what · draft status. Sort by who is waiting longest.
+3. **Waiting on others** (only if something is due or overdue): who · what · since when.
+4. **Decide** (at most one): "Decide: X. Recommend A (because Y). Reply A/B."
+
+Rank inside each group by goal impact × urgency × only-the-principal-can-do-it. Show at most 5 focus items and 8
+quick hits; say "+N more" for the rest.
+
+## 3. Draft first (so they never start from scratch)
+For each item they will act on, the draft should already exist when they ask:
+- **Email reply:** a draft in their email's Drafts folder, in their voice (`profile.md` § Working style). Never send.
+- **Chat reply (Slack, Teams):** chat drafts can't be saved by the agent. Write the reply in `drafts/` and show the text
+  so they can copy and paste it.
+- **Focus work:** a first draft or outline in `drafts/` (or a doc in their drive, if a permission allows), started by
+  the agent or by a helper session (`CLAUDE.md` § Helper sessions). The agent reviews a helper's draft before listing it.
+- Draft status on each line: **Draft ready** (with link) · **Drafting** (ready by <time>) · **Needs you** (what's
+  missing to draft it).
+- If they ask for an item that isn't drafted yet, draft it now, before answering anything else.
+
+## 4. Post
+```
+What's next · <time>
+Focus work
+- <project> · <next step> · ~<time> · due <date> · Draft ready: <link>
+Quick hits
+- <who> · <what> · Draft ready in Drafts
+Waiting on others
+- <who> · <what> · since <date>
+Decide: X. Recommend A (because Y). Reply A/B.
+details?
+```
+Then update `log/YYYY-MM-DD.md` (what changed, drafts created, new `last_scanned`), commit and push.
+No push notification: they asked, so they're already looking.
+
+## Between "What's next" runs
+Every scheduled check-in (morning brief, midday, end-of-day) runs steps 1 and 3 quietly, so new items get drafts
+before the principal asks. It posts only what the check-in's own playbook says to post.
 ````
 ### FILE: `playbooks/midday-check.md`
 ```markdown
@@ -669,6 +740,8 @@ details?
 Scan since `last_scanned`. **Post only if something is actionable** (a key person is waiting, a meeting
 moved, a deadline today is at risk). Otherwise update `last_scanned`, commit, and stay silent.
 Format: at most 3 bullets, action first.
+**Always, even when silent:** run `playbooks/whats-next.md` steps 1 and 3, so new to-dos get first drafts and
+finished ones drop off before the principal next asks "What's next".
 ```
 ### FILE: `playbooks/end-of-day.md`
 ```markdown
@@ -676,7 +749,8 @@ Format: at most 3 bullets, action first.
 1. Compare today's top 3 with what actually happened (sent mail, calendar, notes). Close commitments that have evidence.
 2. Capture new commitments from today's meetings.
 3. **Post only if actionable:** what didn't move and why (one line), tomorrow's first priority, messages still to send.
-4. Commit and push.
+4. Draft tomorrow's first items (`playbooks/whats-next.md` step 3) so the morning list starts with drafts ready.
+5. Commit and push.
 ```
 ### FILE: `playbooks/weekly-review.md`
 ```markdown
@@ -745,6 +819,7 @@ Ask at most 3 questions per message:
 3. What did I ask about that I should just do? (move it to "do & tell" or a standing permission)
 4. Is anything in `goals.md` stale?
 5. Is the tone and length of drafts right?
+6. Does "What's next" group things the way you choose work? Were drafts ready when you asked?
 Then update `operating-model.md` (and its change log), `CLAUDE.md` § Standing permissions, and the
 permission sets. Run `/fewer-permission-prompts` if approvals are still frequent. Schedule the next tune-up.
 ```

@@ -3,10 +3,9 @@
 1. `TZ={{TIMEZONE}} date`, `git pull`. Read `goals.md`, `commitments.md` and yesterday's `log/`.
 2. Scan sources since `last_scanned`: email, chat, calendar (today and tomorrow), meeting notes, plus the archetype extras in `role-lenses.md`.
 3. **Re-check sent mail, chat and calendar** and drop anything already done.
-4. **Draft replies without being asked.** For each important email that needs a reply from the principal, create a
-   draft in their email (Gmail: `create_draft`; Outlook: save to Drafts) in their voice (`profile.md` § Working style).
-   **Never send.** At most 5 drafts a day; the rest go on an FYI line. Log each draft (who, subject, one line).
-   Also do any routine work `operating-model.md` § Autonomy lists as **Do** (prep, file updates, research) before posting.
+4. **Run "What's next"** (`playbooks/whats-next.md` steps 1–3): refresh the to-do list, close what's done, group it,
+   and draft every item: email replies to Drafts (at most 5 a day; never send), chat replies and focus-work first
+   drafts in `drafts/` (a helper may draft larger items). Log each draft (who, subject, one line).
 5. Write `log/YYYY-MM-DD.md`: the brief, the evidence (links), and the new `last_scanned`.
 6. Post in this shape, and nothing more:
 
@@ -15,7 +14,9 @@
 Top 3 today: 1) … (G#) 2) … 3) …
 Slipping: … (or "nothing")
 Prep: <meeting> needs <thing> by <time>
-Drafts ready: <who> re <topic> (approve and send from Drafts) · FYI: <who> · <one line>
+What's next
+  Focus work: <project> · <next step> · ~<time> · Draft ready: <link>
+  Quick hits: <who> · <what> · Draft ready in Drafts
 Decide: X. Recommend A (because Y). Reply A/B.
 details?
 ```

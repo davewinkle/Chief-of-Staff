@@ -1,4 +1,4 @@
-# Setup checklist (v1.5, from pilot 1)
+# Setup checklist (v1.6, from pilot 1)
 Standard delivery: a Zoom call where the client shares their screen and the consultant guides.
 A person-facing PDF version lives in the PGA Drive folder. The agent uses this file to check progress.
 
@@ -32,4 +32,5 @@ A person-facing PDF version lives in the PGA Drive folder. The agent uses this f
 
 ## C. After the session
 - [ ] Interview finished on day 1, ideally in the session · go live on day 2 (first morning brief) · week-1 feedback · day-14 check-in · day-30 check-in and testimonial
-- [ ] **Go-live confirmed (day 2):** routines are scheduled and the first brief arrived on its own, with email drafts waiting for approval. Setup is not done until this box is ticked. (L16)
+- [ ] **Go-live confirmed (day 2):** routines are scheduled and the first brief arrived on its own, with email drafts waiting for approval, and "What's next" returns a grouped list with drafts. Give the
+  principal the "What's next" quick guide. Setup is not done until this box is ticked. (L16)
