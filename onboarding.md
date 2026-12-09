@@ -35,12 +35,12 @@ about what's missing or skipped. The checklist below still applies; the app just
       a 14-day sweep of sources. Present it as "Here's what I think you owe / are owed. Cross out what's
       wrong." Set up `workstreams/` if needed.
 - [ ] **Part 5. Operating model** → `operating-model.md`: cadence and times, notification rules,
-      autonomy levels, escalation, delegate access. Propose the defaults in that file. Mark it `AGREED <date>`.
+      autonomy levels (incl. the Start & show daily cap), escalation, delegate access. Propose the defaults in that file. Mark it `AGREED <date>`.
 - [ ] **Part 6. Go live** → create the agreed routines with `create_trigger` (persistent to this
       session, `CRON_TZ={{TIMEZONE}}`). Record their IDs in `operating-model.md`. Run the first morning
       brief live and adjust the format with the principal. **Go-live check (all must be true):** `list_triggers`
       shows each agreed routine enabled with its next run time; the first morning brief posted on its own schedule,
-      not because someone asked; it included any email drafts waiting in Drafts; phone notifications are on (L16).
+      not because someone asked; it included any email drafts waiting in Drafts and, if Start & show is on, any started projects; phone notifications are on (L16).
 - [ ] **Part 7. Day-14 tune-up** → schedule it with `send_later` during Part 6. Then run
       `playbooks/tune-up.md`: what was useless, what was missing, what to do without asking. Update files.
 

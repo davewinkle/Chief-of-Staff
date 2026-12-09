@@ -5,5 +5,6 @@ Ask at most 3 questions per message:
 3. What did I ask about that I should just do? (move it to "do & tell" or a standing permission)
 4. Is anything in `goals.md` stale?
 5. Is the tone and length of drafts right?
+6. Were the Start & show projects useful? (raise, lower or zero the daily cap)
 Then update `operating-model.md` (and its change log), `CLAUDE.md` § Standing permissions, and the
 permission sets. Run `/fewer-permission-prompts` if approvals are still frequent. Schedule the next tune-up.
