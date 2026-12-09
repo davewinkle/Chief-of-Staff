@@ -21,7 +21,7 @@ Archetype add-ons to offer: **executive**, a pre-board pack 5 days before each b
 - Don't use chat DMs to self. They don't notify.
 
 ## Autonomy levels
-- **Do:** read sources, update files, draft anything, prep meetings, review helpers.
+- **Do:** read sources, update files, draft anything (including email replies saved to Drafts for approval), prep meetings, review helpers.
 - **Do & tell:** spawn a helper for work already requested; close a commitment with evidence.
 - **Ask first:** new work nobody requested; changing goals; anything touching another person.
 - **Never:** send as the principal; push to `main` in code repos; change production or financial data.
