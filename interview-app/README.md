@@ -25,6 +25,7 @@ for the chief of staff that fills in as they answer. No jargon: no "repo", "conn
 | vips[] | `profile.md` Key people |
 | late[], putOff, offPlate | `profile.md`, plus first items in `commitments.md` (owed by the agent) |
 | tools[], mail | `connectors.md` Inventory |
+| groups (Focus work vs. quick hits · Client or project · Due date), drafts (First draft of everything · Email replies only · Just the list) | `operating-model.md` § Format "What's next" groups and § Autonomy drafting (`playbooks/whats-next.md`) |
 | skipped[] | Mark those values `(default, unconfirmed)` and revisit at the Day-14 tune-up |
 
 Then continue the interview in chat for **gaps only**, at most 3 questions at a time.

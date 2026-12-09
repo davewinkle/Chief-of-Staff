@@ -147,7 +147,7 @@ button:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
 
 <script>
 {
-const D = {name:"",title:"",org:"",agent:"",tone:"Straight to the point",tz:"Eastern",start:"8:00",end:"17:00",weekends:"Quiet",brief:"8:30",kind:"",remit:"",goals:["","",""],risk:-1,notDoing:"",vips:[],assistant:"No",assistantName:"",late:[],putOff:"",offPlate:"",tools:[],mail:"",guard:{replies:"Draft for my OK",calendar:"Always ask",followups:"Draft for my OK"},pings:"Decisions + urgent VIPs",skipped:[]};
+const D = {name:"",title:"",org:"",agent:"",tone:"Straight to the point",tz:"Eastern",start:"8:00",end:"17:00",weekends:"Quiet",brief:"8:30",kind:"",remit:"",goals:["","",""],risk:-1,notDoing:"",vips:[],assistant:"No",assistantName:"",late:[],putOff:"",offPlate:"",tools:[],mail:"",guard:{replies:"Draft for my OK",calendar:"Always ask",followups:"Draft for my OK"},pings:"Decisions + urgent VIPs",groups:"Focus work vs. quick hits",drafts:"First draft of everything",skipped:[]};
 let A = JSON.parse(JSON.stringify(D)), i = 0, db = null, ref = null, done = false;
 const $ = s => document.querySelector(s);
 const SPARK = '<svg viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M12 2l1.8 5.6L19.5 9.5l-5.7 1.9L12 17l-1.8-5.6L4.5 9.5l5.7-1.9z"/><path d="M19 14l.9 2.6 2.6.9-2.6.9L19 21l-.9-2.6-2.6-.9 2.6-.9z" opacity=".8"/></svg>';
@@ -194,12 +194,15 @@ const STEPS = [
   <label class="q">Your work email runs on…</label>${chips("mail", ["Google","Microsoft","Something else","Not sure"], false)}`},
  {t:"Set the ground rules", w:"Your chief of staff never sends anything as you without your OK. You decide how much they prepare on their own.", h:()=>`
   ${[["replies","Email replies"],["followups","Following up with people"],["calendar","Calendar changes"]].map(g=>`<div class="guard"><b>${g[1]}</b><div class="seg" data-g="${g[0]}">`+["Do it and tell me","Draft for my OK","Always ask"].map(o=>`<button type="button" data-v="${o}">${o}</button>`).join("")+`</div></div>`).join("")}
-  <label class="q">Buzz my phone for…</label>${chips("pings", ["Decisions only","Decisions + urgent VIPs","Keep me posted"], false)}`},
+  <label class="q">Buzz my phone for…</label>${chips("pings", ["Decisions only","Decisions + urgent VIPs","Keep me posted"], false)}
+  <label class="q">When I say <b>"What's next"</b>, group my to-do list by… <span class="hint">You get a fresh list any time you ask</span></label>${chips("groups", ["Focus work vs. quick hits","Client or project","Due date"], false)}
+  <label class="q">Have drafts ready for my to-dos?</label>${chips("drafts", ["First draft of everything","Email replies only","Just the list"], false)}`},
 ];
 const FINAL = {t:"", h:()=>`<div class="step">Complete</div><h2 id="doneTitle"></h2><p class="why" id="doneWhy"></p>
   <div class="next"><div><span>Your consultant reviews your answers with your new chief of staff. Nothing is connected or sent yet.</span></div>
   <div><span>You connect your email, calendar and notes together in a short setup call.</span></div>
-  <div><span>Your first morning brief arrives. You tell it what to change, in plain words.</span></div></div>
+  <div><span>Your first morning brief arrives. You tell it what to change, in plain words.</span></div>
+  <div><span>Any time of day, say <b>"What's next"</b> for an up-to-date to-do list, grouped your way, with first drafts ready for your review.</span></div></div>
   <div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:20px"><button class="btn" type="button" id="edit">Change an answer</button><button class="btn" type="button" id="copy">Copy my answers</button></div>`};
 
 function render(){
@@ -241,7 +244,7 @@ function badge(){
   const gl=$("#bGoals"); gl.textContent=""; const gs=A.goals.map((t,n)=>[t,n]).filter(z=>z[0]);
   if(!gs.length){const li=document.createElement("li");li.className="bv empty";li.style.listStyle="none";li.textContent="Not set yet";gl.appendChild(li);} else gs.forEach(([t,n])=>{const li=document.createElement("li");li.textContent=t+(A.risk===n?"  (at risk)":"");if(A.risk===n)li.className="risky";gl.appendChild(li);});
   const put=(id,t)=>{const e=$(id);e.textContent=t||"Not set yet";e.className="bv"+(t?"":" empty");};
-  put("#bVips",A.vips.join(", ")); put("#bStyle",A.tone+(A.pings?" · phone buzzes for: "+A.pings:"")); put("#bTools",A.tools.join(", "));
+  put("#bVips",A.vips.join(", ")); put("#bStyle",A.tone+(A.pings?" · phone buzzes for: "+A.pings:"")+(A.groups?" · What's next: "+A.groups.toLowerCase()+(A.drafts&&A.drafts!=="Just the list"?", drafts ready":""):"")); put("#bTools",A.tools.join(", "));
   const filled=[A.name,A.agent,A.kind,A.goals[0],A.vips.length,A.late.length||A.putOff,A.tools.length,A.mail].filter(Boolean).length;
   $("#bPct").style.width=(done?100:Math.round(filled/8*100))+"%"; $("#stamp").classList.toggle("on",done);
 }
