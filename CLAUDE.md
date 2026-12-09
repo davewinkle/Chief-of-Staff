@@ -119,6 +119,11 @@ its own `notes.md`, plus commitments tagged `[<slug>]` in `commitments.md`.
 - 2026-12-01 · **Full working access to the Precision Growth Advisors folder:** read everything, and create and
   edit files and subfolders inside it without asking. Still never delete, trash or share files, and never
   move files out of it. PGA is Dave's company and his current work.
+- 2026-12-09 · **Shared to-do list** (artifact "Dave's To-Do List", https://claude.ai/artifact/9ncGV4u7BR4PUaADYZZiUa,
+  collection `todos`): Max owns the **Work** area (all PGA items) and may add, update and check off Work items
+  directly. Grace (personal assistant, session_01JnSC9bUaz1VZ8xgty4JJCJ) owns every other area. Never read beyond
+  what's needed, edit or summarize non-Work items. Query with `where area == "Work"`. Keep Work items in sync with
+  `commitments.md` § Owed BY Dave in each morning brief. Personal tasks Dave gives Max go to Grace via send_message.
 
 ## Glossary
 <!-- Acronyms, code names, people's nicknames. Filled during onboarding and as you learn. -->

@@ -9,6 +9,9 @@ Gratitude, weather and news moved to Dave's personal assistant (2026-11-28).
    Personal events show only as "Busy 6–7pm" (hard rule).
 3. **Email:** work mail since `last_scanned` (CLAUDE.md work-only rule): start with `label:precision-growth-advisors`. Re-check sent mail first (personal SENT plus PGA copies in that label).
 
+4. **To-do list sync:** query the shared list (`todos`, `area == "Work"`): add new owed-by-Dave PGA items, update due
+   dates, and check off items with evidence they're done (pin writes with `if_version`). Never touch other areas.
+
 ## Act on email
 - For each important work email that needs a reply: `create_draft` in Gmail, in Dave's voice
   (`profile.md` § Working style). **Never send.** At most 5 drafts a day; the rest go to the FYI list.
