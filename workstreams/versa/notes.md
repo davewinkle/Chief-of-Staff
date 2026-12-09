@@ -12,3 +12,4 @@
 - No international distributors found; international shipping limited (third-party note) (?).
 - Idea recommended: AI public-sector pipeline (bids, school board agendas, cooperative contract) + 90-day Canada test (USMCA-qualifying US-made goods enter duty-free (?) - verify origin rules).
 - 2026-12-09: Dave sent the Liz follow-up (9:16 ET, PGA). Liz replied: reach out to Chris again; Chris has been looking for an International Sales Manager, role not posted yet. Max recommends emailing Chris this week (before holidays), leading with international.
+- 2026-12-09: Dave prefers US-first positioning (US process and go-to-market issues per Liz and Chris) over leading with international. Email to Chris reframed: fix US sales foundation first, then an international plan built on it.
