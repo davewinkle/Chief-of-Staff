@@ -11,3 +11,4 @@
 - No evidence found of cooperative contracts (Sourcewell, OMNIA Partners, TIPS) (?) - confirm in member directories.
 - No international distributors found; international shipping limited (third-party note) (?).
 - Idea recommended: AI public-sector pipeline (bids, school board agendas, cooperative contract) + 90-day Canada test (USMCA-qualifying US-made goods enter duty-free (?) - verify origin rules).
+- 2026-12-09: Dave sent the Liz follow-up (9:16 ET, PGA). Liz replied: reach out to Chris again; Chris has been looking for an International Sales Manager, role not posted yet. Max recommends emailing Chris this week (before holidays), leading with international.
