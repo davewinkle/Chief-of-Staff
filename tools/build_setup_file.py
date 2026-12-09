@@ -16,7 +16,7 @@ def block(p):
     t = open(os.path.join(K, p)).read().strip()
     f = '````' if '```' in t else '```'
     return f"### FILE: `{p}`\n{f}{'json' if p.endswith('.json') else 'markdown'}\n{t}\n{f}"
-HEAD = """# AI Chief of Staff: Setup File (Starter Kit v2.3)
+HEAD = """# AI Chief of Staff: Setup File (Starter Kit v2.2)
 *Precision Growth Advisors · Executive AI Chief of Staff™*
 
 ---
@@ -33,7 +33,7 @@ They are not technical.
      selected, and set the cloud environment's Network access to Full. See the 3 rules below.
 2. **Create every file** listed under "Repository files" below, at the exact path shown, with exactly the
    contents shown (the text inside each code block). Create folders as needed.
-3. **Commit and push** to the repo's default branch with the message "Chief of staff starter kit v2.3".
+3. **Commit and push** to the repo's default branch with the message "Chief of staff starter kit v2.2".
    If the push fails, see SETUP-LESSONS L3, L13 and L15, tell the person in one line, and help them fix it.
 4. **Tell the person it's done** in one short line, then follow the new `CLAUDE.md`. It will put you in onboarding:
    start Part 0 of `onboarding.md` (the interview). Ask at most 3 questions at a time.

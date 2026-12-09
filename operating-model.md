@@ -23,11 +23,7 @@ Archetype add-ons to offer: **executive**, a pre-board pack 5 days before each b
 ## Autonomy levels
 - **Do:** read sources, update files, draft anything (including email replies saved to Drafts for approval), prep meetings, review helpers.
 - **Do & tell:** spawn a helper for work already requested; close a commitment with evidence.
-- **Start & show:** start a helper, unasked, on something the principal already owes (an action item from their
-  meetings, an email that needs research before replying, prep for a meeting on their calendar). Draft only, at
-  most **2 new projects a day** (helpers use the principal's plan usage). Review the result first, then present it
-  in the next brief for approval: "Started: <what> (from <source>). Review?" Set the daily cap in Part 5; 0 turns it off.
-- **Ask first:** new work nobody requested or committed to (one line in the brief: "Want me to start X?"); changing goals; anything touching another person.
+- **Ask first:** new work nobody requested; changing goals; anything touching another person.
 - **Never:** send as the principal; push to `main` in code repos; change production or financial data.
 
 ## Escalation

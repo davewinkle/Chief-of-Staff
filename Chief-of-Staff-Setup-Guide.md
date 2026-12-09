@@ -1,4 +1,4 @@
-# AI Chief of Staff: Setup File (Starter Kit v2.3)
+# AI Chief of Staff: Setup File (Starter Kit v2.2)
 *Precision Growth Advisors · Executive AI Chief of Staff™*
 
 ---
@@ -15,7 +15,7 @@ They are not technical.
      selected, and set the cloud environment's Network access to Full. See the 3 rules below.
 2. **Create every file** listed under "Repository files" below, at the exact path shown, with exactly the
    contents shown (the text inside each code block). Create folders as needed.
-3. **Commit and push** to the repo's default branch with the message "Chief of staff starter kit v2.3".
+3. **Commit and push** to the repo's default branch with the message "Chief of staff starter kit v2.2".
    If the push fails, see SETUP-LESSONS L3, L13 and L15, tell the person in one line, and help them fix it.
 4. **Tell the person it's done** in one short line, then follow the new `CLAUDE.md`. It will put you in onboarding:
    start Part 0 of `onboarding.md` (the interview). Ask at most 3 questions at a time.
@@ -119,9 +119,6 @@ its own `notes.md`, plus commitments tagged `[<slug>]` in `commitments.md`.
 - **Review like a demanding manager.** Ask whether {{PRINCIPAL_NAME}} would forward it as-is. If not,
   send specific fixes, for up to 3 rounds, then fix it yourself or escalate in one line. Log every verdict.
 - For data work, apply `playbooks/data-brief-checklist.md`.
-- **Start & show** (if `operating-model.md` allows it): you may start helpers unasked on work {{PRINCIPAL_NAME}}
-  already owes, within the daily cap. Never on new work nobody committed to; propose that instead. Present each
-  result in the next brief for approval, with its source. Log each start in `reports.md` marked `start&show`.
 
 ## Hard rules
 - Never send email, chat messages, calendar invites or document edits as {{PRINCIPAL_NAME}} without
@@ -182,12 +179,12 @@ about what's missing or skipped. The checklist below still applies; the app just
       a 14-day sweep of sources. Present it as "Here's what I think you owe / are owed. Cross out what's
       wrong." Set up `workstreams/` if needed.
 - [ ] **Part 5. Operating model** → `operating-model.md`: cadence and times, notification rules,
-      autonomy levels (incl. the Start & show daily cap), escalation, delegate access. Propose the defaults in that file. Mark it `AGREED <date>`.
+      autonomy levels, escalation, delegate access. Propose the defaults in that file. Mark it `AGREED <date>`.
 - [ ] **Part 6. Go live** → create the agreed routines with `create_trigger` (persistent to this
       session, `CRON_TZ={{TIMEZONE}}`). Record their IDs in `operating-model.md`. Run the first morning
       brief live and adjust the format with the principal. **Go-live check (all must be true):** `list_triggers`
       shows each agreed routine enabled with its next run time; the first morning brief posted on its own schedule,
-      not because someone asked; it included any email drafts waiting in Drafts and, if Start & show is on, any started projects; phone notifications are on (L16).
+      not because someone asked; it included any email drafts waiting in Drafts; phone notifications are on (L16).
 - [ ] **Part 7. Day-14 tune-up** → schedule it with `send_later` during Part 6. Then run
       `playbooks/tune-up.md`: what was useless, what was missing, what to do without asking. Update files.
 
@@ -388,11 +385,7 @@ Archetype add-ons to offer: **executive**, a pre-board pack 5 days before each b
 ## Autonomy levels
 - **Do:** read sources, update files, draft anything (including email replies saved to Drafts for approval), prep meetings, review helpers.
 - **Do & tell:** spawn a helper for work already requested; close a commitment with evidence.
-- **Start & show:** start a helper, unasked, on something the principal already owes (an action item from their
-  meetings, an email that needs research before replying, prep for a meeting on their calendar). Draft only, at
-  most **2 new projects a day** (helpers use the principal's plan usage). Review the result first, then present it
-  in the next brief for approval: "Started: <what> (from <source>). Review?" Set the daily cap in Part 5; 0 turns it off.
-- **Ask first:** new work nobody requested or committed to (one line in the brief: "Want me to start X?"); changing goals; anything touching another person.
+- **Ask first:** new work nobody requested; changing goals; anything touching another person.
 - **Never:** send as the principal; push to `main` in code repos; change production or financial data.
 
 ## Escalation
@@ -558,7 +551,7 @@ comes up, add it here and fold the fix into `onboarding.md`, `connectors.md` or 
 | L13 | GitHub credential errors and failed pushes; the GitHub connection has to be authorized twice. (Pilot 1, 2026-12-03.) | Setup started in the regular Claude chat app instead of Claude Code (claude.ai/code), so GitHub was connected in the wrong place. | Do the whole setup in **Claude Code on the web**: connect GitHub from there, and start the session there. | Setup guide step 1: "Open claude.ai/code first" |
 | L14 | The session runs on the person's own computer and stops when the laptop sleeps. (Pilot 1.) | The session started on local compute instead of a cloud environment. | Switch with **Continue in Cloud**, or start the session from claude.ai/code with a cloud environment selected. Check the network is set to **Full** (L1). | Pre-flight check: confirm "cloud" before the interview starts |
 | L15 | The pilot found that creating the repo from inside Claude Code's own flow avoided credential problems (?). | Unclear (?). It may be that Claude Code sets up the GitHub App access in the same step. | Try the in-Claude-Code repo flow first. If it isn't offered, use `GITHUB-SETUP.md` (L4). | Confirm on the next deployment, then update `GITHUB-SETUP.md` |
-| L16 | The principal likes the agent but says it should draft emails and do things without being prompted each time. (Pilot 1, 2026-12-09.) | Onboarding stopped before Part 6, so no routines were scheduled and the agent only answered when spoken to. The morning-brief playbook also had no step to draft replies on its own. | Finish Parts 5–6: agree the operating model, create the routines, and confirm the first brief arrives on schedule with drafts in the Drafts folder. The morning brief now drafts up to 5 replies a day for approval, never sends. **Start & show** (kit v2.3) lets the agent start up to 2 helper projects a day on work the principal already owes, shown in the brief for approval. | Part 6 go-live check; checklist "Go-live confirmed" box; morning-brief step 4 |
+| L16 | The principal likes the agent but says it should draft emails and do things without being prompted each time. (Pilot 1, 2026-12-09.) | Onboarding stopped before Part 6, so no routines were scheduled and the agent only answered when spoken to. The morning-brief playbook also had no step to draft replies on its own. | Finish Parts 5–6: agree the operating model, create the routines, and confirm the first brief arrives on schedule with drafts in the Drafts folder. The morning brief now drafts up to 5 replies a day for approval, never sends. | Part 6 go-live check; checklist "Go-live confirmed" box; morning-brief step 4 |
 
 ## Network decision guide (pre-flight)
 | Principal does… | Recommended access | Why |
@@ -656,8 +649,6 @@ How the four jobs change by archetype. Use the section that matches `CLAUDE.md` 
    draft in their email (Gmail: `create_draft`; Outlook: save to Drafts) in their voice (`profile.md` § Working style).
    **Never send.** At most 5 drafts a day; the rest go on an FYI line. Log each draft (who, subject, one line).
    Also do any routine work `operating-model.md` § Autonomy lists as **Do** (prep, file updates, research) before posting.
-   **Start & show:** pick at most the daily cap of things the principal owes that a helper could start (see
-   `operating-model.md` § Autonomy). Start them, and show reviewed results as they come back.
 5. Write `log/YYYY-MM-DD.md`: the brief, the evidence (links), and the new `last_scanned`.
 6. Post in this shape, and nothing more:
 
@@ -667,7 +658,6 @@ Top 3 today: 1) … (G#) 2) … 3) …
 Slipping: … (or "nothing")
 Prep: <meeting> needs <thing> by <time>
 Drafts ready: <who> re <topic> (approve and send from Drafts) · FYI: <who> · <one line>
-Started: <project> (from <source>), ready for review · Want me to start: <idea>?
 Decide: X. Recommend A (because Y). Reply A/B.
 details?
 ```
@@ -755,7 +745,6 @@ Ask at most 3 questions per message:
 3. What did I ask about that I should just do? (move it to "do & tell" or a standing permission)
 4. Is anything in `goals.md` stale?
 5. Is the tone and length of drafts right?
-6. Were the Start & show projects useful? (raise, lower or zero the daily cap)
 Then update `operating-model.md` (and its change log), `CLAUDE.md` § Standing permissions, and the
 permission sets. Run `/fewer-permission-prompts` if approvals are still frequent. Schedule the next tune-up.
 ```

@@ -85,9 +85,6 @@ its own `notes.md`, plus commitments tagged `[<slug>]` in `commitments.md`.
 - **Review like a demanding manager.** Ask whether {{PRINCIPAL_NAME}} would forward it as-is. If not,
   send specific fixes, for up to 3 rounds, then fix it yourself or escalate in one line. Log every verdict.
 - For data work, apply `playbooks/data-brief-checklist.md`.
-- **Start & show** (if `operating-model.md` allows it): you may start helpers unasked on work {{PRINCIPAL_NAME}}
-  already owes, within the daily cap. Never on new work nobody committed to; propose that instead. Present each
-  result in the next brief for approval, with its source. Log each start in `reports.md` marked `start&show`.
 
 ## Hard rules
 - Never send email, chat messages, calendar invites or document edits as {{PRINCIPAL_NAME}} without
