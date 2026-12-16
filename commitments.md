@@ -22,5 +22,5 @@
 - [lumengeo] ~~Replace placeholder share estimates~~ done 2026-12-05 (helper analysis in binder)
 | What | Asked | Due | Status |
 |---|---|---|---|
-| [oatey] Draft Neal Founding Client email (pilot 1 results) for Dave's review, unless Dave says wait | 2026-12-14 (offered in brief) | Thu 2026-12-17 | open |
+| [oatey] Draft Neal Founding Client email (pilot 1 results) for Dave's review, unless Dave says wait | 2026-12-14 (offered in brief) | Thu 2026-12-17 | done 2026-12-16 (Gmail draft r-4208440203224055491, To blank) |
 | Survey emails fixed 2026-12-04: Gmail grant reconnected in EmailJS; template subjects corrected. Remaining idea: visible error + backup lead capture on the page (needs site host) | 2026-12-04 | — | done (follow-up optional) |
