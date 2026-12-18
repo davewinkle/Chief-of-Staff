@@ -19,7 +19,7 @@ h1{color:var(--navy);font-size:21pt;line-height:1.05;margin:8px 0 0}
 .asof{font-size:9pt;color:var(--mute);margin-top:5px}
 .bl{margin-top:.14in;background:var(--bg);border-left:5px solid var(--gold);border-radius:6px;padding:.12in .2in;font-size:10.8pt;line-height:1.42}
 .bl b{color:var(--navy)}
-h2{color:var(--navy);font-size:11.5pt;letter-spacing:.08em;margin:.17in 0 .07in;display:flex;align-items:center;gap:8px}
+h2{color:var(--navy);font-size:11.5pt;letter-spacing:.08em;margin:.13in 0 .06in;display:flex;align-items:center;gap:8px}
 h2::after{content:"";flex:1;height:2px;background:var(--gold);opacity:.55}
 h2 .k{width:22px;height:22px;border-radius:50%;background:var(--navy);color:var(--gold);font-size:10pt;display:grid;place-items:center;flex:none}
 .flow{display:grid;grid-template-columns:repeat(4,1fr);gap:.1in}
@@ -30,16 +30,24 @@ table{width:100%;border-collapse:collapse;font-size:9.5pt;line-height:1.33}
 th,td{text-align:left;vertical-align:top;padding:5px 8px;border-bottom:1px solid var(--line)}
 th{width:1.45in;color:var(--navy);font-weight:700;background:var(--bg)}
 td b{color:var(--navy)}
-.two{display:grid;grid-template-columns:1fr 1fr;gap:.1in .25in}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:.06in .25in}
 .it{display:flex;gap:8px;align-items:baseline;font-size:9.8pt;line-height:1.35}
 .it::before{content:"✓";color:var(--gold);font-weight:700;font-size:11pt;flex:none}
 .it b{color:var(--navy)}
 .rec{border:2px solid var(--navy);border-radius:8px;padding:.1in .18in}
 .rec .it{margin:3px 0}
 .risk{display:grid;grid-template-columns:1fr 1fr;gap:.08in .2in}
-.rk{font-size:9.5pt;line-height:1.35;background:var(--bg);border-radius:6px;padding:7px 10px}
+.rk{font-size:9.2pt;line-height:1.3;background:var(--bg);border-radius:6px;padding:7px 10px}
 .rk b{display:block;color:var(--navy)}
 .rk i{font-style:normal;color:#8a6a10;font-weight:700}
+.cost{display:grid;grid-template-columns:1fr 1.25fr 1fr;gap:.1in}
+.cc{background:var(--bg);border:1px solid var(--line);border-radius:7px;padding:7px 10px;font-size:8.8pt;line-height:1.3}
+.cc em{display:block;font-style:normal;font-size:7pt;font-weight:700;letter-spacing:.1em;color:var(--mute)}
+.cc b{display:block;color:var(--navy);font-size:9.8pt;margin-top:1px}
+.cc strong{display:block;color:var(--navy);font-size:16pt;line-height:1.1;margin:2px 0}
+.cc strong small{font-size:8.5pt;font-weight:400;color:var(--mute)}
+.cc.best{background:var(--pill);border:2px solid var(--gold)}.cc.best em{color:#8a6a10}
+.cnote{font-size:8pt;color:var(--mute);margin-top:5px;line-height:1.3}
 .note{font-size:9.3pt;line-height:1.38;color:var(--ink);background:var(--pill);border:1px solid #e6d59a;border-radius:6px;padding:7px 11px;margin-top:.1in}
 .note b{color:var(--navy)}
 .src{font-size:7.6pt;color:var(--mute);line-height:1.35;margin-top:.12in}
@@ -79,6 +87,7 @@ td b{color:var(--navy)}
   <tr><th>Cloud session isolation</th><td>Each session runs in an isolated VM. Network access from the VM is limited by default, and outbound traffic passes through a security proxy for logging and abuse prevention.</td></tr>
   <tr><th>Credentials</th><td>GitHub credentials are <b>stored encrypted on Anthropic's servers and never enter the session's VM</b>. A proxy attaches them server-side. Other saved API keys are likewise attached outside the sandbox.</td></tr>
  </table>
+ <div class="note"><b>Good to know:</b> Zero Data Retention (ZDR) is offered only for qualified Enterprise accounts, and organizations with ZDR or customer-managed keys cannot use Claude's cloud sessions. If your policy requires ZDR, we will scope a compatible setup with your team.</div>
 </div>
 <div class="ft"><div><div class="gold">precisiongrowthadv.com</div>dave@precisiongrowthadv.com</div><div class="c"><b>QUESTIONS? LET'S TALK</b><span>calendly.com/dave-precisiongrowthadv/30min</span></div><div class="r">© 2026 Precision Growth Advisors, LLC<br>Page 1 of 2</div></div>
 </div>
@@ -108,7 +117,15 @@ td b{color:var(--navy)}
   <div class="it"><span><b>Host the notes repository in your company's GitHub organization</b> as a private repository, with access limited to the executive and named admins.</span></div>
  </div>
 
- <h2><span class="k">5</span>REMAINING RISKS, AND HOW WE MANAGE THEM</h2>
+ <h2><span class="k">5</span>PLAN OPTIONS &amp; COST (ONE EXECUTIVE)</h2>
+ <div class="cost">
+  <div class="cc"><em>INDIVIDUAL · CONSUMER TERMS</em><b>Claude Max</b><strong>$100<small>/mo</small></strong><span>Workable for a pilot with "Help improve our AI models" turned off. Personal account, no company contract or admin control.</span></div>
+  <div class="cc best"><em>RECOMMENDED · COMMERCIAL TERMS</em><b>Claude Team: 1 Premium + 1 Standard seat</b><strong>$120<small>/mo annual</small></strong><span>$150/mo billed monthly. 2-seat minimum; the second seat can go to an assistant or another executive. No training, DPA, admin control.</span></div>
+  <div class="cc"><em>LARGER ROLLOUTS</em><b>Claude Enterprise</b><strong>$20<small>/seat + usage</small></strong><span>Usage billed at API rates, 20-seat minimum. Adds SSO/SCIM, audit logs, custom retention, customer-managed keys, HIPAA BAA.</span></div>
+ </div>
+ <div class="cnote">List prices in USD, excluding tax, from claude.com/pricing (December 2026). Premium seats carry 5x the usage of Standard; an active AI chief of staff is heavy use, so we size for Premium/Max. Lighter use: Pro ($20/mo) or 2 Standard Team seats ($40/mo annual).</div>
+
+ <h2><span class="k">6</span>REMAINING RISKS, AND HOW WE MANAGE THEM</h2>
  <div class="risk">
   <div class="rk"><b>Data is processed by a third party</b>Content is sent to Anthropic for processing and kept for a limited period. <i>Managed by</i> commercial terms, the DPA, certifications and least-access connectors.</div>
   <div class="rk"><b>AI can make mistakes</b>It can misread a thread or miss context. <i>Managed by</i> human approval of every outbound action and flagged uncertainty.</div>
@@ -116,9 +133,8 @@ td b{color:var(--navy)}
   <div class="rk"><b>Connector access mirrors the user</b>It can see what the executive can see in a connected tool. <i>Managed by</i> connecting only what's needed and admin review.</div>
  </div>
 
- <div class="note"><b>Good to know:</b> Zero Data Retention (ZDR) is offered only for qualified Enterprise accounts, and organizations with ZDR or customer-managed keys cannot use Claude's cloud sessions. If your policy requires ZDR, we will scope a compatible setup with your team.</div>
 
- <div class="src"><b>Sources (December 2026):</b> Anthropic Trust Center, trust.anthropic.com · Claude Code data usage, code.claude.com/docs/en/data-usage · Claude Code in the cloud, code.claude.com/docs/en/claude-code-on-the-web · Anthropic Data Processing Addendum (assets.claude.com) · Privacy Center: "Is my data used for model training?" and "What certifications has Anthropic obtained?" (privacy.claude.com) · Anthropic, "Updates to Consumer Terms and Privacy Policy." This overview summarizes public documentation and is not legal advice. Your signed agreement with Anthropic governs.</div>
+ <div class="src"><b>Sources (December 2026):</b> Claude plans &amp; pricing, claude.com/pricing · Anthropic Trust Center, trust.anthropic.com · Claude Code data usage, code.claude.com/docs/en/data-usage · Claude Code in the cloud, code.claude.com/docs/en/claude-code-on-the-web · Anthropic Data Processing Addendum (assets.claude.com) · Privacy Center: "Is my data used for model training?" and "What certifications has Anthropic obtained?" (privacy.claude.com) · Anthropic, "Updates to Consumer Terms and Privacy Policy." This overview summarizes public documentation and is not legal advice. Your signed agreement with Anthropic governs.</div>
 </div>
 <div class="ft"><div><div class="gold">precisiongrowthadv.com</div>dave@precisiongrowthadv.com</div><div class="c"><b>QUESTIONS? LET'S TALK</b><span>calendly.com/dave-precisiongrowthadv/30min</span></div><div class="r">© 2026 Precision Growth Advisors, LLC<br>Page 2 of 2</div></div>
 </div>
