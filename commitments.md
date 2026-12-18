@@ -6,7 +6,8 @@
 | Who | What | Due | Source | Status | Goal |
 |---|---|---|---|---|---|
 | Jules [pilot-1] | Day-14 tune-up for Oliver; then ask for the testimonial | ~2026-12-17 | kit playbook | open | CoS launch |
-| Neal [oatey] | Approach with the Founding Client offer, using pilot 1 results | Fri 2026-12-18 (Dave 12-09) | decision 2026-12-04 | open (feedback in 12-09) | CoS launch |
+| Neal [oatey] | Approach with the Founding Client offer, using pilot 1 results | Fri 2026-12-18 (Dave 12-09) | decision 2026-12-04 | done 2026-12-18 (email sent, one-pager attached) | CoS launch |
+| Neal [oatey] | Follow up on Founding Client offer (talk after holidays) | Mon 2027-01-04 | email sent 2026-12-18 | open | CoS launch |
 | Leandre [lumengeo] | Lunch to review GTM roadmap and how Dave helps (unpaid until capital raise) | Fri 2026-12-18 (Dave moved on to-do 12-16; lunch date not set (?)) | Dave 2026-12-07 | open | LumenGeo |
 | Dan Mills [pga] | Follow up on the AI Chief of Staff one-pager; offer a short call or founding-client conversation | ~2026-12-11 (?) | Dave 2026-12-07 | done 2026-12-09 (Dave checked it off on the to-do list; no sent mail seen (?)) | CoS launch |
 | Liz Egan / Chris [versa] | Liz follow-up sent 12-09 (done). Email Chris: international sales (unposted Intl Sales Manager role) + AI pipeline | Chris: Fri 2026-12-18 (Dave moved on to-do 12-16; draft ready) | Liz reply 2026-12-09 | open | (?) |
