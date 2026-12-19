@@ -10,7 +10,7 @@
 | Neal [oatey] | Follow up on Founding Client offer (talk after holidays) | Mon 2027-01-04 | email sent 2026-12-18 | open | CoS launch |
 | Leandre [lumengeo] | Lunch to review GTM roadmap and how Dave helps (unpaid until capital raise) | Fri 2026-12-18 (Dave moved on to-do 12-16; lunch date not set (?)) | Dave 2026-12-07 | open | LumenGeo |
 | Dan Mills [pga] | Follow up on the AI Chief of Staff one-pager; offer a short call or founding-client conversation | ~2026-12-11 (?) | Dave 2026-12-07 | done 2026-12-09 (Dave checked it off on the to-do list; no sent mail seen (?)) | CoS launch |
-| Liz Egan / Chris [versa] | Liz follow-up sent 12-09 (done). Email Chris: international sales (unposted Intl Sales Manager role) + AI pipeline | Chris: Fri 2026-12-18 (Dave moved on to-do 12-16; draft ready) | Liz reply 2026-12-09 | open | (?) |
+| Liz Egan / Chris [versa] | Liz follow-up sent 12-09 (done). Email Chris: international sales (unposted Intl Sales Manager role) + AI pipeline | Chris: Mon 2026-12-21 (Dave moved 12-18; draft ready) | Liz reply 2026-12-09 | open | (?) |
 
 ## Owed TO the principal
 | Who | What | Due | Source | Status | Goal |
