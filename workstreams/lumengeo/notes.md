@@ -48,3 +48,4 @@
 - 2026-12-07: Dave: keep remaining 'PGA estimate' labels in captions, tables and sources (only the hiring plan drops PGA).
 - 2026-12-07: PDF re-exported with hiring edits; FINAL Leandre draft r2587943633065176894. Dave to delete all 4 older Leandre drafts (incl. r7096564441723618167, r-8715458443961068870) and send.
 - 2026-12-07: Final PDF saved to Drive: PGA > LumenGeo folder (file 1TFIpzwvc47RPVXKuz92lxdFVk6rTla8E). Not shared.
+- 2026-12-20: Lunch brief for Mon 12-21 (relayed by Grace from Dave): lunch-brief-2026-12-21.html -> exports/Leandre-Lunch-Brief-2026-12-21.pdf (2 pp). GTM email: final draft no longer in Drafts and no sent copy found in personal Gmail or PGA label (?) - Dave to confirm Leandre received the plan.
