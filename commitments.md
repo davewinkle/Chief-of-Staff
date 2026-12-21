@@ -5,7 +5,7 @@
 ## Owed BY the principal
 | Who | What | Due | Source | Status | Goal |
 |---|---|---|---|---|---|
-| Jules [pilot-1] | Day-14 tune-up for Oliver; then ask for the testimonial | ~2026-12-17 | kit playbook | open | CoS launch |
+| Jules [pilot-1] | Day-14 tune-up for Oliver; then ask for the testimonial | ~2026-12-17 | kit playbook | done (Dave checked off on to-do 12-18; testimonial ask status (?)) | CoS launch |
 | Neal [oatey] | Approach with the Founding Client offer, using pilot 1 results | Fri 2026-12-18 (Dave 12-09) | decision 2026-12-04 | done 2026-12-18 (email sent, one-pager attached) | CoS launch |
 | Neal [oatey] | Follow up on Founding Client offer (talk after holidays) | Mon 2027-01-04 | email sent 2026-12-18 | open | CoS launch |
 | Leandre [lumengeo] | Lunch to review GTM roadmap and how Dave helps (unpaid until capital raise) | Mon 2026-12-21 (lunch set, per Grace 12-20; brief ready) | Dave 2026-12-07 | open | LumenGeo |
