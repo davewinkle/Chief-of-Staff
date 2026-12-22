@@ -25,5 +25,5 @@
 | What | Asked | Due | Status |
 |---|---|---|---|
 | [oatey] Draft Neal Founding Client email (pilot 1 results) for Dave's review, unless Dave says wait | 2026-12-14 (offered in brief) | Thu 2026-12-17 | done 2026-12-16 (Gmail draft s:15938067770850713207, To blank) |
-| [lumengeo] Fold apartment-roof + truck sizing (2 helpers) into the GTM binder, re-export PDF, then upload to Drive: PGA > LumenGeo folder | 2026-12-22 | when helpers pass review | open |
+| [lumengeo] Fold apartment-roof + truck sizing (2 helpers) into the GTM binder, re-export PDF, then upload to Drive: PGA > LumenGeo folder | 2026-12-22 | when helpers pass review | done 2026-12-22 (Drive id 110nXrH4Wa3nRXcwKIu3STGJYmDO3Drta, 49 pp) |
 | Survey emails fixed 2026-12-04: Gmail grant reconnected in EmailJS; template subjects corrected. Remaining idea: visible error + backup lead capture on the page (needs site host) | 2026-12-04 | — | done (follow-up optional) |
