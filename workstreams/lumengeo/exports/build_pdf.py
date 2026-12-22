@@ -7,13 +7,16 @@ from pypdf.generic import RectangleObject
 from pypdf.annotations import Link
 
 src, out = sys.argv[1], sys.argv[2]
-d=json.load(open(src)); data=json.loads(d[1]['text'])['data']
-b=[v for v in data.values() if isinstance(v,str) and len(v)>100000][0]
-full=pypdf.PdfReader(io.BytesIO(base64.b64decode(re.sub(r'^data:[^,]*,','',b))))
+if src.lower().endswith('.pdf'):
+    full=pypdf.PdfReader(src)
+else:
+    d=json.load(open(src)); data=json.loads(d[1]['text'])['data']
+    b=[v for v in data.values() if isinstance(v,str) and len(v)>100000][0]
+    full=pypdf.PdfReader(io.BytesIO(base64.b64decode(re.sub(r'^data:[^,]*,','',b))))
 cut=next(i for i,p in enumerate(full.pages) if (p.extract_text() or '').lstrip().startswith('Follow Up Items'))
 body=full.pages[:cut]; N=len(body); TOT=len(full.pages)
 
-groups=[("The opportunity",["Executive summary","Case studies","Market & TAM","Drivers & scenarios","Competitors"]),
+groups=[("The opportunity",["Executive summary","Near-term US plan (Dec 21)","Case studies","Market & TAM","Drivers & scenarios","Competitors"]),
         ("The strategy",["Ideal Customer Profile (ICP)","Where to play & win","GTM strategy","Messaging","Channels & cycles"]),
         ("Execution",["Plan & roadmap","Pricing & economics","Owner ROI case","Certifications & policy","Budget & forecast","KPIs & dashboard","Target accounts","Risks & scenarios"]),
         ("Reference",["Sources"])]
@@ -46,7 +49,7 @@ def block(label,lines):
     y-=22
 block('Prepared for',['Leandre Adifon','CEO, LumenGeo'])
 block('Prepared by',['David Winkle','Founder and Principal Advisor, Precision Growth Advisors'])
-block('Date',['December 7, 2026'])
+block('Date',['December 22, 2026'])
 c.setStrokeColor(HexColor('#D9D9D9')); c.line(60,92,W-60,92)
 c.setFillColor(grey); c.setFont('SansI',10)
 c.drawString(60,74,'Figures marked TBD or (?) are estimates or open questions to confirm with LumenGeo.')
@@ -77,7 +80,7 @@ def footer(num, blank_old):
         oc.setFillColorRGB(1,1,1); oc.rect(510,9,70,18,stroke=0,fill=1)
     oc.setStrokeColor(HexColor('#D9D9D9')); oc.setLineWidth(0.6); oc.line(48,40,W-48,40)
     oc.setFillColor(grey); oc.setFont('Sans',9)
-    oc.drawString(48,26,'LumenGeo US Go-To-Market Strategy  ·  Working draft  ·  December 7, 2026')
+    oc.drawString(48,26,'LumenGeo US Go-To-Market Strategy  ·  Working draft  ·  December 22, 2026')
     oc.drawRightString(W-48,26,f'Page {num} of {TOTAL}'); oc.save()
     return pypdf.PdfReader(io.BytesIO(ob.getvalue())).pages[0]
 w=pypdf.PdfWriter()

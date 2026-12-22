@@ -57,3 +57,4 @@
   - Manufacturing: today in China and South Korea. Long-term: build a US factory once the business has traction.
   - Gaps vs. the Dec 7 plan: plan treats roofs as not a lead product and keeps vehicles (MIPV) out of US scope; China manufacturing raises tariff/FEOC exposure (plan risk R1). Plan update pending Dave's decision.
 - 2026-12-22 · Binder updated (Dave approved): new tab 'Near-term US plan (Dec 21)' (2nd); Exec summary near-term focus line; Risks R1 mitigation now 'Supply US orders from South Korea, not China; customs ruling early; US factory once volume supports it'. PDF not re-exported.
+- 2026-12-22 · PDF re-exported: exports/LumenGeo-US-Go-To-Market-Strategy-2026-12-22.pdf (48 pp; new tab p.5; cover/footer dated Dec 22). Removed duplicate H1 from new tab. build_pdf.py now reads an exported PDF directly. Not uploaded to Drive.
