@@ -56,3 +56,4 @@
   - Role: Leandre wants to bring Dave on officially after the raise. Until then Dave helps as needed on go-to-market (informal, unpaid).
   - Manufacturing: today in China and South Korea. Long-term: build a US factory once the business has traction.
   - Gaps vs. the Dec 7 plan: plan treats roofs as not a lead product and keeps vehicles (MIPV) out of US scope; China manufacturing raises tariff/FEOC exposure (plan risk R1). Plan update pending Dave's decision.
+- 2026-12-22 · Binder updated (Dave approved): new tab 'Near-term US plan (Dec 21)' (2nd); Exec summary near-term focus line; Risks R1 mitigation now 'Supply US orders from South Korea, not China; customs ruling early; US factory once volume supports it'. PDF not re-exported.
