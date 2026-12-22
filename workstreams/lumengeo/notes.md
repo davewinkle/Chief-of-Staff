@@ -50,3 +50,9 @@
 - 2026-12-07: Final PDF saved to Drive: PGA > LumenGeo folder (file 1TFIpzwvc47RPVXKuz92lxdFVk6rTla8E). Not shared.
 - 2026-12-20: Lunch brief for Mon 12-21 (relayed by Grace from Dave): lunch-brief-2026-12-21.html -> exports/Leandre-Lunch-Brief-2026-12-21.pdf (2 pp). GTM email: final draft no longer in Drafts and no sent copy found in personal Gmail or PGA label (?) - Dave to confirm Leandre received the plan.
 - 2026-12-20: Dave confirmed Leandre received the GTM plan. Brief updated.
+- 2026-12-21 · Lunch with Leandre (Dave's notes, 12-22):
+  - Capital raise: Leandre is finishing the business plan for the raise; will send it to Dave for review when done (no date).
+  - US strategy is two-fold. Part 1 = shorter sales cycles: apartment-building roofs, canopies, and "façades" for trucks that generate power (e.g. refrigerated trucks). Part 2: not yet captured (?).
+  - Role: Leandre wants to bring Dave on officially after the raise. Until then Dave helps as needed on go-to-market (informal, unpaid).
+  - Manufacturing: today in China and South Korea. Long-term: build a US factory once the business has traction.
+  - Gaps vs. the Dec 7 plan: plan treats roofs as not a lead product and keeps vehicles (MIPV) out of US scope; China manufacturing raises tariff/FEOC exposure (plan risk R1). Plan update pending Dave's decision.
