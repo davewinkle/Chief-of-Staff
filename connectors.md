@@ -52,7 +52,7 @@ access, or add exact domains). Then start a new session. Details: `SETUP-LESSONS
 - Google Drive · READ OK · same personal account; shows personal files · ACCOUNT TO CONFIRM
 - HubSpot · READ OK · portal user is on a different business's domain; portal not onboarded · ACCOUNT TO CONFIRM
 - Notion · READ OK · personal workspace ("David Winkle's Notion") · ACCOUNT TO CONFIRM
-- Granola · PASS 2026-12-04 · PGA business account; captured the pilot 1 calls · 2026-12-26 Dave: no paid plan for now; trial ends ~12-29, workspace drops to free (search history likely limited to last 30 days). Older call notes (pilot 1, Dec 3) are already captured in repo files
+- Granola · PASS 2026-12-04 · PGA business account; captured the pilot 1 calls · 2026-12-26 Dave: no paid plan for now; trial ends ~12-29, workspace drops to free (search history likely limited to last 30 days). Older call notes (pilot 1, Dec 3) are already captured in repo files · 2026-12-29 moved to Granola Basic (confirmed by Granola email): notes and summaries still readable; transcripts need a paid plan, so quotes or exact numbers from calls may be unavailable
 
 ## Decisions
 - 2026-11-27 · Dave: first chose to switch Google to the work account, then decided to **keep the personal Google account** (one Google account per connector, L8). HubSpot should be the PGA portal.
